@@ -1,0 +1,134 @@
+{
+  "matches": 255,
+  "mismatches": [
+    {
+      "seed": 60040128,
+      "expected": 7407.221492420649,
+      "observed": 6929.894658695674,
+      "steps": 1000,
+      "outcome": "finished"
+    }
+  ],
+  "known": [
+    {
+      "seed": 5167414452,
+      "origin": "six",
+      "adaptive": {
+        "score": 6596.543421364821,
+        "steps": 1000
+      },
+      "quick": {
+        "score": 4308.006900996104,
+        "steps": 708
+      }
+    },
+    {
+      "seed": 5369569533,
+      "origin": "six",
+      "adaptive": {
+        "score": 6403.619001540784,
+        "steps": 1000
+      },
+      "quick": {
+        "score": 6681.4126678468865,
+        "steps": 1000
+      }
+    },
+    {
+      "seed": 5129734308,
+      "origin": "six",
+      "adaptive": {
+        "score": 6750.913869338025,
+        "steps": 1000
+      },
+      "quick": {
+        "score": 6688.391558972785,
+        "steps": 1000
+      }
+    },
+    {
+      "seed": 5056861402,
+      "origin": "six",
+      "adaptive": {
+        "score": 6533.635553953528,
+        "steps": 1000
+      },
+      "quick": {
+        "score": 6507.283751723503,
+        "steps": 1000
+      }
+    },
+    {
+      "seed": 5432076327,
+      "origin": "six",
+      "adaptive": {
+        "score": 7319.255567048763,
+        "steps": 1000
+      },
+      "quick": {
+        "score": 7290.481633238106,
+        "steps": 1000
+      }
+    },
+    {
+      "seed": 5044543724,
+      "origin": "six",
+      "adaptive": {
+        "score": 6938.299489700092,
+        "steps": 1000
+      },
+      "quick": {
+        "score": 6960.169551699404,
+        "steps": 1000
+      }
+    },
+    {
+      "seed": 5657755417,
+      "origin": "four",
+      "adaptive": {
+        "score": 2732.17860000329,
+        "steps": 470
+      },
+      "quick": {
+        "score": 2738.9471561261425,
+        "steps": 471
+      }
+    },
+    {
+      "seed": 5822599131,
+      "origin": "four",
+      "adaptive": {
+        "score": 2870.3675185969805,
+        "steps": 490
+      },
+      "quick": {
+        "score": 5140.332027725559,
+        "steps": 818
+      }
+    },
+    {
+      "seed": 5872273337,
+      "origin": "four",
+      "adaptive": {
+        "score": 2378.835670725774,
+        "steps": 433
+      },
+      "quick": {
+        "score": 2361.584948297547,
+        "steps": 430
+      }
+    },
+    {
+      "seed": 5849815600,
+      "origin": "four",
+      "adaptive": {
+        "score": 903.4680933167755,
+        "steps": 243
+      },
+      "quick": {
+        "score": 882.29138357843,
+        "steps": 241
+      }
+    }
+  ]
+}
