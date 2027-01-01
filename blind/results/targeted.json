@@ -1,0 +1,120 @@
+{
+  "exploratory": {
+    "raw": {
+      "delta": 947.4017098307166,
+      "ci95": [
+        395.6097043899025,
+        1492.6383756246814
+      ]
+    },
+    "threshold": {
+      "delta": 98.21517023395475,
+      "ci95": [
+        -414.7395466774799,
+        613.870838573697
+      ]
+    },
+    "fixed": {
+      "delta": 753.2242238419996,
+      "ci95": [
+        358.67610582125815,
+        1150.428033899526
+      ]
+    }
+  },
+  "failures": [
+    {
+      "family": "burst",
+      "lane": 2,
+      "trial": 0,
+      "seed": 864695145,
+      "steps": 325,
+      "witnesses": [
+        "raw"
+      ]
+    },
+    {
+      "family": "burst",
+      "lane": 2,
+      "trial": 2,
+      "seed": 330444646,
+      "steps": 353,
+      "witnesses": [
+        "threshold"
+      ]
+    },
+    {
+      "family": "colored",
+      "lane": 0,
+      "trial": 0,
+      "seed": 1623774366,
+      "steps": 428,
+      "witnesses": [
+        "threshold"
+      ]
+    },
+    {
+      "family": "spikes",
+      "lane": 0,
+      "trial": 1,
+      "seed": 1503108593,
+      "steps": 289,
+      "witnesses": [
+        "raw",
+        "threshold",
+        "predict"
+      ]
+    },
+    {
+      "family": "physics",
+      "lane": 4,
+      "trial": 1,
+      "seed": 639149433,
+      "steps": 105,
+      "witnesses": [
+        "threshold"
+      ]
+    },
+    {
+      "family": "lag_bias",
+      "lane": 0,
+      "trial": 0,
+      "seed": 745916840,
+      "steps": 398,
+      "witnesses": [
+        "raw"
+      ]
+    },
+    {
+      "family": "lag_bias",
+      "lane": 1,
+      "trial": 0,
+      "seed": 239196040,
+      "steps": 225,
+      "witnesses": [
+        "raw",
+        "predict"
+      ]
+    },
+    {
+      "family": "lag_bias",
+      "lane": 3,
+      "trial": 0,
+      "seed": 194967707,
+      "steps": 396,
+      "witnesses": [
+        "threshold"
+      ]
+    },
+    {
+      "family": "lag_bias",
+      "lane": 3,
+      "trial": 1,
+      "seed": 1465784436,
+      "steps": 386,
+      "witnesses": [
+        "threshold"
+      ]
+    }
+  ]
+}

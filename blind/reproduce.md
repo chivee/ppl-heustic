@@ -61,3 +61,15 @@ diff -u blind/results/audit.csv "$work/audit.csv"
 ```
 
 `blind.run` 只在输出目录不存在时运行。新实验应另建版本，先固定新策略和协议，使用 `python -m blind.run 私有文件路径` 生成新密钥和摘要，只把标准输出的摘要提交到新版本的 `blind/key.sha256`。保管好密钥，直至该次实验全部结束。
+
+## 专攻新策略的反例与图表
+
+```bash
+"$py" -m blind.targeted --replay > "$work/targeted.json"
+diff -u blind/results/targeted.json "$work/targeted.json"
+"$py" -m blind.replay attack spikes 0 --target release --trial 1
+# 可选，系统 Python 另需 matplotlib、NumPy 与 Noto Sans CJK
+python3 -m blind.plot
+```
+
+`targeted.py` 的区间是事后描述性分析，按族分层，完整参数组为单位，重采样 20,000 次，随机种子 314159。加 `--replay` 时再用模拟器复跑九个可解反例的全部七个策略，逐项比较。追踪图只选随机面板的第一局。初次生成追踪文件时，`trace.py` 少接收了核验函数的一个返回值，已修正并核对整局回报和步数。原始测量、冻结策略、盲测脚本及主统计量未改动。

@@ -13,7 +13,7 @@ from blind.score import verify
 
 
 def trace(folder):
-    records, _, _, random = verify(folder)
+    records, _, _, random, _ = verify(folder)
     case = random[0]
     noise, delay, physics = perturb(case)
     assert case.family == "burst" and not delay.any()

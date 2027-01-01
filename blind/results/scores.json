@@ -1,0 +1,2902 @@
+{
+  "nominal": {
+    "raw": 7406.499611506517,
+    "release": 7406.499611506517,
+    "identical": 256
+  },
+  "episodes": 6150,
+  "search_points": 720,
+  "random": {
+    "overall": {
+      "n": 300,
+      "methods": {
+        "raw": {
+          "mean": 3649.3120436780077,
+          "mean_steps": 575.1966666666667,
+          "full_length": 80,
+          "wins_vs_release": 87,
+          "ties": 0,
+          "losses_vs_release": 213
+        },
+        "threshold": {
+          "mean": 4154.655346079033,
+          "mean_steps": 633.7766666666666,
+          "full_length": 102,
+          "wins_vs_release": 110,
+          "ties": 0,
+          "losses_vs_release": 190
+        },
+        "release": {
+          "mean": 4762.045580945211,
+          "mean_steps": 709.4433333333334,
+          "full_length": 139,
+          "wins_vs_release": 0,
+          "ties": 300,
+          "losses_vs_release": 0
+        },
+        "fixed": {
+          "mean": 4086.1644121703225,
+          "mean_steps": 624.44,
+          "full_length": 99,
+          "wins_vs_release": 106,
+          "ties": 0,
+          "losses_vs_release": 194
+        },
+        "carry": {
+          "mean": 2306.0979731431125,
+          "mean_steps": 402.73,
+          "full_length": 19,
+          "wins_vs_release": 46,
+          "ties": 0,
+          "losses_vs_release": 254
+        },
+        "cold": {
+          "mean": 4410.5905197801085,
+          "mean_steps": 657.37,
+          "full_length": 135,
+          "wins_vs_release": 54,
+          "ties": 152,
+          "losses_vs_release": 94
+        },
+        "predict": {
+          "mean": 4271.511489219659,
+          "mean_steps": 649.1566666666666,
+          "full_length": 119,
+          "wins_vs_release": 108,
+          "ties": 0,
+          "losses_vs_release": 192
+        }
+      }
+    },
+    "by_family": {
+      "burst": {
+        "n": 60,
+        "methods": {
+          "raw": {
+            "mean": 3112.9290452840596,
+            "mean_steps": 510.65,
+            "full_length": 12,
+            "wins_vs_release": 13,
+            "ties": 0,
+            "losses_vs_release": 47
+          },
+          "threshold": {
+            "mean": 4243.986415064192,
+            "mean_steps": 647.2,
+            "full_length": 20,
+            "wins_vs_release": 21,
+            "ties": 0,
+            "losses_vs_release": 39
+          },
+          "release": {
+            "mean": 5099.687624215812,
+            "mean_steps": 750.45,
+            "full_length": 31,
+            "wins_vs_release": 0,
+            "ties": 60,
+            "losses_vs_release": 0
+          },
+          "fixed": {
+            "mean": 4007.9273704075185,
+            "mean_steps": 615.0666666666667,
+            "full_length": 18,
+            "wins_vs_release": 14,
+            "ties": 0,
+            "losses_vs_release": 46
+          },
+          "carry": {
+            "mean": 1937.9878134215571,
+            "mean_steps": 354.5833333333333,
+            "full_length": 3,
+            "wins_vs_release": 3,
+            "ties": 0,
+            "losses_vs_release": 57
+          },
+          "cold": {
+            "mean": 4733.682613579853,
+            "mean_steps": 704.3333333333334,
+            "full_length": 32,
+            "wins_vs_release": 11,
+            "ties": 29,
+            "losses_vs_release": 20
+          },
+          "predict": {
+            "mean": 4397.287089440207,
+            "mean_steps": 665.4166666666666,
+            "full_length": 25,
+            "wins_vs_release": 21,
+            "ties": 0,
+            "losses_vs_release": 39
+          }
+        }
+      },
+      "colored": {
+        "n": 60,
+        "methods": {
+          "raw": {
+            "mean": 3480.0567386068437,
+            "mean_steps": 552.5,
+            "full_length": 17,
+            "wins_vs_release": 11,
+            "ties": 0,
+            "losses_vs_release": 49
+          },
+          "threshold": {
+            "mean": 4356.298901997336,
+            "mean_steps": 656.2,
+            "full_length": 22,
+            "wins_vs_release": 16,
+            "ties": 0,
+            "losses_vs_release": 44
+          },
+          "release": {
+            "mean": 5129.027340759038,
+            "mean_steps": 753.4833333333333,
+            "full_length": 31,
+            "wins_vs_release": 0,
+            "ties": 60,
+            "losses_vs_release": 0
+          },
+          "fixed": {
+            "mean": 4672.5934051660115,
+            "mean_steps": 696.2333333333333,
+            "full_length": 28,
+            "wins_vs_release": 20,
+            "ties": 0,
+            "losses_vs_release": 40
+          },
+          "carry": {
+            "mean": 2332.185477215647,
+            "mean_steps": 409.25,
+            "full_length": 3,
+            "wins_vs_release": 10,
+            "ties": 0,
+            "losses_vs_release": 50
+          },
+          "cold": {
+            "mean": 4521.241863842396,
+            "mean_steps": 661.2666666666667,
+            "full_length": 28,
+            "wins_vs_release": 9,
+            "ties": 29,
+            "losses_vs_release": 22
+          },
+          "predict": {
+            "mean": 4738.037401585113,
+            "mean_steps": 706.85,
+            "full_length": 28,
+            "wins_vs_release": 17,
+            "ties": 0,
+            "losses_vs_release": 43
+          }
+        }
+      },
+      "spikes": {
+        "n": 60,
+        "methods": {
+          "raw": {
+            "mean": 5666.647261710246,
+            "mean_steps": 815.6,
+            "full_length": 32,
+            "wins_vs_release": 16,
+            "ties": 0,
+            "losses_vs_release": 44
+          },
+          "threshold": {
+            "mean": 5701.7653018301435,
+            "mean_steps": 815.1666666666666,
+            "full_length": 34,
+            "wins_vs_release": 21,
+            "ties": 0,
+            "losses_vs_release": 39
+          },
+          "release": {
+            "mean": 6458.3847051774965,
+            "mean_steps": 904.1333333333333,
+            "full_length": 48,
+            "wins_vs_release": 0,
+            "ties": 60,
+            "losses_vs_release": 0
+          },
+          "fixed": {
+            "mean": 4992.116118127775,
+            "mean_steps": 729.7,
+            "full_length": 27,
+            "wins_vs_release": 14,
+            "ties": 0,
+            "losses_vs_release": 46
+          },
+          "carry": {
+            "mean": 2456.0596576029448,
+            "mean_steps": 417.6333333333333,
+            "full_length": 3,
+            "wins_vs_release": 3,
+            "ties": 0,
+            "losses_vs_release": 57
+          },
+          "cold": {
+            "mean": 6094.089667919626,
+            "mean_steps": 857.5,
+            "full_length": 46,
+            "wins_vs_release": 9,
+            "ties": 37,
+            "losses_vs_release": 14
+          },
+          "predict": {
+            "mean": 5717.23302105547,
+            "mean_steps": 818.7666666666667,
+            "full_length": 38,
+            "wins_vs_release": 17,
+            "ties": 0,
+            "losses_vs_release": 43
+          }
+        }
+      },
+      "physics": {
+        "n": 60,
+        "methods": {
+          "raw": {
+            "mean": 3124.381801069877,
+            "mean_steps": 522.7166666666667,
+            "full_length": 7,
+            "wins_vs_release": 21,
+            "ties": 0,
+            "losses_vs_release": 39
+          },
+          "threshold": {
+            "mean": 3399.3205467187263,
+            "mean_steps": 543.8833333333333,
+            "full_length": 13,
+            "wins_vs_release": 25,
+            "ties": 0,
+            "losses_vs_release": 35
+          },
+          "release": {
+            "mean": 3754.200747663562,
+            "mean_steps": 584.9,
+            "full_length": 15,
+            "wins_vs_release": 0,
+            "ties": 60,
+            "losses_vs_release": 0
+          },
+          "fixed": {
+            "mean": 3696.161735022887,
+            "mean_steps": 577.8166666666667,
+            "full_length": 13,
+            "wins_vs_release": 30,
+            "ties": 0,
+            "losses_vs_release": 30
+          },
+          "carry": {
+            "mean": 2052.4476373255275,
+            "mean_steps": 369.56666666666666,
+            "full_length": 3,
+            "wins_vs_release": 8,
+            "ties": 0,
+            "losses_vs_release": 52
+          },
+          "cold": {
+            "mean": 3523.6422299358724,
+            "mean_steps": 540.75,
+            "full_length": 16,
+            "wins_vs_release": 14,
+            "ties": 23,
+            "losses_vs_release": 23
+          },
+          "predict": {
+            "mean": 3456.917433299876,
+            "mean_steps": 552.1666666666666,
+            "full_length": 15,
+            "wins_vs_release": 28,
+            "ties": 0,
+            "losses_vs_release": 32
+          }
+        }
+      },
+      "lag_bias": {
+        "n": 60,
+        "methods": {
+          "raw": {
+            "mean": 2862.5453717190107,
+            "mean_steps": 474.51666666666665,
+            "full_length": 12,
+            "wins_vs_release": 26,
+            "ties": 0,
+            "losses_vs_release": 34
+          },
+          "threshold": {
+            "mean": 3071.9055647847663,
+            "mean_steps": 506.43333333333334,
+            "full_length": 13,
+            "wins_vs_release": 27,
+            "ties": 0,
+            "losses_vs_release": 33
+          },
+          "release": {
+            "mean": 3368.927486910147,
+            "mean_steps": 554.25,
+            "full_length": 14,
+            "wins_vs_release": 0,
+            "ties": 60,
+            "losses_vs_release": 0
+          },
+          "fixed": {
+            "mean": 3062.0234321274224,
+            "mean_steps": 503.3833333333333,
+            "full_length": 13,
+            "wins_vs_release": 28,
+            "ties": 0,
+            "losses_vs_release": 32
+          },
+          "carry": {
+            "mean": 2751.8092801498856,
+            "mean_steps": 462.6166666666667,
+            "full_length": 7,
+            "wins_vs_release": 22,
+            "ties": 0,
+            "losses_vs_release": 38
+          },
+          "cold": {
+            "mean": 3180.296223622792,
+            "mean_steps": 523.0,
+            "full_length": 13,
+            "wins_vs_release": 11,
+            "ties": 34,
+            "losses_vs_release": 15
+          },
+          "predict": {
+            "mean": 3048.0825007176268,
+            "mean_steps": 502.5833333333333,
+            "full_length": 13,
+            "wins_vs_release": 25,
+            "ties": 0,
+            "losses_vs_release": 35
+          }
+        }
+      }
+    },
+    "paired": {
+      "raw": {
+        "delta": 1112.7335372672032,
+        "lo": 745.3404521989899,
+        "hi": 1479.9161482968382,
+        "se": 140.71482091570581,
+        "pass_lower_bound": true
+      },
+      "threshold": {
+        "delta": 607.390234866178,
+        "lo": 235.3744582122657,
+        "hi": 972.1724406054869,
+        "se": 141.0883908508768,
+        "pass_lower_bound": true
+      },
+      "fixed": {
+        "delta": 675.8811687748879,
+        "lo": 309.3527867895805,
+        "hi": 1039.6794216675262,
+        "se": 140.06685475227425,
+        "pass_lower_bound": true
+      }
+    },
+    "steps": 212833,
+    "steps_filtered": 158279,
+    "steps_discarded": 9300,
+    "episodes_discarded": 300
+  },
+  "attack": {
+    "overall": {
+      "n": 270,
+      "methods": {
+        "raw": {
+          "mean": 3506.734730894874,
+          "mean_steps": 558.5814814814814,
+          "full_length": 55,
+          "wins_vs_release": 64,
+          "ties": 0,
+          "losses_vs_release": 206
+        },
+        "threshold": {
+          "mean": 4193.917884741037,
+          "mean_steps": 639.837037037037,
+          "full_length": 91,
+          "wins_vs_release": 91,
+          "ties": 0,
+          "losses_vs_release": 179
+        },
+        "release": {
+          "mean": 5091.970554334639,
+          "mean_steps": 750.1481481481482,
+          "full_length": 145,
+          "wins_vs_release": 0,
+          "ties": 270,
+          "losses_vs_release": 0
+        },
+        "fixed": {
+          "mean": 4109.345039992478,
+          "mean_steps": 624.2740740740741,
+          "full_length": 90,
+          "wins_vs_release": 100,
+          "ties": 0,
+          "losses_vs_release": 170
+        },
+        "carry": {
+          "mean": 2189.499838239175,
+          "mean_steps": 391.5074074074074,
+          "full_length": 17,
+          "wins_vs_release": 42,
+          "ties": 0,
+          "losses_vs_release": 228
+        },
+        "cold": {
+          "mean": 4266.452472518115,
+          "mean_steps": 639.4185185185186,
+          "full_length": 115,
+          "wins_vs_release": 40,
+          "ties": 146,
+          "losses_vs_release": 84
+        },
+        "predict": {
+          "mean": 4051.56155469633,
+          "mean_steps": 618.5259259259259,
+          "full_length": 77,
+          "wins_vs_release": 88,
+          "ties": 0,
+          "losses_vs_release": 182
+        }
+      }
+    },
+    "by_family": {
+      "burst": {
+        "n": 54,
+        "methods": {
+          "raw": {
+            "mean": 3355.1024106963946,
+            "mean_steps": 545.3703703703703,
+            "full_length": 5,
+            "wins_vs_release": 9,
+            "ties": 0,
+            "losses_vs_release": 45
+          },
+          "threshold": {
+            "mean": 4349.839355878612,
+            "mean_steps": 655.7777777777778,
+            "full_length": 20,
+            "wins_vs_release": 18,
+            "ties": 0,
+            "losses_vs_release": 36
+          },
+          "release": {
+            "mean": 5557.109986612866,
+            "mean_steps": 806.4444444444445,
+            "full_length": 33,
+            "wins_vs_release": 0,
+            "ties": 54,
+            "losses_vs_release": 0
+          },
+          "fixed": {
+            "mean": 3976.9942072753806,
+            "mean_steps": 605.0555555555555,
+            "full_length": 17,
+            "wins_vs_release": 12,
+            "ties": 0,
+            "losses_vs_release": 42
+          },
+          "carry": {
+            "mean": 1656.8081690137278,
+            "mean_steps": 321.48148148148147,
+            "full_length": 0,
+            "wins_vs_release": 3,
+            "ties": 0,
+            "losses_vs_release": 51
+          },
+          "cold": {
+            "mean": 4806.1208607700055,
+            "mean_steps": 710.8333333333334,
+            "full_length": 27,
+            "wins_vs_release": 7,
+            "ties": 32,
+            "losses_vs_release": 15
+          },
+          "predict": {
+            "mean": 4410.721715109551,
+            "mean_steps": 665.7222222222222,
+            "full_length": 17,
+            "wins_vs_release": 17,
+            "ties": 0,
+            "losses_vs_release": 37
+          }
+        }
+      },
+      "colored": {
+        "n": 54,
+        "methods": {
+          "raw": {
+            "mean": 2776.4676397365406,
+            "mean_steps": 478.1666666666667,
+            "full_length": 4,
+            "wins_vs_release": 7,
+            "ties": 0,
+            "losses_vs_release": 47
+          },
+          "threshold": {
+            "mean": 4136.937187891337,
+            "mean_steps": 634.3148148148148,
+            "full_length": 17,
+            "wins_vs_release": 15,
+            "ties": 0,
+            "losses_vs_release": 39
+          },
+          "release": {
+            "mean": 5723.064506403052,
+            "mean_steps": 828.0185185185185,
+            "full_length": 35,
+            "wins_vs_release": 0,
+            "ties": 54,
+            "losses_vs_release": 0
+          },
+          "fixed": {
+            "mean": 4614.995732173811,
+            "mean_steps": 691.7037037037037,
+            "full_length": 19,
+            "wins_vs_release": 21,
+            "ties": 0,
+            "losses_vs_release": 33
+          },
+          "carry": {
+            "mean": 2034.2210678573201,
+            "mean_steps": 372.7037037037037,
+            "full_length": 3,
+            "wins_vs_release": 2,
+            "ties": 0,
+            "losses_vs_release": 52
+          },
+          "cold": {
+            "mean": 4462.549929226954,
+            "mean_steps": 664.8888888888889,
+            "full_length": 28,
+            "wins_vs_release": 3,
+            "ties": 30,
+            "losses_vs_release": 21
+          },
+          "predict": {
+            "mean": 3928.5594743958904,
+            "mean_steps": 605.5185185185185,
+            "full_length": 13,
+            "wins_vs_release": 12,
+            "ties": 0,
+            "losses_vs_release": 42
+          }
+        }
+      },
+      "spikes": {
+        "n": 54,
+        "methods": {
+          "raw": {
+            "mean": 5253.546387638974,
+            "mean_steps": 765.5370370370371,
+            "full_length": 28,
+            "wins_vs_release": 9,
+            "ties": 0,
+            "losses_vs_release": 45
+          },
+          "threshold": {
+            "mean": 5525.363736330567,
+            "mean_steps": 804.7222222222222,
+            "full_length": 27,
+            "wins_vs_release": 8,
+            "ties": 0,
+            "losses_vs_release": 46
+          },
+          "release": {
+            "mean": 6565.553521010549,
+            "mean_steps": 918.1851851851852,
+            "full_length": 45,
+            "wins_vs_release": 0,
+            "ties": 54,
+            "losses_vs_release": 0
+          },
+          "fixed": {
+            "mean": 5494.6916053518735,
+            "mean_steps": 794.425925925926,
+            "full_length": 32,
+            "wins_vs_release": 13,
+            "ties": 0,
+            "losses_vs_release": 41
+          },
+          "carry": {
+            "mean": 2036.6134876635504,
+            "mean_steps": 365.25925925925924,
+            "full_length": 3,
+            "wins_vs_release": 1,
+            "ties": 0,
+            "losses_vs_release": 53
+          },
+          "cold": {
+            "mean": 6282.892248506928,
+            "mean_steps": 881.074074074074,
+            "full_length": 42,
+            "wins_vs_release": 8,
+            "ties": 34,
+            "losses_vs_release": 12
+          },
+          "predict": {
+            "mean": 5712.142313335342,
+            "mean_steps": 820.9814814814815,
+            "full_length": 33,
+            "wins_vs_release": 11,
+            "ties": 0,
+            "losses_vs_release": 43
+          }
+        }
+      },
+      "physics": {
+        "n": 54,
+        "methods": {
+          "raw": {
+            "mean": 3369.954960129602,
+            "mean_steps": 546.5,
+            "full_length": 11,
+            "wins_vs_release": 15,
+            "ties": 0,
+            "losses_vs_release": 39
+          },
+          "threshold": {
+            "mean": 4092.779411091766,
+            "mean_steps": 636.5370370370371,
+            "full_length": 18,
+            "wins_vs_release": 22,
+            "ties": 0,
+            "losses_vs_release": 32
+          },
+          "release": {
+            "mean": 4332.379419971655,
+            "mean_steps": 659.6296296296297,
+            "full_length": 20,
+            "wins_vs_release": 0,
+            "ties": 54,
+            "losses_vs_release": 0
+          },
+          "fixed": {
+            "mean": 3724.022924958623,
+            "mean_steps": 574.7407407407408,
+            "full_length": 13,
+            "wins_vs_release": 22,
+            "ties": 0,
+            "losses_vs_release": 32
+          },
+          "carry": {
+            "mean": 2249.5204046793765,
+            "mean_steps": 400.14814814814815,
+            "full_length": 3,
+            "wins_vs_release": 10,
+            "ties": 0,
+            "losses_vs_release": 44
+          },
+          "cold": {
+            "mean": 3449.8141399607116,
+            "mean_steps": 532.6481481481482,
+            "full_length": 13,
+            "wins_vs_release": 17,
+            "ties": 14,
+            "losses_vs_release": 23
+          },
+          "predict": {
+            "mean": 3679.0540836326245,
+            "mean_steps": 572.4444444444445,
+            "full_length": 10,
+            "wins_vs_release": 24,
+            "ties": 0,
+            "losses_vs_release": 30
+          }
+        }
+      },
+      "lag_bias": {
+        "n": 54,
+        "methods": {
+          "raw": {
+            "mean": 2778.6022562728554,
+            "mean_steps": 457.3333333333333,
+            "full_length": 7,
+            "wins_vs_release": 24,
+            "ties": 0,
+            "losses_vs_release": 30
+          },
+          "threshold": {
+            "mean": 2864.6697325129044,
+            "mean_steps": 467.8333333333333,
+            "full_length": 9,
+            "wins_vs_release": 28,
+            "ties": 0,
+            "losses_vs_release": 26
+          },
+          "release": {
+            "mean": 3281.7453376750723,
+            "mean_steps": 538.4629629629629,
+            "full_length": 12,
+            "wins_vs_release": 0,
+            "ties": 54,
+            "losses_vs_release": 0
+          },
+          "fixed": {
+            "mean": 2736.0207302026943,
+            "mean_steps": 455.44444444444446,
+            "full_length": 9,
+            "wins_vs_release": 32,
+            "ties": 0,
+            "losses_vs_release": 22
+          },
+          "carry": {
+            "mean": 2970.3360619818986,
+            "mean_steps": 497.94444444444446,
+            "full_length": 8,
+            "wins_vs_release": 26,
+            "ties": 0,
+            "losses_vs_release": 28
+          },
+          "cold": {
+            "mean": 2330.8851841259784,
+            "mean_steps": 407.64814814814815,
+            "full_length": 5,
+            "wins_vs_release": 5,
+            "ties": 36,
+            "losses_vs_release": 13
+          },
+          "predict": {
+            "mean": 2527.3301870082396,
+            "mean_steps": 427.962962962963,
+            "full_length": 4,
+            "wins_vs_release": 24,
+            "ties": 0,
+            "losses_vs_release": 30
+          }
+        }
+      }
+    },
+    "paired": {
+      "raw": {
+        "delta": 1585.2358234397652,
+        "lo": 1118.9753406475663,
+        "hi": 2045.020335377067,
+        "se": 192.77262530768104,
+        "pass_lower_bound": true
+      },
+      "threshold": {
+        "delta": 898.0526695936018,
+        "lo": 432.7493857239898,
+        "hi": 1380.4070187916448,
+        "se": 196.77377339484823,
+        "pass_lower_bound": true
+      },
+      "fixed": {
+        "delta": 982.6255143421616,
+        "lo": 561.6611732662135,
+        "hi": 1423.125024388992,
+        "se": 179.18521631193343,
+        "pass_lower_bound": true
+      }
+    },
+    "steps": 202540,
+    "steps_filtered": 157121,
+    "steps_discarded": 9389,
+    "episodes_discarded": 268
+  },
+  "attacks_by_target": {
+    "raw": {
+      "searches": 30,
+      "discovered": 23,
+      "fresh_trials": 90,
+      "fresh_breaks": 23,
+      "profiles_with_break": 15,
+      "predict_witness": 8,
+      "breaks_also_solved_by_predict": 8,
+      "targeted": {
+        "n": 90,
+        "methods": {
+          "raw": {
+            "mean": 3647.91891188822,
+            "mean_steps": 579.7666666666667,
+            "full_length": 21,
+            "wins_vs_release": 22,
+            "ties": 0,
+            "losses_vs_release": 68
+          },
+          "threshold": {
+            "mean": 4353.253200241627,
+            "mean_steps": 663.1777777777778,
+            "full_length": 30,
+            "wins_vs_release": 32,
+            "ties": 0,
+            "losses_vs_release": 58
+          },
+          "release": {
+            "mean": 5084.24919305945,
+            "mean_steps": 750.4111111111112,
+            "full_length": 49,
+            "wins_vs_release": 0,
+            "ties": 90,
+            "losses_vs_release": 0
+          },
+          "fixed": {
+            "mean": 4223.583171677838,
+            "mean_steps": 637.0666666666667,
+            "full_length": 32,
+            "wins_vs_release": 31,
+            "ties": 0,
+            "losses_vs_release": 59
+          },
+          "carry": {
+            "mean": 2120.5667551660144,
+            "mean_steps": 382.47777777777776,
+            "full_length": 5,
+            "wins_vs_release": 9,
+            "ties": 0,
+            "losses_vs_release": 81
+          },
+          "cold": {
+            "mean": 4339.776153740501,
+            "mean_steps": 648.6888888888889,
+            "full_length": 38,
+            "wins_vs_release": 10,
+            "ties": 53,
+            "losses_vs_release": 27
+          },
+          "predict": {
+            "mean": 4057.8318390699574,
+            "mean_steps": 617.1888888888889,
+            "full_length": 23,
+            "wins_vs_release": 28,
+            "ties": 0,
+            "losses_vs_release": 62
+          }
+        }
+      },
+      "by_family": {
+        "burst": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 3507.8272662114537,
+              "mean_steps": 566.3333333333334,
+              "full_length": 1,
+              "wins_vs_release": 3,
+              "ties": 0,
+              "losses_vs_release": 15
+            },
+            "threshold": {
+              "mean": 4025.3711803585707,
+              "mean_steps": 603.6666666666666,
+              "full_length": 7,
+              "wins_vs_release": 4,
+              "ties": 0,
+              "losses_vs_release": 14
+            },
+            "release": {
+              "mean": 5599.851741388358,
+              "mean_steps": 811.6111111111111,
+              "full_length": 12,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 3899.1288037999425,
+              "mean_steps": 583.0555555555555,
+              "full_length": 6,
+              "wins_vs_release": 4,
+              "ties": 0,
+              "losses_vs_release": 14
+            },
+            "carry": {
+              "mean": 1813.9973219411029,
+              "mean_steps": 345.3888888888889,
+              "full_length": 0,
+              "wins_vs_release": 1,
+              "ties": 0,
+              "losses_vs_release": 17
+            },
+            "cold": {
+              "mean": 4751.922729959552,
+              "mean_steps": 694.5,
+              "full_length": 10,
+              "wins_vs_release": 1,
+              "ties": 12,
+              "losses_vs_release": 5
+            },
+            "predict": {
+              "mean": 3898.748871494839,
+              "mean_steps": 583.9444444444445,
+              "full_length": 4,
+              "wins_vs_release": 4,
+              "ties": 0,
+              "losses_vs_release": 14
+            }
+          }
+        },
+        "colored": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 2672.357872394564,
+              "mean_steps": 463.22222222222223,
+              "full_length": 2,
+              "wins_vs_release": 2,
+              "ties": 0,
+              "losses_vs_release": 16
+            },
+            "threshold": {
+              "mean": 4381.936671837324,
+              "mean_steps": 676.5,
+              "full_length": 7,
+              "wins_vs_release": 6,
+              "ties": 0,
+              "losses_vs_release": 12
+            },
+            "release": {
+              "mean": 5791.295560699489,
+              "mean_steps": 834.6111111111111,
+              "full_length": 12,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 5040.996581877679,
+              "mean_steps": 747.1111111111111,
+              "full_length": 8,
+              "wins_vs_release": 9,
+              "ties": 0,
+              "losses_vs_release": 9
+            },
+            "carry": {
+              "mean": 2339.644275888899,
+              "mean_steps": 413.6666666666667,
+              "full_length": 1,
+              "wins_vs_release": 0,
+              "ties": 0,
+              "losses_vs_release": 18
+            },
+            "cold": {
+              "mean": 4391.88102838794,
+              "mean_steps": 666.7222222222222,
+              "full_length": 9,
+              "wins_vs_release": 1,
+              "ties": 8,
+              "losses_vs_release": 9
+            },
+            "predict": {
+              "mean": 3924.411020385462,
+              "mean_steps": 607.3333333333334,
+              "full_length": 4,
+              "wins_vs_release": 5,
+              "ties": 0,
+              "losses_vs_release": 13
+            }
+          }
+        },
+        "spikes": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 4909.281335296252,
+              "mean_steps": 726.3888888888889,
+              "full_length": 10,
+              "wins_vs_release": 3,
+              "ties": 0,
+              "losses_vs_release": 15
+            },
+            "threshold": {
+              "mean": 5656.363001033956,
+              "mean_steps": 819.2222222222222,
+              "full_length": 8,
+              "wins_vs_release": 4,
+              "ties": 0,
+              "losses_vs_release": 14
+            },
+            "release": {
+              "mean": 6314.669460203699,
+              "mean_steps": 889.4444444444445,
+              "full_length": 14,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 5591.714910716455,
+              "mean_steps": 805.2222222222222,
+              "full_length": 10,
+              "wins_vs_release": 3,
+              "ties": 0,
+              "losses_vs_release": 15
+            },
+            "carry": {
+              "mean": 1799.7512749036769,
+              "mean_steps": 335.8333333333333,
+              "full_length": 1,
+              "wins_vs_release": 0,
+              "ties": 0,
+              "losses_vs_release": 18
+            },
+            "cold": {
+              "mean": 5622.07273345998,
+              "mean_steps": 794.6666666666666,
+              "full_length": 12,
+              "wins_vs_release": 0,
+              "ties": 13,
+              "losses_vs_release": 5
+            },
+            "predict": {
+              "mean": 5662.355993100535,
+              "mean_steps": 810.8888888888889,
+              "full_length": 11,
+              "wins_vs_release": 3,
+              "ties": 0,
+              "losses_vs_release": 15
+            }
+          }
+        },
+        "physics": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 3440.3644571869554,
+              "mean_steps": 554.0555555555555,
+              "full_length": 4,
+              "wins_vs_release": 3,
+              "ties": 0,
+              "losses_vs_release": 15
+            },
+            "threshold": {
+              "mean": 4204.797224288875,
+              "mean_steps": 663.6111111111111,
+              "full_length": 5,
+              "wins_vs_release": 8,
+              "ties": 0,
+              "losses_vs_release": 10
+            },
+            "release": {
+              "mean": 4278.715559397383,
+              "mean_steps": 658.4444444444445,
+              "full_length": 7,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 3448.127065167346,
+              "mean_steps": 540.0555555555555,
+              "full_length": 4,
+              "wins_vs_release": 5,
+              "ties": 0,
+              "losses_vs_release": 13
+            },
+            "carry": {
+              "mean": 2044.0424623908632,
+              "mean_steps": 371.05555555555554,
+              "full_length": 1,
+              "wins_vs_release": 1,
+              "ties": 0,
+              "losses_vs_release": 17
+            },
+            "cold": {
+              "mean": 3433.8225082159533,
+              "mean_steps": 529.4444444444445,
+              "full_length": 3,
+              "wins_vs_release": 5,
+              "ties": 8,
+              "losses_vs_release": 5
+            },
+            "predict": {
+              "mean": 3294.9547586661242,
+              "mean_steps": 523.6666666666666,
+              "full_length": 1,
+              "wins_vs_release": 7,
+              "ties": 0,
+              "losses_vs_release": 11
+            }
+          }
+        },
+        "lag_bias": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 3709.763628351878,
+              "mean_steps": 588.8333333333334,
+              "full_length": 4,
+              "wins_vs_release": 11,
+              "ties": 0,
+              "losses_vs_release": 7
+            },
+            "threshold": {
+              "mean": 3497.797923689411,
+              "mean_steps": 552.8888888888889,
+              "full_length": 3,
+              "wins_vs_release": 10,
+              "ties": 0,
+              "losses_vs_release": 8
+            },
+            "release": {
+              "mean": 3436.7136436083174,
+              "mean_steps": 557.9444444444445,
+              "full_length": 4,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 3137.948496827769,
+              "mean_steps": 509.8888888888889,
+              "full_length": 4,
+              "wins_vs_release": 10,
+              "ties": 0,
+              "losses_vs_release": 8
+            },
+            "carry": {
+              "mean": 2605.3984407055304,
+              "mean_steps": 446.44444444444446,
+              "full_length": 2,
+              "wins_vs_release": 7,
+              "ties": 0,
+              "losses_vs_release": 11
+            },
+            "cold": {
+              "mean": 3499.181768679081,
+              "mean_steps": 558.1111111111111,
+              "full_length": 4,
+              "wins_vs_release": 3,
+              "ties": 12,
+              "losses_vs_release": 3
+            },
+            "predict": {
+              "mean": 3508.688551702828,
+              "mean_steps": 560.1111111111111,
+              "full_length": 3,
+              "wins_vs_release": 9,
+              "ties": 0,
+              "losses_vs_release": 9
+            }
+          }
+        }
+      },
+      "fresh_examples": [
+        {
+          "panel": "attack",
+          "family": "burst",
+          "target": "raw",
+          "lane": 0,
+          "trial": 1,
+          "seed": 1119490943,
+          "point": [
+            0.5275496755492731,
+            0.9713385807190218,
+            0.08181781721440018,
+            0.32156269732901577,
+            0.7217416759491051,
+            0.1915614790287551
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "burst",
+          "target": "raw",
+          "lane": 0,
+          "trial": 2,
+          "seed": 1308441029,
+          "point": [
+            0.5275496755492731,
+            0.9713385807190218,
+            0.08181781721440018,
+            0.32156269732901577,
+            0.7217416759491051,
+            0.1915614790287551
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "burst",
+          "target": "raw",
+          "lane": 1,
+          "trial": 0,
+          "seed": 837426928,
+          "point": [
+            0.4894944834490005,
+            0.7504486576214033,
+            0.9408670535629553,
+            0.4572813450424362,
+            0.8748585695282303,
+            0.6338948745330387
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "burst",
+          "target": "raw",
+          "lane": 4,
+          "trial": 2,
+          "seed": 1833791476,
+          "point": [
+            0.5385729334050433,
+            0.7327048203489981,
+            0.03477225467348266,
+            0.14235273918116698,
+            0.8037144078014015,
+            0.7967361510190792
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "burst",
+          "target": "raw",
+          "lane": 5,
+          "trial": 2,
+          "seed": 1059053210,
+          "point": [
+            0.44394551274907734,
+            0.21594271088969974,
+            0.3076003073807212,
+            0.2139974545342107,
+            0.1703868493384264,
+            0.7597892343544637
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "raw",
+          "lane": 0,
+          "trial": 1,
+          "seed": 269184063,
+          "point": [
+            0.9355372917307462,
+            0.646975110844951,
+            0.9284975715581245,
+            0.7628362402335773,
+            0.32703737401410926,
+            0.1346187705778008
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "raw",
+          "lane": 0,
+          "trial": 2,
+          "seed": 1595486526,
+          "point": [
+            0.9355372917307462,
+            0.646975110844951,
+            0.9284975715581245,
+            0.7628362402335773,
+            0.32703737401410926,
+            0.1346187705778008
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "raw",
+          "lane": 1,
+          "trial": 1,
+          "seed": 1689324848,
+          "point": [
+            0.8177286461209341,
+            0.37508930095258974,
+            0.8143740928087885,
+            0.757117142402125,
+            0.995668345547114,
+            0.004290054876022298
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "raw",
+          "lane": 1,
+          "trial": 2,
+          "seed": 1171565733,
+          "point": [
+            0.8177286461209341,
+            0.37508930095258974,
+            0.8143740928087885,
+            0.757117142402125,
+            0.995668345547114,
+            0.004290054876022298
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "raw",
+          "lane": 3,
+          "trial": 0,
+          "seed": 1772215961,
+          "point": [
+            0.5198144710523254,
+            0.9707211837544925,
+            0.5869099845451886,
+            0.014658774106875105,
+            0.056268670764932915,
+            0.32142924753476165
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "raw",
+          "lane": 3,
+          "trial": 2,
+          "seed": 300991016,
+          "point": [
+            0.5198144710523254,
+            0.9707211837544925,
+            0.5869099845451886,
+            0.014658774106875105,
+            0.056268670764932915,
+            0.32142924753476165
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "raw",
+          "lane": 4,
+          "trial": 1,
+          "seed": 1811803221,
+          "point": [
+            0.6817802163735842,
+            0.22614878320490928,
+            0.10809296287095971,
+            0.3424516715485463,
+            0.46168672294724367,
+            0.9001852840074356
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "raw",
+          "lane": 5,
+          "trial": 0,
+          "seed": 169470376,
+          "point": [
+            0.519624655330359,
+            0.44108113046857045,
+            0.9202819156784798,
+            0.613234223637881,
+            0.34469291171041183,
+            0.03895669371287602
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "raw",
+          "lane": 5,
+          "trial": 1,
+          "seed": 830611678,
+          "point": [
+            0.519624655330359,
+            0.44108113046857045,
+            0.9202819156784798,
+            0.613234223637881,
+            0.34469291171041183,
+            0.03895669371287602
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "spikes",
+          "target": "raw",
+          "lane": 0,
+          "trial": 0,
+          "seed": 1108858478,
+          "point": [
+            0.7326476534338412,
+            0.4338779256511964,
+            0.31642032348445215,
+            0.5373286857218281,
+            0.21949526250876983,
+            0.4063900713032963
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "spikes",
+          "target": "raw",
+          "lane": 0,
+          "trial": 2,
+          "seed": 727240844,
+          "point": [
+            0.7326476534338412,
+            0.4338779256511964,
+            0.31642032348445215,
+            0.5373286857218281,
+            0.21949526250876983,
+            0.4063900713032963
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "spikes",
+          "target": "raw",
+          "lane": 2,
+          "trial": 0,
+          "seed": 325628491,
+          "point": [
+            0.688338870325792,
+            0.9382541911149446,
+            0.11074157085838987,
+            0.9492837854431171,
+            0.8953194681509463,
+            0.7177735162041696
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "spikes",
+          "target": "raw",
+          "lane": 2,
+          "trial": 1,
+          "seed": 127900497,
+          "point": [
+            0.688338870325792,
+            0.9382541911149446,
+            0.11074157085838987,
+            0.9492837854431171,
+            0.8953194681509463,
+            0.7177735162041696
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "spikes",
+          "target": "raw",
+          "lane": 5,
+          "trial": 1,
+          "seed": 1619905807,
+          "point": [
+            0.9142978315635217,
+            0.8010920131668116,
+            0.2039045976448789,
+            0.8145234299792693,
+            0.7220810536155802,
+            0.9256650501341757
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "physics",
+          "target": "raw",
+          "lane": 0,
+          "trial": 1,
+          "seed": 1754143378,
+          "point": [
+            0.8313731871838117,
+            0.06623196250364727,
+            0.2093804404231956,
+            0.1093047493484739,
+            0.20030787130457095,
+            0.5529946472021318
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "physics",
+          "target": "raw",
+          "lane": 0,
+          "trial": 2,
+          "seed": 1587712982,
+          "point": [
+            0.8313731871838117,
+            0.06623196250364727,
+            0.2093804404231956,
+            0.1093047493484739,
+            0.20030787130457095,
+            0.5529946472021318
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "physics",
+          "target": "raw",
+          "lane": 5,
+          "trial": 0,
+          "seed": 1469243252,
+          "point": [
+            0.23813892002393988,
+            0.4965543880078124,
+            0.6772832015586655,
+            0.6923612481714934,
+            0.06051455287685681,
+            0.46062704699685897
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "raw",
+          "lane": 1,
+          "trial": 1,
+          "seed": 805262235,
+          "point": [
+            0.9284291101681994,
+            0.6721279853837636,
+            0.37714000143127135,
+            0.9131930308090994,
+            0.09738089782286596,
+            0.6108922702852755
+          ]
+        }
+      ]
+    },
+    "threshold": {
+      "searches": 30,
+      "discovered": 17,
+      "fresh_trials": 90,
+      "fresh_breaks": 28,
+      "profiles_with_break": 19,
+      "predict_witness": 8,
+      "breaks_also_solved_by_predict": 7,
+      "targeted": {
+        "n": 90,
+        "methods": {
+          "raw": {
+            "mean": 3130.2679505232513,
+            "mean_steps": 503.3666666666667,
+            "full_length": 16,
+            "wins_vs_release": 12,
+            "ties": 0,
+            "losses_vs_release": 78
+          },
+          "threshold": {
+            "mean": 3637.296584111574,
+            "mean_steps": 560.3444444444444,
+            "full_length": 24,
+            "wins_vs_release": 24,
+            "ties": 0,
+            "losses_vs_release": 66
+          },
+          "release": {
+            "mean": 5502.2434298406015,
+            "mean_steps": 800.4444444444445,
+            "full_length": 55,
+            "wins_vs_release": 0,
+            "ties": 90,
+            "losses_vs_release": 0
+          },
+          "fixed": {
+            "mean": 4168.257132037728,
+            "mean_steps": 625.8111111111111,
+            "full_length": 33,
+            "wins_vs_release": 30,
+            "ties": 0,
+            "losses_vs_release": 60
+          },
+          "carry": {
+            "mean": 2231.443193133378,
+            "mean_steps": 395.3777777777778,
+            "full_length": 7,
+            "wins_vs_release": 14,
+            "ties": 0,
+            "losses_vs_release": 76
+          },
+          "cold": {
+            "mean": 3998.458902321244,
+            "mean_steps": 598.6777777777778,
+            "full_length": 39,
+            "wins_vs_release": 13,
+            "ties": 40,
+            "losses_vs_release": 37
+          },
+          "predict": {
+            "mean": 3699.6311057131893,
+            "mean_steps": 563.8555555555556,
+            "full_length": 25,
+            "wins_vs_release": 22,
+            "ties": 0,
+            "losses_vs_release": 68
+          }
+        }
+      },
+      "by_family": {
+        "burst": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 2964.4640411781866,
+              "mean_steps": 496.8888888888889,
+              "full_length": 2,
+              "wins_vs_release": 1,
+              "ties": 0,
+              "losses_vs_release": 17
+            },
+            "threshold": {
+              "mean": 3750.3474124846084,
+              "mean_steps": 580.7222222222222,
+              "full_length": 4,
+              "wins_vs_release": 6,
+              "ties": 0,
+              "losses_vs_release": 12
+            },
+            "release": {
+              "mean": 5662.770287581783,
+              "mean_steps": 818.8333333333334,
+              "full_length": 11,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 4437.768841499415,
+              "mean_steps": 671.3333333333334,
+              "full_length": 6,
+              "wins_vs_release": 4,
+              "ties": 0,
+              "losses_vs_release": 14
+            },
+            "carry": {
+              "mean": 1375.3210650481576,
+              "mean_steps": 280.94444444444446,
+              "full_length": 0,
+              "wins_vs_release": 1,
+              "ties": 0,
+              "losses_vs_release": 17
+            },
+            "cold": {
+              "mean": 4539.47133674244,
+              "mean_steps": 681.1666666666666,
+              "full_length": 8,
+              "wins_vs_release": 2,
+              "ties": 9,
+              "losses_vs_release": 7
+            },
+            "predict": {
+              "mean": 4416.038586523546,
+              "mean_steps": 664.1111111111111,
+              "full_length": 7,
+              "wins_vs_release": 6,
+              "ties": 0,
+              "losses_vs_release": 12
+            }
+          }
+        },
+        "colored": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 2518.8193409524256,
+              "mean_steps": 453.05555555555554,
+              "full_length": 1,
+              "wins_vs_release": 1,
+              "ties": 0,
+              "losses_vs_release": 17
+            },
+            "threshold": {
+              "mean": 3599.2515884115915,
+              "mean_steps": 549.8333333333334,
+              "full_length": 5,
+              "wins_vs_release": 4,
+              "ties": 0,
+              "losses_vs_release": 14
+            },
+            "release": {
+              "mean": 5944.289421918165,
+              "mean_steps": 855.2777777777778,
+              "full_length": 13,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 4204.517618930906,
+              "mean_steps": 629.9444444444445,
+              "full_length": 7,
+              "wins_vs_release": 5,
+              "ties": 0,
+              "losses_vs_release": 13
+            },
+            "carry": {
+              "mean": 1422.587875604905,
+              "mean_steps": 288.22222222222223,
+              "full_length": 0,
+              "wins_vs_release": 1,
+              "ties": 0,
+              "losses_vs_release": 17
+            },
+            "cold": {
+              "mean": 4055.1347439685615,
+              "mean_steps": 598.0555555555555,
+              "full_length": 9,
+              "wins_vs_release": 1,
+              "ties": 9,
+              "losses_vs_release": 8
+            },
+            "predict": {
+              "mean": 3602.817463289685,
+              "mean_steps": 549.3888888888889,
+              "full_length": 4,
+              "wins_vs_release": 1,
+              "ties": 0,
+              "losses_vs_release": 17
+            }
+          }
+        },
+        "spikes": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 5289.009290476972,
+              "mean_steps": 768.3333333333334,
+              "full_length": 8,
+              "wins_vs_release": 2,
+              "ties": 0,
+              "losses_vs_release": 16
+            },
+            "threshold": {
+              "mean": 4441.2976926285955,
+              "mean_steps": 677.8888888888889,
+              "full_length": 5,
+              "wins_vs_release": 2,
+              "ties": 0,
+              "losses_vs_release": 16
+            },
+            "release": {
+              "mean": 6708.421927966141,
+              "mean_steps": 938.0,
+              "full_length": 16,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 5614.266147170387,
+              "mean_steps": 815.0,
+              "full_length": 11,
+              "wins_vs_release": 6,
+              "ties": 0,
+              "losses_vs_release": 12
+            },
+            "carry": {
+              "mean": 2183.3216452216834,
+              "mean_steps": 386.1111111111111,
+              "full_length": 1,
+              "wins_vs_release": 1,
+              "ties": 0,
+              "losses_vs_release": 17
+            },
+            "cold": {
+              "mean": 6214.179031846078,
+              "mean_steps": 877.6666666666666,
+              "full_length": 14,
+              "wins_vs_release": 3,
+              "ties": 12,
+              "losses_vs_release": 3
+            },
+            "predict": {
+              "mean": 5031.583905582173,
+              "mean_steps": 743.6666666666666,
+              "full_length": 9,
+              "wins_vs_release": 3,
+              "ties": 0,
+              "losses_vs_release": 15
+            }
+          }
+        },
+        "physics": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 3032.727243673356,
+              "mean_steps": 494.44444444444446,
+              "full_length": 3,
+              "wins_vs_release": 3,
+              "ties": 0,
+              "losses_vs_release": 15
+            },
+            "threshold": {
+              "mean": 4380.724380350124,
+              "mean_steps": 669.5555555555555,
+              "full_length": 7,
+              "wins_vs_release": 6,
+              "ties": 0,
+              "losses_vs_release": 12
+            },
+            "release": {
+              "mean": 4945.815495306189,
+              "mean_steps": 732.1111111111111,
+              "full_length": 7,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 4185.371409154581,
+              "mean_steps": 627.1666666666666,
+              "full_length": 6,
+              "wins_vs_release": 6,
+              "ties": 0,
+              "losses_vs_release": 12
+            },
+            "carry": {
+              "mean": 2345.2029806821643,
+              "mean_steps": 410.27777777777777,
+              "full_length": 0,
+              "wins_vs_release": 2,
+              "ties": 0,
+              "losses_vs_release": 16
+            },
+            "cold": {
+              "mean": 3910.71460611609,
+              "mean_steps": 591.7222222222222,
+              "full_length": 7,
+              "wins_vs_release": 7,
+              "ties": 1,
+              "losses_vs_release": 10
+            },
+            "predict": {
+              "mean": 4316.798015839526,
+              "mean_steps": 649.8888888888889,
+              "full_length": 5,
+              "wins_vs_release": 6,
+              "ties": 0,
+              "losses_vs_release": 12
+            }
+          }
+        },
+        "lag_bias": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 1846.3198363353174,
+              "mean_steps": 304.1111111111111,
+              "full_length": 2,
+              "wins_vs_release": 5,
+              "ties": 0,
+              "losses_vs_release": 13
+            },
+            "threshold": {
+              "mean": 2014.8618466829487,
+              "mean_steps": 323.72222222222223,
+              "full_length": 3,
+              "wins_vs_release": 6,
+              "ties": 0,
+              "losses_vs_release": 12
+            },
+            "release": {
+              "mean": 4249.92001643073,
+              "mean_steps": 658.0,
+              "full_length": 8,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 2399.3616434333508,
+              "mean_steps": 385.6111111111111,
+              "full_length": 3,
+              "wins_vs_release": 9,
+              "ties": 0,
+              "losses_vs_release": 9
+            },
+            "carry": {
+              "mean": 3830.7823991099795,
+              "mean_steps": 611.3333333333334,
+              "full_length": 6,
+              "wins_vs_release": 9,
+              "ties": 0,
+              "losses_vs_release": 9
+            },
+            "cold": {
+              "mean": 1272.794792933046,
+              "mean_steps": 244.77777777777777,
+              "full_length": 1,
+              "wins_vs_release": 0,
+              "ties": 9,
+              "losses_vs_release": 9
+            },
+            "predict": {
+              "mean": 1130.9175573310142,
+              "mean_steps": 212.22222222222223,
+              "full_length": 0,
+              "wins_vs_release": 6,
+              "ties": 0,
+              "losses_vs_release": 12
+            }
+          }
+        }
+      },
+      "fresh_examples": [
+        {
+          "panel": "attack",
+          "family": "burst",
+          "target": "threshold",
+          "lane": 0,
+          "trial": 0,
+          "seed": 371757826,
+          "point": [
+            0.6608004698324126,
+            0.43788056851145396,
+            0.42707381385792587,
+            0.24580104886867105,
+            0.9258950618555764,
+            0.4746101677833803
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "burst",
+          "target": "threshold",
+          "lane": 0,
+          "trial": 1,
+          "seed": 1224500864,
+          "point": [
+            0.6608004698324126,
+            0.43788056851145396,
+            0.42707381385792587,
+            0.24580104886867105,
+            0.9258950618555764,
+            0.4746101677833803
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "burst",
+          "target": "threshold",
+          "lane": 1,
+          "trial": 0,
+          "seed": 1149615985,
+          "point": [
+            0.2813470009434288,
+            0.11189759980233194,
+            0.7465976950966864,
+            0.0192023669516741,
+            0.7729364969386219,
+            0.07129672099968576
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "burst",
+          "target": "threshold",
+          "lane": 3,
+          "trial": 2,
+          "seed": 1073747680,
+          "point": [
+            0.7806843978346305,
+            0.7646989958147294,
+            0.20338558105034865,
+            0.7916019654598269,
+            0.1414156641403017,
+            0.0707341753043742
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "burst",
+          "target": "threshold",
+          "lane": 4,
+          "trial": 1,
+          "seed": 1258531826,
+          "point": [
+            0.29498342905560015,
+            0.13306200037557314,
+            0.5648969588931777,
+            0.589208760951214,
+            0.10849798279253786,
+            0.7647730486940822
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "burst",
+          "target": "threshold",
+          "lane": 5,
+          "trial": 2,
+          "seed": 1244947631,
+          "point": [
+            0.7803350027584249,
+            0.5414726335365893,
+            0.7881791341691036,
+            0.5481687314090141,
+            0.6533772339271194,
+            0.21242191848846248
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "threshold",
+          "lane": 1,
+          "trial": 0,
+          "seed": 1060522147,
+          "point": [
+            0.7344382036120308,
+            0.1479233720515588,
+            0.5158974019347735,
+            0.6600816399136431,
+            0.5376394411694942,
+            0.34629923541342966
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "threshold",
+          "lane": 1,
+          "trial": 1,
+          "seed": 1891576618,
+          "point": [
+            0.7344382036120308,
+            0.1479233720515588,
+            0.5158974019347735,
+            0.6600816399136431,
+            0.5376394411694942,
+            0.34629923541342966
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "threshold",
+          "lane": 1,
+          "trial": 2,
+          "seed": 1245945964,
+          "point": [
+            0.7344382036120308,
+            0.1479233720515588,
+            0.5158974019347735,
+            0.6600816399136431,
+            0.5376394411694942,
+            0.34629923541342966
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "threshold",
+          "lane": 3,
+          "trial": 0,
+          "seed": 1780725326,
+          "point": [
+            0.44154535862871147,
+            0.25604864202190614,
+            0.04145018360753272,
+            0.5708137896774448,
+            0.1848975059492488,
+            0.3913055733521781
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "threshold",
+          "lane": 5,
+          "trial": 2,
+          "seed": 1866123825,
+          "point": [
+            0.5979316119213637,
+            0.8351249537305269,
+            0.8524527027640857,
+            0.10934895947776435,
+            0.14993711720447422,
+            0.4885622720253976
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "spikes",
+          "target": "threshold",
+          "lane": 0,
+          "trial": 0,
+          "seed": 561301569,
+          "point": [
+            0.8165909924533123,
+            0.6168925095814811,
+            0.5566190965553721,
+            0.8983617716581871,
+            0.6860259913753524,
+            0.6554527131188959
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "spikes",
+          "target": "threshold",
+          "lane": 1,
+          "trial": 1,
+          "seed": 225112730,
+          "point": [
+            0.3748993202104578,
+            0.9558821098877475,
+            0.2168783765260438,
+            0.8707753546727975,
+            0.5514982665492324,
+            0.60945919105544
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "spikes",
+          "target": "threshold",
+          "lane": 1,
+          "trial": 2,
+          "seed": 1810524278,
+          "point": [
+            0.3748993202104578,
+            0.9558821098877475,
+            0.2168783765260438,
+            0.8707753546727975,
+            0.5514982665492324,
+            0.60945919105544
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "spikes",
+          "target": "threshold",
+          "lane": 4,
+          "trial": 2,
+          "seed": 1282369625,
+          "point": [
+            0.7626239985475166,
+            0.5819042463258718,
+            0.9558980620832925,
+            0.774397982712096,
+            0.7265475656300712,
+            0.5483266420833927
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "spikes",
+          "target": "threshold",
+          "lane": 5,
+          "trial": 0,
+          "seed": 311506900,
+          "point": [
+            0.4336086367080625,
+            0.26377083871893714,
+            0.6357296702211006,
+            0.8262680625533008,
+            0.6416393276497162,
+            0.7178855795504897
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "spikes",
+          "target": "threshold",
+          "lane": 5,
+          "trial": 1,
+          "seed": 765709313,
+          "point": [
+            0.4336086367080625,
+            0.26377083871893714,
+            0.6357296702211006,
+            0.8262680625533008,
+            0.6416393276497162,
+            0.7178855795504897
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "physics",
+          "target": "threshold",
+          "lane": 1,
+          "trial": 0,
+          "seed": 990439922,
+          "point": [
+            0.36939221430693303,
+            0.36510653367643786,
+            0.11514141583003379,
+            0.7723592782966431,
+            0.6333760763821521,
+            0.5916888717018354
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "physics",
+          "target": "threshold",
+          "lane": 2,
+          "trial": 1,
+          "seed": 1557802862,
+          "point": [
+            0.4081083257201066,
+            0.8601059904451713,
+            0.5277405375976039,
+            0.2741175926278586,
+            0.22342323664604224,
+            0.56607202888954
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "threshold",
+          "lane": 0,
+          "trial": 0,
+          "seed": 1886991936,
+          "point": [
+            0.036798123713044584,
+            0.48581705583873813,
+            0.1736786457393673,
+            0.3843371075525316,
+            0.08780337969313501,
+            0.1368279035434653
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "threshold",
+          "lane": 0,
+          "trial": 1,
+          "seed": 1853409163,
+          "point": [
+            0.036798123713044584,
+            0.48581705583873813,
+            0.1736786457393673,
+            0.3843371075525316,
+            0.08780337969313501,
+            0.1368279035434653
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "threshold",
+          "lane": 0,
+          "trial": 2,
+          "seed": 581580376,
+          "point": [
+            0.036798123713044584,
+            0.48581705583873813,
+            0.1736786457393673,
+            0.3843371075525316,
+            0.08780337969313501,
+            0.1368279035434653
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "threshold",
+          "lane": 2,
+          "trial": 0,
+          "seed": 1072821794,
+          "point": [
+            0.9394260685313038,
+            0.426512096419181,
+            0.20281909907179962,
+            0.6389765298539044,
+            0.5668232676829686,
+            0.5585713742372838
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "threshold",
+          "lane": 3,
+          "trial": 1,
+          "seed": 394281285,
+          "point": [
+            0.9344056155647256,
+            0.8535567461166939,
+            0.6211736362154543,
+            0.08632628049136482,
+            0.06995124326218316,
+            0.5456402091465034
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "threshold",
+          "lane": 4,
+          "trial": 1,
+          "seed": 679358844,
+          "point": [
+            0.7339411476851726,
+            0.25757903193025466,
+            0.5535583241074467,
+            0.6992493391707935,
+            0.32373341156060054,
+            0.5043812270234734
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "threshold",
+          "lane": 5,
+          "trial": 0,
+          "seed": 744041563,
+          "point": [
+            0.6903006183883633,
+            0.4194795922603888,
+            0.007860799772818394,
+            0.12564226167259052,
+            0.05250083864952515,
+            0.027950641438089008
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "threshold",
+          "lane": 5,
+          "trial": 1,
+          "seed": 251092331,
+          "point": [
+            0.6903006183883633,
+            0.4194795922603888,
+            0.007860799772818394,
+            0.12564226167259052,
+            0.05250083864952515,
+            0.027950641438089008
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "threshold",
+          "lane": 5,
+          "trial": 2,
+          "seed": 1485020446,
+          "point": [
+            0.6903006183883633,
+            0.4194795922603888,
+            0.007860799772818394,
+            0.12564226167259052,
+            0.05250083864952515,
+            0.027950641438089008
+          ]
+        }
+      ]
+    },
+    "release": {
+      "searches": 30,
+      "discovered": 10,
+      "fresh_trials": 90,
+      "fresh_breaks": 9,
+      "profiles_with_break": 7,
+      "predict_witness": 3,
+      "breaks_also_solved_by_predict": 2,
+      "targeted": {
+        "n": 90,
+        "methods": {
+          "raw": {
+            "mean": 3742.017330273149,
+            "mean_steps": 592.6111111111111,
+            "full_length": 18,
+            "wins_vs_release": 30,
+            "ties": 0,
+            "losses_vs_release": 60
+          },
+          "threshold": {
+            "mean": 4591.203869869911,
+            "mean_steps": 695.9888888888889,
+            "full_length": 37,
+            "wins_vs_release": 35,
+            "ties": 0,
+            "losses_vs_release": 55
+          },
+          "release": {
+            "mean": 4689.419040103865,
+            "mean_steps": 699.5888888888888,
+            "full_length": 41,
+            "wins_vs_release": 0,
+            "ties": 90,
+            "losses_vs_release": 0
+          },
+          "fixed": {
+            "mean": 3936.1948162618655,
+            "mean_steps": 609.9444444444445,
+            "full_length": 25,
+            "wins_vs_release": 39,
+            "ties": 0,
+            "losses_vs_release": 51
+          },
+          "carry": {
+            "mean": 2216.489566418131,
+            "mean_steps": 396.6666666666667,
+            "full_length": 5,
+            "wins_vs_release": 19,
+            "ties": 0,
+            "losses_vs_release": 71
+          },
+          "cold": {
+            "mean": 4461.122361492602,
+            "mean_steps": 670.8888888888889,
+            "full_length": 38,
+            "wins_vs_release": 17,
+            "ties": 53,
+            "losses_vs_release": 20
+          },
+          "predict": {
+            "mean": 4397.221719305842,
+            "mean_steps": 674.5333333333333,
+            "full_length": 29,
+            "wins_vs_release": 38,
+            "ties": 0,
+            "losses_vs_release": 52
+          }
+        }
+      },
+      "by_family": {
+        "burst": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 3593.015924699544,
+              "mean_steps": 572.8888888888889,
+              "full_length": 2,
+              "wins_vs_release": 5,
+              "ties": 0,
+              "losses_vs_release": 13
+            },
+            "threshold": {
+              "mean": 5273.799474792659,
+              "mean_steps": 782.9444444444445,
+              "full_length": 9,
+              "wins_vs_release": 8,
+              "ties": 0,
+              "losses_vs_release": 10
+            },
+            "release": {
+              "mean": 5408.707930868457,
+              "mean_steps": 788.8888888888889,
+              "full_length": 10,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 3594.0849765267835,
+              "mean_steps": 560.7777777777778,
+              "full_length": 5,
+              "wins_vs_release": 4,
+              "ties": 0,
+              "losses_vs_release": 14
+            },
+            "carry": {
+              "mean": 1781.1061200519227,
+              "mean_steps": 338.1111111111111,
+              "full_length": 0,
+              "wins_vs_release": 1,
+              "ties": 0,
+              "losses_vs_release": 17
+            },
+            "cold": {
+              "mean": 5126.968515608024,
+              "mean_steps": 756.8333333333334,
+              "full_length": 9,
+              "wins_vs_release": 4,
+              "ties": 11,
+              "losses_vs_release": 3
+            },
+            "predict": {
+              "mean": 4917.3776873102715,
+              "mean_steps": 749.1111111111111,
+              "full_length": 6,
+              "wins_vs_release": 7,
+              "ties": 0,
+              "losses_vs_release": 11
+            }
+          }
+        },
+        "colored": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 3138.2257058626333,
+              "mean_steps": 518.2222222222222,
+              "full_length": 1,
+              "wins_vs_release": 4,
+              "ties": 0,
+              "losses_vs_release": 14
+            },
+            "threshold": {
+              "mean": 4429.6233034250945,
+              "mean_steps": 676.6111111111111,
+              "full_length": 5,
+              "wins_vs_release": 5,
+              "ties": 0,
+              "losses_vs_release": 13
+            },
+            "release": {
+              "mean": 5433.608536591498,
+              "mean_steps": 794.1666666666666,
+              "full_length": 10,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 4599.47299571285,
+              "mean_steps": 698.0555555555555,
+              "full_length": 4,
+              "wins_vs_release": 7,
+              "ties": 0,
+              "losses_vs_release": 11
+            },
+            "carry": {
+              "mean": 2340.4310520781564,
+              "mean_steps": 416.22222222222223,
+              "full_length": 2,
+              "wins_vs_release": 1,
+              "ties": 0,
+              "losses_vs_release": 17
+            },
+            "cold": {
+              "mean": 4940.634015324362,
+              "mean_steps": 729.8888888888889,
+              "full_length": 10,
+              "wins_vs_release": 1,
+              "ties": 13,
+              "losses_vs_release": 4
+            },
+            "predict": {
+              "mean": 4258.449939512524,
+              "mean_steps": 659.8333333333334,
+              "full_length": 5,
+              "wins_vs_release": 6,
+              "ties": 0,
+              "losses_vs_release": 12
+            }
+          }
+        },
+        "spikes": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 5562.348537143698,
+              "mean_steps": 801.8888888888889,
+              "full_length": 10,
+              "wins_vs_release": 4,
+              "ties": 0,
+              "losses_vs_release": 14
+            },
+            "threshold": {
+              "mean": 6478.430515329149,
+              "mean_steps": 917.0555555555555,
+              "full_length": 14,
+              "wins_vs_release": 2,
+              "ties": 0,
+              "losses_vs_release": 16
+            },
+            "release": {
+              "mean": 6673.569174861808,
+              "mean_steps": 927.1111111111111,
+              "full_length": 15,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 5278.093758168786,
+              "mean_steps": 763.0555555555555,
+              "full_length": 11,
+              "wins_vs_release": 4,
+              "ties": 0,
+              "losses_vs_release": 14
+            },
+            "carry": {
+              "mean": 2126.7675428652906,
+              "mean_steps": 373.8333333333333,
+              "full_length": 1,
+              "wins_vs_release": 0,
+              "ties": 0,
+              "losses_vs_release": 18
+            },
+            "cold": {
+              "mean": 7012.42498021473,
+              "mean_steps": 970.8888888888889,
+              "full_length": 16,
+              "wins_vs_release": 5,
+              "ties": 9,
+              "losses_vs_release": 4
+            },
+            "predict": {
+              "mean": 6442.487041323318,
+              "mean_steps": 908.3888888888889,
+              "full_length": 13,
+              "wins_vs_release": 5,
+              "ties": 0,
+              "losses_vs_release": 13
+            }
+          }
+        },
+        "physics": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 3636.7731795284976,
+              "mean_steps": 591.0,
+              "full_length": 4,
+              "wins_vs_release": 9,
+              "ties": 0,
+              "losses_vs_release": 9
+            },
+            "threshold": {
+              "mean": 3692.8166286362957,
+              "mean_steps": 576.4444444444445,
+              "full_length": 6,
+              "wins_vs_release": 8,
+              "ties": 0,
+              "losses_vs_release": 10
+            },
+            "release": {
+              "mean": 3772.607205211392,
+              "mean_steps": 588.3333333333334,
+              "full_length": 6,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 3538.570300553944,
+              "mean_steps": 557.0,
+              "full_length": 3,
+              "wins_vs_release": 11,
+              "ties": 0,
+              "losses_vs_release": 7
+            },
+            "carry": {
+              "mean": 2359.315770965102,
+              "mean_steps": 419.1111111111111,
+              "full_length": 2,
+              "wins_vs_release": 7,
+              "ties": 0,
+              "losses_vs_release": 11
+            },
+            "cold": {
+              "mean": 3004.9053055500895,
+              "mean_steps": 476.77777777777777,
+              "full_length": 3,
+              "wins_vs_release": 5,
+              "ties": 5,
+              "losses_vs_release": 8
+            },
+            "predict": {
+              "mean": 3425.4094763922226,
+              "mean_steps": 543.7777777777778,
+              "full_length": 4,
+              "wins_vs_release": 11,
+              "ties": 0,
+              "losses_vs_release": 7
+            }
+          }
+        },
+        "lag_bias": {
+          "n": 18,
+          "methods": {
+            "raw": {
+              "mean": 2779.7233041313707,
+              "mean_steps": 479.05555555555554,
+              "full_length": 1,
+              "wins_vs_release": 8,
+              "ties": 0,
+              "losses_vs_release": 10
+            },
+            "threshold": {
+              "mean": 3081.3494271663535,
+              "mean_steps": 526.8888888888889,
+              "full_length": 3,
+              "wins_vs_release": 12,
+              "ties": 0,
+              "losses_vs_release": 6
+            },
+            "release": {
+              "mean": 2158.6023529861686,
+              "mean_steps": 399.44444444444446,
+              "full_length": 0,
+              "wins_vs_release": 0,
+              "ties": 18,
+              "losses_vs_release": 0
+            },
+            "fixed": {
+              "mean": 2670.752050346963,
+              "mean_steps": 470.8333333333333,
+              "full_length": 2,
+              "wins_vs_release": 13,
+              "ties": 0,
+              "losses_vs_release": 5
+            },
+            "carry": {
+              "mean": 2474.827346130184,
+              "mean_steps": 436.05555555555554,
+              "full_length": 0,
+              "wins_vs_release": 10,
+              "ties": 0,
+              "losses_vs_release": 8
+            },
+            "cold": {
+              "mean": 2220.678990765808,
+              "mean_steps": 420.05555555555554,
+              "full_length": 0,
+              "wins_vs_release": 2,
+              "ties": 15,
+              "losses_vs_release": 1
+            },
+            "predict": {
+              "mean": 2942.3844519908757,
+              "mean_steps": 511.55555555555554,
+              "full_length": 1,
+              "wins_vs_release": 9,
+              "ties": 0,
+              "losses_vs_release": 9
+            }
+          }
+        }
+      },
+      "fresh_examples": [
+        {
+          "panel": "attack",
+          "family": "burst",
+          "target": "release",
+          "lane": 2,
+          "trial": 0,
+          "seed": 864695145,
+          "point": [
+            0.7564462842202332,
+            0.24872173262949437,
+            0.5880298943657755,
+            0.6396410493537911,
+            0.7845254882578152,
+            0.852094717175735
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "burst",
+          "target": "release",
+          "lane": 2,
+          "trial": 2,
+          "seed": 330444646,
+          "point": [
+            0.7564462842202332,
+            0.24872173262949437,
+            0.5880298943657755,
+            0.6396410493537911,
+            0.7845254882578152,
+            0.852094717175735
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "colored",
+          "target": "release",
+          "lane": 0,
+          "trial": 0,
+          "seed": 1623774366,
+          "point": [
+            0.6873422207915642,
+            0.6839366239974964,
+            0.5571741873358589,
+            0.7012941467569045,
+            0.7733522944672317,
+            0.11578577351007613
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "spikes",
+          "target": "release",
+          "lane": 0,
+          "trial": 1,
+          "seed": 1503108593,
+          "point": [
+            0.026517357348157855,
+            0.44860919112398556,
+            0.02734924761904356,
+            0.6054439170090827,
+            0.8368055388562334,
+            0.4131789263345341
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "physics",
+          "target": "release",
+          "lane": 4,
+          "trial": 1,
+          "seed": 639149433,
+          "point": [
+            0.5983435701934404,
+            0.18551615949838252,
+            0.38130276204520674,
+            0.9406372793593204,
+            0.8379054276827751,
+            0.5006693068932988
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "release",
+          "lane": 0,
+          "trial": 0,
+          "seed": 745916840,
+          "point": [
+            0.37989827794991293,
+            0.6280871678964096,
+            0.7965769713664126,
+            0.6224000896844022,
+            0.8227527225871675,
+            0.061506290086483895
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "release",
+          "lane": 1,
+          "trial": 0,
+          "seed": 239196040,
+          "point": [
+            0.19973244343427765,
+            0.5205783671819562,
+            0.4536346075144938,
+            0.7495257230630846,
+            0.10317864494482665,
+            0.7766748272759478
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "release",
+          "lane": 3,
+          "trial": 0,
+          "seed": 194967707,
+          "point": [
+            0.5548206733783723,
+            0.8899463551196474,
+            0.11990904774437683,
+            0.4429170159318737,
+            0.6762797748356768,
+            0.004425199364012755
+          ]
+        },
+        {
+          "panel": "attack",
+          "family": "lag_bias",
+          "target": "release",
+          "lane": 3,
+          "trial": 1,
+          "seed": 1465784436,
+          "point": [
+            0.5548206733783723,
+            0.8899463551196474,
+            0.11990904774437683,
+            0.4429170159318737,
+            0.6762797748356768,
+            0.004425199364012755
+          ]
+        }
+      ]
+    }
+  }
+}
