@@ -1,0 +1,382 @@
+{
+  "earlier": {
+    "all": {
+      "n": 288,
+      "mean": -44.70433748802852,
+      "worst": -6299.001747602463,
+      "wins": 41,
+      "losses": 20
+    },
+    "per_family": {
+      "offset": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "latency": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "drift_lag": {
+        "n": 24,
+        "mean": -87.5762082183082,
+        "worst": -1646.9157137018537,
+        "wins": 0,
+        "losses": 3
+      },
+      "lag_bias": {
+        "n": 24,
+        "mean": -3.0491370969220575,
+        "worst": -73.17929032612938,
+        "wins": 0,
+        "losses": 1
+      },
+      "glitches": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "traction": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "permanent": {
+        "n": 24,
+        "mean": -7.794995875693303,
+        "worst": -187.07990101663927,
+        "wins": 0,
+        "losses": 1
+      },
+      "intermittent": {
+        "n": 24,
+        "mean": -262.45840615010263,
+        "worst": -6299.001747602463,
+        "wins": 0,
+        "losses": 1
+      },
+      "blocks": {
+        "n": 24,
+        "mean": -258.90363405224144,
+        "worst": -6213.687217253795,
+        "wins": 0,
+        "losses": 1
+      },
+      "unload": {
+        "n": 24,
+        "mean": 178.0873021469914,
+        "worst": -408.9173594693402,
+        "wins": 21,
+        "losses": 3
+      },
+      "surface": {
+        "n": 24,
+        "mean": -21.7343562882949,
+        "worst": -1594.2487548034424,
+        "wins": 17,
+        "losses": 7
+      },
+      "combined": {
+        "n": 24,
+        "mean": -73.02261432177106,
+        "worst": -2051.3799772753273,
+        "wins": 3,
+        "losses": 3
+      }
+    }
+  },
+  "timing": {
+    "all": {
+      "n": 288,
+      "mean": 5.110539524383812,
+      "worst": -2051.3799772753273,
+      "wins": 41,
+      "losses": 16
+    },
+    "per_family": {
+      "offset": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "latency": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "drift_lag": {
+        "n": 24,
+        "mean": -18.954720147397627,
+        "worst": -232.17449687034878,
+        "wins": 0,
+        "losses": 2
+      },
+      "lag_bias": {
+        "n": 24,
+        "mean": -3.0491370969220575,
+        "worst": -73.17929032612938,
+        "wins": 0,
+        "losses": 1
+      },
+      "glitches": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "traction": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "permanent": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "intermittent": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "blocks": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "unload": {
+        "n": 24,
+        "mean": 178.0873021469914,
+        "worst": -408.9173594693402,
+        "wins": 21,
+        "losses": 3
+      },
+      "surface": {
+        "n": 24,
+        "mean": -21.7343562882949,
+        "worst": -1594.2487548034424,
+        "wins": 17,
+        "losses": 7
+      },
+      "combined": {
+        "n": 24,
+        "mean": -73.02261432177106,
+        "worst": -2051.3799772753273,
+        "wins": 3,
+        "losses": 3
+      }
+    }
+  },
+  "phase": {
+    "all": {
+      "n": 288,
+      "mean": -14.231390789565701,
+      "worst": -6299.001747602463,
+      "wins": 52,
+      "losses": 8
+    },
+    "per_family": {
+      "offset": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "latency": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "drift_lag": {
+        "n": 24,
+        "mean": -87.5762082183082,
+        "worst": -1646.9157137018537,
+        "wins": 0,
+        "losses": 3
+      },
+      "lag_bias": {
+        "n": 24,
+        "mean": -3.0491370969220575,
+        "worst": -73.17929032612938,
+        "wins": 0,
+        "losses": 1
+      },
+      "glitches": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "traction": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "permanent": {
+        "n": 24,
+        "mean": -7.794995875693303,
+        "worst": -187.07990101663927,
+        "wins": 0,
+        "losses": 1
+      },
+      "intermittent": {
+        "n": 24,
+        "mean": -262.45840615010263,
+        "worst": -6299.001747602463,
+        "wins": 0,
+        "losses": 1
+      },
+      "blocks": {
+        "n": 24,
+        "mean": -258.90363405224144,
+        "worst": -6213.687217253795,
+        "wins": 0,
+        "losses": 1
+      },
+      "unload": {
+        "n": 24,
+        "mean": 259.19093067755693,
+        "worst": 144.86119551220054,
+        "wins": 24,
+        "losses": 0
+      },
+      "surface": {
+        "n": 24,
+        "mean": 155.51965269759725,
+        "worst": -37.05995082136724,
+        "wins": 23,
+        "losses": 1
+      },
+      "combined": {
+        "n": 24,
+        "mean": 34.295108543325114,
+        "worst": 0.0,
+        "wins": 5,
+        "losses": 0
+      }
+    }
+  },
+  "both": {
+    "all": {
+      "n": 288,
+      "mean": 35.58348622284663,
+      "worst": -232.17449687034878,
+      "wins": 52,
+      "losses": 4
+    },
+    "per_family": {
+      "offset": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "latency": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "drift_lag": {
+        "n": 24,
+        "mean": -18.954720147397627,
+        "worst": -232.17449687034878,
+        "wins": 0,
+        "losses": 2
+      },
+      "lag_bias": {
+        "n": 24,
+        "mean": -3.0491370969220575,
+        "worst": -73.17929032612938,
+        "wins": 0,
+        "losses": 1
+      },
+      "glitches": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "traction": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "permanent": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "intermittent": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "blocks": {
+        "n": 24,
+        "mean": 0.0,
+        "worst": 0.0,
+        "wins": 0,
+        "losses": 0
+      },
+      "unload": {
+        "n": 24,
+        "mean": 259.19093067755693,
+        "worst": 144.86119551220054,
+        "wins": 24,
+        "losses": 0
+      },
+      "surface": {
+        "n": 24,
+        "mean": 155.51965269759725,
+        "worst": -37.05995082136724,
+        "wins": 23,
+        "losses": 1
+      },
+      "combined": {
+        "n": 24,
+        "mean": 34.295108543325114,
+        "worst": 0.0,
+        "wins": 5,
+        "losses": 0
+      }
+    }
+  }
+}
