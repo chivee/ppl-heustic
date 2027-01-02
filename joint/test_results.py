@@ -35,3 +35,15 @@ class Audit(unittest.TestCase):
                 self.assertTrue(0 <= v["frames"] <= length)
                 self.assertTrue(0 <= v["sums"][0] <= v["frames"])
                 self.assertTrue(all(x >= 0 for x in v["sums"]))
+
+    def test_post_disclosure_interventions(self):
+        log, picks = score.verify()
+        data = list(map(json.loads, (RESULTS / "ablation.jsonl").read_text().splitlines()))
+        for c, r in zip(picks, data, strict=True):
+            self.assertEqual((c.seed, c.family), (r["seed"], r["family"]))
+            self.assertEqual(set(r["rows"]), {"height", "pitch", "limited"})
+            for row in r["rows"].values():
+                score.outcome({k: row[k] for k in ("score", "steps")})
+                self.assertTrue(0 <= row["uses"] <= max(0, row["steps"] - 80))
+                if not log[c]["joint"]["uses"]:
+                    self.assertEqual(row, log[c]["joint"])
