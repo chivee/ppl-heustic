@@ -1,0 +1,20 @@
+{
+  "raw": {
+    "median_gap": -167.13663044896975,
+    "both_full": 782,
+    "gap_when_both_full": -180.42744200110084,
+    "gap_other": 2563.169058015087
+  },
+  "threshold": {
+    "median_gap": -174.9327020460978,
+    "both_full": 775,
+    "gap_when_both_full": -176.55523811458505,
+    "gap_other": 2664.207557349803
+  },
+  "median5": {
+    "median_gap": 475.67416534189533,
+    "both_full": 870,
+    "gap_when_both_full": 474.20492130417773,
+    "gap_other": 2002.5663518782633
+  }
+}

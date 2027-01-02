@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drive · 同一个决策点，两档反馈</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:4vw;font:16px/1.6 system-ui,sans-serif;color:#153348;background:#f7f8f4}
+h1{font-size:clamp(25px,4vw,39px);margin:6px 0 12px;line-height:1.25}h2{font-size:18px;margin:0}p{margin:8px 0 15px}
+small,.muted{color:#526573}small{font-size:13px}header{color:#00765f;font-size:14px;font-weight:700;letter-spacing:2px}
+.card{border:1px solid #d4dedc;background:white;border-radius:12px;padding:20px;margin-top:18px}
+.row,.filters,.digits,.charts{display:flex;gap:24px;flex-wrap:wrap;align-items:center}.charts{align-items:stretch}.charts>div{flex:1 1 340px;min-width:0}
+.row>label{flex:1 1 260px}select,button,input{accent-color:#007569;font:inherit;color:inherit}button,select{cursor:pointer;background:white;padding:4px 10px;border:1px solid #a8bbb8;border-radius:5px}button{margin-left:auto}
+.filters{gap:10px;margin-top:22px}.digits{gap:12px;margin:16px 0;align-items:stretch}.digits>div{flex:1 1 145px;padding:12px 16px;border-left:3px solid #08776e;background:#e9f2ef}
+input{width:100%}b,output{font-variant-numeric:tabular-nums}output{float:right;font-weight:700}b{font-size:25px;display:block}
+svg{display:block;width:100%;font:12px system-ui;overflow:visible;margin:10px auto}line{stroke:#dae1e2}text{fill:#506773}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #dfe7e6;padding:5px 0;text-align:right}td:first-child,th:first-child{text-align:left}
+@media(max-width:600px){.card{padding:14px}.row{gap:12px}.digits>div{padding:6px 8px;flex-basis:120px}.filters{font-size:14px}table{font-size:14px}}
+</style>
+<header>DRIVE　/　Walker2d</header>
+<h1>预测更准，哪几局会改变动作？</h1>
+<p>拖动滑块，在旧冲量后验和新负载后验之间分配权重。每局都从同一决策点试过两档反馈，图中按你的选择读取真实的闭环回报。仅用于探索，正式检验使用冻结设置。</p>
+<div class="filters">
+<select id="panel" aria-label="盲测组"><option value="">两组一起</option><option value="0">A 组</option><option value="1">B 组 · 较晚变化</option></select>
+<select id="group" aria-label="地面"><option value="">全部地面</option><option value="level">原摩擦</option><option value="slip">低摩擦</option><option value="grip">高摩擦</option><option value="bias">摩擦变化及偏差</option></select>
+<select id="mass" aria-label="负载"><option value="">两种负载</option><option value="0">原质量</option><option value="1">减重</option></select>
+<button id="reset">恢复冻结设置</button>
+</div>
+<div class="card">
+<div class="row">
+<label>新后验权重 <output id="wt"></output><input id="weight" type="range" min="0" max="100" step="1" value="100"></label>
+<label>提速概率门槛 <output id="pt"></output><input id="cut" type="range" min="1" max="99" value="75"></label>
+</div>
+<div class="digits" aria-live="polite">
+<div><small>减重概率均方误差</small><b id="brier"></b></div>
+<div><small>整局平均回报</small><b id="reward"></b></div>
+<div><small>对旧后验的平均分差</small><b id="delta"></b></div>
+<div><small>改选另一档的局数</small><b id="switch"></b></div>
+</div>
+<div class="charts">
+<div><h2>减重概率误差　↓</h2><svg id="err" role="img" aria-label="后验权重变化下的概率误差"></svg></div>
+<div><h2>相对旧后验的分差　↑</h2><svg id="gain" role="img" aria-label="后验权重变化下的回报差"></svg></div>
+</div>
+<small id="caption"></small>
+</div>
+<div class="card">
+<h2>动作变化对回报的贡献</h2>
+<table><thead><tr><th>旧后验 → 当前</th><th>局数</th><th>得分更多</th><th>得分更少</th><th>贡献分</th></tr></thead><tbody id="body"></tbody></table>
+<p id="compare"></p>
+<small>两种方法共用当前门槛。减重概率严格高于门槛才提速。每行贡献为该行总分差除以筛选后的全部局数。概率误差只用到达决策点的局，回报包括未到达的局。事后最优按两档实测回报逐局取高，真实控制器无法预知。</small>
+</div>
+<p class="muted">本页离线运行。调整门槛或筛选条件后的比较未做多重校正，不构成新的盲测证据。</p>
+<script>
+const data=__BRANCHES__, el=id=>document.getElementById(id), put=(id,text)=>el(id).textContent=text;
+const signed=n=>(n>0?'+':'')+n.toFixed(2);
+function evaluate(rows,w,c){
+ let d=0,err=0,total=0,reach=0,safe=0,fast=0,best=0;
+ const groups=[[0,0,0,0],[0,0,0,0],[0,0,0,0]];
+ for (const [i,panel,g,l,q,p,a,b] of rows){
+   let before=false,after=false;
+   if(q!==null){const z=(1-w)*q+w*p; reach++;err+=(l-z)**2; before=q>c;after=z>c}
+   const r=after?b:a,delta=r-(before?b:a),s=groups[after===before?2:after?0:1];
+   s[0]++; s[1]+=Number(delta>0);s[2]+=Number(delta<0);s[3]+=delta/rows.length;
+   d+=delta;total+=r;safe+=a;fast+=b;best+=Math.max(a,b)
+ }
+ const n=rows.length;
+ return {err:err/Math.max(1,reach),gap:d/n,mean:total/n,reach,groups,safe:safe/n,fast:fast/n,best:best/n}
+}
+function draw(id,values,k,color){
+ const node=el(id), lo=Math.min(0,...values),hi=Math.max(.00001,...values),x=i=>57+i*3.16,y=v=>164-144*(v-lo)/(hi-lo);
+ const at=v=>v.toFixed(id==='err'?4:1);
+ let shapes='';
+ for(let i=0;i<4;i++){
+   const v=lo+i*(hi-lo)/3;
+   shapes+='<line x1="57" x2="373" y1="'+y(v)+'" y2="'+y(v)+'"/><text x="50" y="'+(y(v)+4)+'" text-anchor="end">'+at(v)+'</text>';
+ }
+ if(lo<0&&hi>0)shapes+='<path stroke="#647785" stroke-dasharray="3 3" d="M57 '+y(0)+' h316"/>';
+ shapes+='<polyline stroke="'+color+'" stroke-width="2.5" fill="none" points="'+values.map((v,i)=>x(i)+','+y(v)).join(' ')+'"/>';
+ shapes+='<path stroke="'+color+'" stroke-dasharray="4 4" d="M'+x(k)+' 15 V168"/><circle fill="'+color+'" stroke="white" stroke-width="1.5" cx="'+x(k)+'" cy="'+y(values[k])+'" r="5"/>';
+ shapes+='<text x="57" y="186">0% 旧后验</text><text x="215" y="186" text-anchor="middle">50%</text><text x="373" y="186" text-anchor="end">新后验 100%</text>';
+ node.setAttribute('viewBox','0 0 388 195');node.innerHTML=shapes
+}
+function update(){
+ const ids=['panel','group','mass'], rows=data.filter(r=>ids.every((id,j)=>!el(id).value||String(r[j+1])===el(id).value));
+ const k=+el('weight').value,c=+el('cut').value;
+ put('wt',k+'%');put('pt',c+'%');
+ const path=Array.from({length:101},(_,i)=>evaluate(rows,i/100,c/100)), s=path[k];
+ put('brier',s.err.toFixed(5));put('reward',s.mean.toFixed(2));put('delta',signed(s.gap));put('switch',s.groups[0][0]+s.groups[1][0]);
+ put('caption','共 '+rows.length+' 局，其中 '+s.reach+' 局到达决策点。横轴为新后验权重。门槛保持在 '+c+'%。');
+ draw('err',path.map(v=>v.err),k,'#6b6196');draw('gain',path.map(v=>v.gap),k,'#00766b');
+ el('body').innerHTML=s.groups.map(([n,a,b,d],i)=>'<tr><td>'+['常规 → 提速','提速 → 常规','不变'][i]+'</td><td>'+n+'</td><td>'+a+'</td><td>'+b+'</td><td>'+signed(d)+'</td></tr>').join('');
+ put('compare','固定常规档均分 '+s.safe.toFixed(2)+'，固定提速档 '+s.fast.toFixed(2)+'，事后最优 '+s.best.toFixed(2)+'。')
+}
+for(const id of ['weight','cut','panel','group','mass'])el(id).oninput=update;
+el('reset').onclick=()=>{for(const id of ['panel','group','mass'])el(id).value='';el('cut').value=75;el('weight').value=100;update()};
+update();
+</script>
+</html>

@@ -1,5 +1,11 @@
 # 历史规律还可信吗？
 
+**[Drive · 更准确的概率推断何时能增加控制回报？](drive/README.md)**
+
+Walker2d 上固定两档反馈和选档规则，只换质量后验。[首轮 1024 局](drive/results/summary.json)中，质量平均绝对误差下降 70.4%，平均多得 **49.22 分**，七项主比较都通过。原质量下提速平均亏 193 分，减重后提速平均赚 279 分。正常 256 局逐局与 HL 原版一致。
+
+利用历史数据重新校准旧方法的门槛后，[另用 2048 局独立复核](drive/README.md#独立复核结果)。相对校准后的旧冲量后验只领先 **3.53 分**，校正区间 [−2.65, +9.38]。更严格的两项复核只通过一项。对同一新读数用等价阈值能逐局复现新策略选档。[交互分析](drive/results/explore.html) · [复核图](drive/results/confirmation.png) · [复现](drive/reproduce.md)
+
 **[v0.6.0-rc1 · Cadence 在两组同种子主动攻击中都达到均分目标](cadence/README.md)**
 
 冻结同一个 Walker2d 程序，在两组各 288 个新初态上运行 38616 局。每组的六种攻击目标下，均分都高于标准 code、简单阈值和五次滚动中位数。**两组分别 18/18，合并 18/18，联合校正区间下界为正 16/18。** 正常 256 局逐局与原版一致，原始四例都走满。全部 1815 个不同获选点重放一致。[预注册](cadence/protocol.md) · [评分](cadence/results/summary.json) · [九个反例](cadence/results/failures.jsonl) · [复现](cadence/reproduce.md)
