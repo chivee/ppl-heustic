@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 478" width="1100" height="478" role="img" aria-labelledby="title desc">
+<title id="title">Belief 对各问题最低伪遗憾基线的优势</title>
+<desc id="desc">点表示平均伪遗憾减少量，线表示各组分别校正 24 项比较后的区间。两组最小的优势都出现在 P3。</desc>
+<rect width="1100" height="478" rx="14" fill="#f7fafc"/>
+<g font-family="system-ui, Noto Sans CJK SC, sans-serif" font-size="16" fill="#173144">
+<text x="28" y="39" font-size="24" font-weight="700" text-anchor="start" fill="#173144">对各问题最强基线，平均少损失多少奖励？</text>
+<text x="28" y="68" font-size="16" font-weight="400" text-anchor="start" fill="#173144">以累计伪遗憾之差衡量，越靠右越好。点为均值，线为组内 24 项比较校正后的区间。</text>
+<text x="28" y="111" font-size="19" font-weight="650" text-anchor="start" fill="#006c66">固定日程  ·  每题 1,024 条新流</text>
+<path d="M156.0 135 L156.0 394" stroke="#8698aa" stroke-width="1" stroke-linecap="round"/>
+<text x="156.0" y="416" font-size="14" font-weight="400" text-anchor="middle" fill="#506379">0</text>
+<path d="M231.0 135 L231.0 394" stroke="#dbe4ec" stroke-width="1" stroke-linecap="round"/>
+<text x="231.0" y="416" font-size="14" font-weight="400" text-anchor="middle" fill="#506379">30</text>
+<path d="M306.0 135 L306.0 394" stroke="#dbe4ec" stroke-width="1" stroke-linecap="round"/>
+<text x="306.0" y="416" font-size="14" font-weight="400" text-anchor="middle" fill="#506379">60</text>
+<path d="M381.0 135 L381.0 394" stroke="#dbe4ec" stroke-width="1" stroke-linecap="round"/>
+<text x="381.0" y="416" font-size="14" font-weight="400" text-anchor="middle" fill="#506379">90</text>
+<path d="M456.0 135 L456.0 394" stroke="#dbe4ec" stroke-width="1" stroke-linecap="round"/>
+<text x="456.0" y="416" font-size="14" font-weight="400" text-anchor="middle" fill="#506379">120</text>
+<text x="28" y="158" font-size="17" font-weight="650" text-anchor="start" fill="#173144">P0</text>
+<text x="67" y="158" font-size="16" font-weight="400" text-anchor="start" fill="#506379">W500</text>
+<path d="M245.41908254999998 153 L287.385116675 153" stroke="#006c66" stroke-width="3" stroke-linecap="round"/>
+<path d="M245.41908254999998 149 L245.41908254999998 157" stroke="#006c66" stroke-width="2" stroke-linecap="round"/>
+<path d="M287.385116675 149 L287.385116675 157" stroke="#006c66" stroke-width="2" stroke-linecap="round"/>
+<circle cx="266.4020996" cy="153" r="6.2" fill="#006c66" stroke="white" stroke-width="1.5"/>
+<text x="521" y="158" font-size="17" font-weight="650" text-anchor="end" fill="#006c66">44.2</text>
+<text x="28" y="203" font-size="17" font-weight="650" text-anchor="start" fill="#173144">P1</text>
+<text x="67" y="203" font-size="16" font-weight="400" text-anchor="start" fill="#506379">Global</text>
+<path d="M241.0275866 198 L297.256104825 198" stroke="#006c66" stroke-width="3" stroke-linecap="round"/>
+<path d="M241.0275866 194 L241.0275866 202" stroke="#006c66" stroke-width="2" stroke-linecap="round"/>
+<path d="M297.256104825 194 L297.256104825 202" stroke="#006c66" stroke-width="2" stroke-linecap="round"/>
+<circle cx="269.1418457" cy="198" r="6.2" fill="#006c66" stroke="white" stroke-width="1.5"/>
+<text x="521" y="203" font-size="17" font-weight="650" text-anchor="end" fill="#006c66">45.3</text>
+<text x="28" y="248" font-size="17" font-weight="650" text-anchor="start" fill="#173144">P2</text>
+<text x="67" y="248" font-size="16" font-weight="400" text-anchor="start" fill="#506379">A2</text>
+<path d="M354.46051857500004 243 L406.18401267499996 243" stroke="#006c66" stroke-width="3" stroke-linecap="round"/>
+<path d="M354.46051857500004 239 L354.46051857500004 247" stroke="#006c66" stroke-width="2" stroke-linecap="round"/>
+<path d="M406.18401267499996 239 L406.18401267499996 247" stroke="#006c66" stroke-width="2" stroke-linecap="round"/>
+<circle cx="380.322265625" cy="243" r="6.2" fill="#006c66" stroke="white" stroke-width="1.5"/>
+<text x="521" y="248" font-size="17" font-weight="650" text-anchor="end" fill="#006c66">89.7</text>
+<text x="28" y="293" font-size="17" font-weight="650" text-anchor="start" fill="#173144">P3</text>
+<text x="67" y="293" font-size="16" font-weight="400" text-anchor="start" fill="#506379">Global</text>
+<path d="M180.886934175 288 L216.437284575 288" stroke="#006c66" stroke-width="3" stroke-linecap="round"/>
+<path d="M180.886934175 284 L180.886934175 292" stroke="#006c66" stroke-width="2" stroke-linecap="round"/>
+<path d="M216.437284575 284 L216.437284575 292" stroke="#006c66" stroke-width="2" stroke-linecap="round"/>
+<circle cx="198.662109375" cy="288" r="6.2" fill="#006c66" stroke="white" stroke-width="1.5"/>
+<text x="521" y="293" font-size="17" font-weight="650" text-anchor="end" fill="#006c66">17.1</text>
+<text x="28" y="338" font-size="17" font-weight="650" text-anchor="start" fill="#173144">P4</text>
+<text x="67" y="338" font-size="16" font-weight="400" text-anchor="start" fill="#506379">A2</text>
+<path d="M246.62084455000002 333 L283.395268725 333" stroke="#006c66" stroke-width="3" stroke-linecap="round"/>
+<path d="M246.62084455000002 329 L246.62084455000002 337" stroke="#006c66" stroke-width="2" stroke-linecap="round"/>
+<path d="M283.395268725 329 L283.395268725 337" stroke="#006c66" stroke-width="2" stroke-linecap="round"/>
+<circle cx="265.00805665" cy="333" r="6.2" fill="#006c66" stroke="white" stroke-width="1.5"/>
+<text x="521" y="338" font-size="17" font-weight="650" text-anchor="end" fill="#006c66">43.6</text>
+<text x="28" y="383" font-size="17" font-weight="650" text-anchor="start" fill="#173144">P5</text>
+<text x="67" y="383" font-size="16" font-weight="400" text-anchor="start" fill="#506379">Global</text>
+<path d="M260.731509475 378 L285.722118475 378" stroke="#006c66" stroke-width="3" stroke-linecap="round"/>
+<path d="M260.731509475 374 L260.731509475 382" stroke="#006c66" stroke-width="2" stroke-linecap="round"/>
+<path d="M285.722118475 374 L285.722118475 382" stroke="#006c66" stroke-width="2" stroke-linecap="round"/>
+<circle cx="273.226813975" cy="378" r="6.2" fill="#006c66" stroke="white" stroke-width="1.5"/>
+<text x="521" y="383" font-size="17" font-weight="650" text-anchor="end" fill="#006c66">46.9</text>
+<text x="568" y="111" font-size="19" font-weight="650" text-anchor="start" fill="#3059a3">扰动日程  ·  每题 256 条新流</text>
+<path d="M696.0 135 L696.0 394" stroke="#8698aa" stroke-width="1" stroke-linecap="round"/>
+<text x="696.0" y="416" font-size="14" font-weight="400" text-anchor="middle" fill="#506379">0</text>
+<path d="M771.0 135 L771.0 394" stroke="#dbe4ec" stroke-width="1" stroke-linecap="round"/>
+<text x="771.0" y="416" font-size="14" font-weight="400" text-anchor="middle" fill="#506379">30</text>
+<path d="M846.0 135 L846.0 394" stroke="#dbe4ec" stroke-width="1" stroke-linecap="round"/>
+<text x="846.0" y="416" font-size="14" font-weight="400" text-anchor="middle" fill="#506379">60</text>
+<path d="M921.0 135 L921.0 394" stroke="#dbe4ec" stroke-width="1" stroke-linecap="round"/>
+<text x="921.0" y="416" font-size="14" font-weight="400" text-anchor="middle" fill="#506379">90</text>
+<path d="M996.0 135 L996.0 394" stroke="#dbe4ec" stroke-width="1" stroke-linecap="round"/>
+<text x="996.0" y="416" font-size="14" font-weight="400" text-anchor="middle" fill="#506379">120</text>
+<text x="568" y="158" font-size="17" font-weight="650" text-anchor="start" fill="#173144">P0</text>
+<text x="607" y="158" font-size="16" font-weight="400" text-anchor="start" fill="#506379">W500</text>
+<path d="M763.9205989 153 L853.322460375 153" stroke="#3059a3" stroke-width="3" stroke-linecap="round"/>
+<path d="M763.9205989 149 L763.9205989 157" stroke="#3059a3" stroke-width="2" stroke-linecap="round"/>
+<path d="M853.322460375 149 L853.322460375 157" stroke="#3059a3" stroke-width="2" stroke-linecap="round"/>
+<circle cx="808.621529625" cy="153" r="6.2" fill="#3059a3" stroke="white" stroke-width="1.5"/>
+<text x="1061" y="158" font-size="17" font-weight="650" text-anchor="end" fill="#3059a3">45.0</text>
+<text x="568" y="203" font-size="17" font-weight="650" text-anchor="start" fill="#173144">P1</text>
+<text x="607" y="203" font-size="16" font-weight="400" text-anchor="start" fill="#506379">A2</text>
+<path d="M766.6114097 198 L838.420970275 198" stroke="#3059a3" stroke-width="3" stroke-linecap="round"/>
+<path d="M766.6114097 194 L766.6114097 202" stroke="#3059a3" stroke-width="2" stroke-linecap="round"/>
+<path d="M838.420970275 194 L838.420970275 202" stroke="#3059a3" stroke-width="2" stroke-linecap="round"/>
+<circle cx="802.516189975" cy="198" r="6.2" fill="#3059a3" stroke="white" stroke-width="1.5"/>
+<text x="1061" y="203" font-size="17" font-weight="650" text-anchor="end" fill="#3059a3">42.6</text>
+<text x="568" y="248" font-size="17" font-weight="650" text-anchor="start" fill="#173144">P2</text>
+<text x="607" y="248" font-size="16" font-weight="400" text-anchor="start" fill="#506379">A2</text>
+<path d="M893.601307825 243 L988.645107775 243" stroke="#3059a3" stroke-width="3" stroke-linecap="round"/>
+<path d="M893.601307825 239 L893.601307825 247" stroke="#3059a3" stroke-width="2" stroke-linecap="round"/>
+<path d="M988.645107775 239 L988.645107775 247" stroke="#3059a3" stroke-width="2" stroke-linecap="round"/>
+<circle cx="941.1232078" cy="243" r="6.2" fill="#3059a3" stroke="white" stroke-width="1.5"/>
+<text x="1061" y="248" font-size="17" font-weight="650" text-anchor="end" fill="#3059a3">98.0</text>
+<text x="568" y="293" font-size="17" font-weight="650" text-anchor="start" fill="#173144">P3</text>
+<text x="607" y="293" font-size="16" font-weight="400" text-anchor="start" fill="#506379">Global</text>
+<path d="M712.5775018 288 L785.318789125 288" stroke="#3059a3" stroke-width="3" stroke-linecap="round"/>
+<path d="M712.5775018 284 L712.5775018 292" stroke="#3059a3" stroke-width="2" stroke-linecap="round"/>
+<path d="M785.318789125 284 L785.318789125 292" stroke="#3059a3" stroke-width="2" stroke-linecap="round"/>
+<circle cx="748.948145475" cy="288" r="6.2" fill="#3059a3" stroke="white" stroke-width="1.5"/>
+<text x="1061" y="293" font-size="17" font-weight="650" text-anchor="end" fill="#3059a3">21.2</text>
+<text x="568" y="338" font-size="17" font-weight="650" text-anchor="start" fill="#173144">P4</text>
+<text x="607" y="338" font-size="16" font-weight="400" text-anchor="start" fill="#506379">A2</text>
+<path d="M770.0542335499999 333 L851.121220175 333" stroke="#3059a3" stroke-width="3" stroke-linecap="round"/>
+<path d="M770.0542335499999 329 L770.0542335499999 337" stroke="#3059a3" stroke-width="2" stroke-linecap="round"/>
+<path d="M851.121220175 329 L851.121220175 337" stroke="#3059a3" stroke-width="2" stroke-linecap="round"/>
+<circle cx="810.587726875" cy="333" r="6.2" fill="#3059a3" stroke="white" stroke-width="1.5"/>
+<text x="1061" y="338" font-size="17" font-weight="650" text-anchor="end" fill="#3059a3">45.8</text>
+<text x="568" y="383" font-size="17" font-weight="650" text-anchor="start" fill="#173144">P5</text>
+<text x="607" y="383" font-size="16" font-weight="400" text-anchor="start" fill="#506379">Global</text>
+<path d="M785.175535875 378 L839.40852255 378" stroke="#3059a3" stroke-width="3" stroke-linecap="round"/>
+<path d="M785.175535875 374 L785.175535875 382" stroke="#3059a3" stroke-width="2" stroke-linecap="round"/>
+<path d="M839.40852255 374 L839.40852255 382" stroke="#3059a3" stroke-width="2" stroke-linecap="round"/>
+<circle cx="812.2920292" cy="378" r="6.2" fill="#3059a3" stroke="white" stroke-width="1.5"/>
+<text x="1061" y="383" font-size="17" font-weight="650" text-anchor="end" fill="#3059a3">46.5</text>
+<text x="28" y="456" font-size="15" font-weight="400" text-anchor="start" fill="#506379">SMPyBandits P0–P5 本地重建   /   每条流 20,000 步   /   上游四个程序与 Belief 共享相同的潜在奖励</text>
+</g></svg>

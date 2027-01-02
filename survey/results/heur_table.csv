@@ -1,0 +1,10 @@
+task,stage,cases,policy,score,published_mean,published_best,vs_mean,vs_best,vs_greedy,wins_vs_greedy,ties_vs_greedy,losses_vs_greedy
+cartpole,0,64,reference,1.0,1.0,1.0,0.0,0.0,,,,
+cartpole,1,64,reference,1.0,1.0,1.0,0.0,0.0,,,,
+cartpole,2,64,reference,1.0,1.0,1.0,0.0,0.0,,,,
+grid,0,64,reference,1.0,1.0,1.0,0.0,0.0,,,,
+grid,1,64,reference,1.0,1.0,1.0,0.0,0.0,,,,
+grid,2,64,reference,1.0,1.0,1.0,0.0,0.0,,,,
+dispatch,0,24,forecast,0.805933,0.8058572,0.805933,7.58e-05,0.0,0.0,0,24,0
+dispatch,1,24,forecast,0.928202,0.92494567,0.929005,0.00325633,-0.000803,0.00026929,7,11,6
+dispatch,2,24,forecast,0.8436,0.8222922,0.844387,0.0213078,-0.000787,0.00489112,12,2,10
