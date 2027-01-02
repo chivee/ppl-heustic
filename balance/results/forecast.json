@@ -1,0 +1,204 @@
+{
+  "first_four": {
+    "all": {
+      "n": 158,
+      "means": {
+        "predicted_reward": 37.47337001994271,
+        "predicted_steps": 7.006329113924051,
+        "predicted_utility": 8.692630764821471,
+        "executed_reward": 40.92091782797704,
+        "executed_steps": 7.455696202531645,
+        "executed_utility": 9.297137504790612,
+        "episode_reward": 103.63960824252858
+      },
+      "return_split": {
+        "predicted_gain": {
+          "n": 107,
+          "net": 48381.59199562388,
+          "wins": 95
+        },
+        "no_predicted_gain": {
+          "n": 51,
+          "net": -32006.533893304368,
+          "wins": 8
+        }
+      },
+      "utility_mae": 5.867575574555338,
+      "r_utility": 0.9463730912907753,
+      "r_return": 0.5467451344406793,
+      "positive_prediction": 107,
+      "positive_then_short_gain": 102,
+      "positive_then_full_gain": 95,
+      "positive_then_large_loss": 3,
+      "short_gain_full_loss": 9,
+      "short_loss_full_gain": 4
+    },
+    "near": {
+      "n": 96,
+      "means": {
+        "predicted_reward": 39.48241684615878,
+        "predicted_steps": 8.572916666666666,
+        "predicted_utility": 10.34962542474381,
+        "executed_reward": 37.848699419181074,
+        "executed_steps": 8.510416666666666,
+        "executed_utility": 10.213608140529818,
+        "episode_reward": 88.01086089447358
+      },
+      "return_split": {
+        "predicted_gain": {
+          "n": 61,
+          "net": 24584.724612485978,
+          "wins": 55
+        },
+        "no_predicted_gain": {
+          "n": 35,
+          "net": -16135.681966616512,
+          "wins": 4
+        }
+      },
+      "utility_mae": 4.300146657863249,
+      "r_utility": 0.9054188682334147,
+      "r_return": 0.5090104182201052,
+      "positive_prediction": 61,
+      "positive_then_short_gain": 57,
+      "positive_then_full_gain": 55,
+      "positive_then_large_loss": 2,
+      "short_gain_full_loss": 4,
+      "short_loss_full_gain": 3
+    },
+    "early": {
+      "n": 62,
+      "means": {
+        "predicted_reward": 34.3625878374146,
+        "predicted_steps": 4.580645161290323,
+        "predicted_utility": 6.126961613973974,
+        "executed_reward": 45.67790117062882,
+        "executed_steps": 5.82258064516129,
+        "executed_utility": 7.878086197839592,
+        "episode_reward": 127.83895897500076
+      },
+      "return_split": {
+        "predicted_gain": {
+          "n": 46,
+          "net": 23796.867383137902,
+          "wins": 40
+        },
+        "no_predicted_gain": {
+          "n": 16,
+          "net": -15870.851926687857,
+          "wins": 4
+        }
+      },
+      "utility_mae": 8.29456228427212,
+      "r_utility": 0.9570869064494762,
+      "r_return": 0.652528061751253,
+      "positive_prediction": 46,
+      "positive_then_short_gain": 45,
+      "positive_then_full_gain": 40,
+      "positive_then_large_loss": 1,
+      "short_gain_full_loss": 5,
+      "short_loss_full_gain": 1
+    }
+  },
+  "median5": {
+    "all": {
+      "n": 74,
+      "means": {
+        "predicted_reward": -168.215348740869,
+        "predicted_steps": -22.39189189189189,
+        "predicted_utility": -29.961582585231,
+        "executed_reward": -178.41334088749508,
+        "executed_steps": -23.72972972972973,
+        "executed_utility": -31.758330069666997,
+        "episode_reward": -1200.2014798638113
+      },
+      "return_split": {
+        "predicted_gain": {
+          "n": 16,
+          "net": -15231.949603542687,
+          "wins": 0
+        },
+        "no_predicted_gain": {
+          "n": 58,
+          "net": -73582.95990637934,
+          "wins": 0
+        }
+      },
+      "utility_mae": 5.203320486113619,
+      "r_utility": 0.9440543983165095,
+      "r_return": 0.47251952454839585,
+      "positive_prediction": 16,
+      "positive_then_short_gain": 13,
+      "positive_then_full_gain": 0,
+      "positive_then_large_loss": 6,
+      "short_gain_full_loss": 16,
+      "short_loss_full_gain": 0
+    },
+    "near": {
+      "n": 48,
+      "means": {
+        "predicted_reward": -106.28117504096366,
+        "predicted_steps": -13.770833333333334,
+        "predicted_utility": -18.553486210176697,
+        "executed_reward": -107.08148238750796,
+        "executed_steps": -13.895833333333334,
+        "executed_utility": -18.7145000407712,
+        "episode_reward": -1032.7164372775255
+      },
+      "return_split": {
+        "predicted_gain": {
+          "n": 8,
+          "net": -6451.5551939212955,
+          "wins": 0
+        },
+        "no_predicted_gain": {
+          "n": 40,
+          "net": -43118.83379539993,
+          "wins": 0
+        }
+      },
+      "utility_mae": 3.76398152337763,
+      "r_utility": 0.9599379421022652,
+      "r_return": 0.36493329274329894,
+      "positive_prediction": 8,
+      "positive_then_short_gain": 6,
+      "positive_then_full_gain": 0,
+      "positive_then_large_loss": 3,
+      "short_gain_full_loss": 8,
+      "short_loss_full_gain": 0
+    },
+    "early": {
+      "n": 26,
+      "means": {
+        "predicted_reward": -282.5553617253096,
+        "predicted_steps": -38.30769230769231,
+        "predicted_utility": -51.02268358533126,
+        "executed_reward": -310.10292581054824,
+        "executed_steps": -41.88461538461539,
+        "executed_utility": -55.839247046090044,
+        "episode_reward": -1509.4046354077232
+      },
+      "return_split": {
+        "predicted_gain": {
+          "n": 8,
+          "net": -8780.394409621393,
+          "wins": 0
+        },
+        "no_predicted_gain": {
+          "n": 18,
+          "net": -30464.12611097942,
+          "wins": 0
+        }
+      },
+      "utility_mae": 7.860561648087753,
+      "r_utility": 0.9295109283685763,
+      "r_return": 0.5817439526361994,
+      "positive_prediction": 8,
+      "positive_then_short_gain": 7,
+      "positive_then_full_gain": 0,
+      "positive_then_large_loss": 3,
+      "short_gain_full_loss": 8,
+      "short_loss_full_gain": 0
+    }
+  }
+}
