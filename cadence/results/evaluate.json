@@ -1,0 +1,298 @@
+{
+  "n": 1003,
+  "short": [
+    {
+      "line": 1058,
+      "family": "combined",
+      "frames": 27,
+      "trend": -1.0897153887044955,
+      "gain_if_rejected": -268.88865021580386
+    },
+    {
+      "line": 1063,
+      "family": "combined",
+      "frames": 14,
+      "trend": -0.24314051660201708,
+      "gain_if_rejected": -227.47970566477034
+    },
+    {
+      "line": 1065,
+      "family": "combined",
+      "frames": 24,
+      "trend": -2.061793729662294,
+      "gain_if_rejected": -372.33599174254414
+    },
+    {
+      "line": 1085,
+      "family": "combined",
+      "frames": 10,
+      "trend": 65.41792333215263,
+      "gain_if_rejected": -293.5346378253198
+    },
+    {
+      "line": 1123,
+      "family": "combined",
+      "frames": 10,
+      "trend": 10.572808323166713,
+      "gain_if_rejected": -777.5370196034664
+    },
+    {
+      "line": 1127,
+      "family": "combined",
+      "frames": 11,
+      "trend": -0.5582345311960688,
+      "gain_if_rejected": -164.5324958394849
+    },
+    {
+      "line": 1139,
+      "family": "combined",
+      "frames": 27,
+      "trend": -0.1911935757965788,
+      "gain_if_rejected": -841.191864129145
+    },
+    {
+      "line": 1142,
+      "family": "combined",
+      "frames": 10,
+      "trend": 57.12222481797623,
+      "gain_if_rejected": -3956.474692788978
+    },
+    {
+      "line": 2414,
+      "family": "combined",
+      "frames": 14,
+      "trend": 1.0945124650641957,
+      "gain_if_rejected": -436.3647803068234
+    },
+    {
+      "line": 2430,
+      "family": "combined",
+      "frames": 22,
+      "trend": 1.9858983276449214,
+      "gain_if_rejected": -377.0993953504112
+    },
+    {
+      "line": 2443,
+      "family": "combined",
+      "frames": 31,
+      "trend": -1.6843224023063508,
+      "gain_if_rejected": -232.29673543116678
+    },
+    {
+      "line": 3967,
+      "family": "combined",
+      "frames": 13,
+      "trend": -0.7034280280612999,
+      "gain_if_rejected": -692.4063340552466
+    },
+    {
+      "line": 3973,
+      "family": "combined",
+      "frames": 18,
+      "trend": -0.8728142172420034,
+      "gain_if_rejected": -260.8709004946031
+    },
+    {
+      "line": 3995,
+      "family": "combined",
+      "frames": 10,
+      "trend": 961.0539401420468,
+      "gain_if_rejected": -210.16044201763998
+    },
+    {
+      "line": 3998,
+      "family": "combined",
+      "frames": 10,
+      "trend": 4.972299202603048,
+      "gain_if_rejected": -276.03560996812485
+    },
+    {
+      "line": 4014,
+      "family": "combined",
+      "frames": 10,
+      "trend": 21.037019498175336,
+      "gain_if_rejected": -359.80338459424
+    },
+    {
+      "line": 4035,
+      "family": "combined",
+      "frames": 19,
+      "trend": -0.6346180153959038,
+      "gain_if_rejected": -229.70990630678443
+    },
+    {
+      "line": 4052,
+      "family": "combined",
+      "frames": 22,
+      "trend": -0.6697007739237948,
+      "gain_if_rejected": -256.8686000477783
+    },
+    {
+      "line": 4062,
+      "family": "combined",
+      "frames": 10,
+      "trend": -0.20330752118767736,
+      "gain_if_rejected": -4227.715393517527
+    }
+  ],
+  "bins": [
+    [
+      3777,
+      14057,
+      23528,
+      36996
+    ],
+    [
+      33,
+      63,
+      44,
+      14
+    ]
+  ],
+  "candidates_and_vetoes": {
+    "offset": [
+      53,
+      1
+    ],
+    "latency": [
+      2,
+      1
+    ],
+    "drift_lag": [
+      3,
+      2
+    ],
+    "unload": [
+      348,
+      0
+    ],
+    "surface": [
+      306,
+      0
+    ],
+    "combined": [
+      290,
+      1
+    ],
+    "lag_bias": [
+      1,
+      1
+    ]
+  },
+  "changes": [
+    {
+      "line": 252,
+      "family": "drift_lag",
+      "why": [
+        "lag",
+        "drift"
+      ],
+      "timing": [
+        0.413364255099408,
+        0.7716750266849711,
+        6.707412102935464
+      ],
+      "trend": 3.38909660535995,
+      "delayed": 72,
+      "gain": -5199.9152601839005
+    },
+    {
+      "line": 1209,
+      "family": "offset",
+      "why": [
+        "drift"
+      ],
+      "timing": [
+        0.08673390230421418,
+        0.9999868811465914,
+        -1.9753682673060382
+      ],
+      "trend": 1.2219194389295789,
+      "delayed": 0,
+      "gain": -424.26933042816745
+    },
+    {
+      "line": 1270,
+      "family": "latency",
+      "why": [
+        "drop"
+      ],
+      "timing": [
+        0.4507110429804529,
+        0.6543660951136119,
+        7.071572418446962
+      ],
+      "trend": null,
+      "delayed": 36,
+      "gain": 5737.478737791851
+    },
+    {
+      "line": 2785,
+      "family": "drift_lag",
+      "why": [
+        "drift"
+      ],
+      "timing": [
+        0.21389496087790333,
+        0.996757857293651,
+        1.0669371842155897
+      ],
+      "trend": 2.207187106897587,
+      "delayed": 70,
+      "gain": 3238.5456978004477
+    },
+    {
+      "line": 2950,
+      "family": "lag_bias",
+      "why": [
+        "lag"
+      ],
+      "timing": [
+        0.42248942234378645,
+        0.7743679776938867,
+        8.955097422650141
+      ],
+      "trend": null,
+      "delayed": 103,
+      "gain": 3575.072341471157
+    },
+    {
+      "line": 3966,
+      "family": "combined",
+      "why": [
+        "drift"
+      ],
+      "timing": [
+        0.06472270368291454,
+        0.9999909665792907,
+        -2.5803943104823333
+      ],
+      "trend": 1.3221382189805075,
+      "delayed": 0,
+      "gain": -185.91821720558255
+    }
+  ],
+  "fixed_paths": {
+    "raw": {
+      "previous": 311.54675277172,
+      "drop": 311.54675277172,
+      "drift": 311.54675277172,
+      "lag": 311.54675277172,
+      "all": 311.54675277172
+    },
+    "threshold": {
+      "previous": 225.4729337660669,
+      "drop": 225.4729337660669,
+      "drift": 225.4729337660669,
+      "lag": 225.4729337660669,
+      "all": 225.4729337660669
+    },
+    "median5": {
+      "previous": -5.846297229033003,
+      "drop": 14.075503943855368,
+      "drift": 5.3986531105518845,
+      "lag": -5.846297229033003,
+      "all": 25.320454283440256
+    }
+  }
+}
