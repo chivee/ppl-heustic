@@ -1,0 +1,121 @@
+{
+  "crosscheck": {
+    "actions": {
+      "height.combined": {
+        "n": 124,
+        "retained": 90,
+        "all_net": 99679.0568047754,
+        "retained_net": 72302.49861992909,
+        "missed_wins": 34,
+        "avoided_losses": 0
+      },
+      "height.drift_lag": {
+        "n": 65,
+        "retained": 1,
+        "all_net": -13663.718083749975,
+        "retained_net": 392.5678421749408,
+        "missed_wins": 45,
+        "avoided_losses": 19
+      },
+      "height.glitches": {
+        "n": 1,
+        "retained": 0,
+        "all_net": 169.49987997770222,
+        "retained_net": 0,
+        "missed_wins": 1,
+        "avoided_losses": 0
+      },
+      "height.offset": {
+        "n": 93,
+        "retained": 77,
+        "all_net": 101513.5360047947,
+        "retained_net": 86260.91976863498,
+        "missed_wins": 16,
+        "avoided_losses": 0
+      },
+      "pulse.drop": {
+        "n": 10,
+        "retained": 0,
+        "all_net": 5233.409592968947,
+        "retained_net": 0,
+        "missed_wins": 2,
+        "avoided_losses": 8
+      },
+      "pulse.fold": {
+        "n": 15,
+        "retained": 12,
+        "all_net": 8731.634456888514,
+        "retained_net": 11174.490956827722,
+        "missed_wins": 1,
+        "avoided_losses": 2
+      },
+      "pulse.light": {
+        "n": 21,
+        "retained": 12,
+        "all_net": 1729.1809637664755,
+        "retained_net": 2310.177693858578,
+        "missed_wins": 4,
+        "avoided_losses": 5
+      }
+    },
+    "fixed_paths": {
+      "raw": {
+        "previous": 35.019892894622586,
+        "unconditional": 117.28756925123814,
+        "fit": 105.28290609384652,
+        "support": 26.673420292620232,
+        "both": 96.93643349184418
+      },
+      "threshold": {
+        "previous": 5.068556417853971,
+        "unconditional": 124.5899558162808,
+        "fit": 103.68431122503054,
+        "support": 7.333127504697008,
+        "both": 105.94888231187358
+      },
+      "median5": {
+        "previous": -11.566175856487494,
+        "unconditional": -26.035691373443186,
+        "fit": -5.233529719598563,
+        "support": 24.439456904511847,
+        "both": 30.772103041400776
+      }
+    }
+  },
+  "outlook": {
+    "actions": {
+      "height.combined": {
+        "n": 128,
+        "retained": 97,
+        "all_net": 82237.46009592387,
+        "retained_net": 70351.32594515226,
+        "missed_wins": 31,
+        "avoided_losses": 0
+      },
+      "height.drift_lag": {
+        "n": 53,
+        "retained": 2,
+        "all_net": -11377.525708705949,
+        "retained_net": -407.2154708520932,
+        "missed_wins": 37,
+        "avoided_losses": 14
+      },
+      "height.lag_bias": {
+        "n": 2,
+        "retained": 0,
+        "all_net": -2604.189632789046,
+        "retained_net": 0,
+        "missed_wins": 1,
+        "avoided_losses": 1
+      },
+      "height.offset": {
+        "n": 100,
+        "retained": 94,
+        "all_net": 60825.29355129235,
+        "retained_net": 58571.992478744236,
+        "missed_wins": 6,
+        "avoided_losses": 0
+      }
+    }
+  }
+}

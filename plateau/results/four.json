@@ -1,0 +1,273 @@
+[
+  {
+    "seed": 5657755417,
+    "family": "drift_lag",
+    "physics": {},
+    "delayed": 547,
+    "controls": {
+      "raw": {
+        "score": 6670.711657749016,
+        "steps": 1000
+      },
+      "threshold": {
+        "score": 4007.877280345068,
+        "steps": 646
+      },
+      "median5": {
+        "score": 4127.935465487848,
+        "steps": 650
+      }
+    },
+    "interventions": {
+      "observed": {
+        "score": 6080.833818149856,
+        "steps": 1000,
+        "opportunity": "fold",
+        "support": [
+          0.9996356964111328,
+          10.015447517730042,
+          0.1192712414547835,
+          1.0755104219543967
+        ],
+        "events": [
+          [
+            563,
+            14,
+            8.552049441637855
+          ]
+        ],
+        "trip": -1
+      },
+      "timely": {
+        "score": 6657.293673919219,
+        "steps": 1000,
+        "opportunity": null,
+        "support": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_height": {
+        "score": 6742.8268391165775,
+        "steps": 1000,
+        "opportunity": null,
+        "support": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_pitch": {
+        "score": 6577.755236698449,
+        "steps": 1000,
+        "opportunity": null,
+        "support": null,
+        "events": [],
+        "trip": -1
+      }
+    }
+  },
+  {
+    "seed": 5822599131,
+    "family": "lag_bias",
+    "physics": {},
+    "delayed": 66,
+    "controls": {
+      "raw": {
+        "score": 6753.778187755234,
+        "steps": 1000
+      },
+      "threshold": {
+        "score": 3990.782119134358,
+        "steps": 640
+      },
+      "median5": {
+        "score": 4293.905316148083,
+        "steps": 676
+      }
+    },
+    "interventions": {
+      "observed": {
+        "score": 6563.225953286575,
+        "steps": 1000,
+        "opportunity": "fold",
+        "support": [
+          0.996401309967041,
+          3.5154686219191094,
+          0.039968303868418896,
+          1.0475999183105063
+        ],
+        "events": [
+          [
+            596,
+            15,
+            8.86188261015657
+          ]
+        ],
+        "trip": -1
+      },
+      "timely": {
+        "score": 1847.6056087519905,
+        "steps": 356,
+        "opportunity": null,
+        "support": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_height": {
+        "score": 6664.531368391567,
+        "steps": 1000,
+        "opportunity": "uncertain_timing",
+        "support": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_pitch": {
+        "score": 6880.180723891171,
+        "steps": 1000,
+        "opportunity": null,
+        "support": null,
+        "events": [],
+        "trip": -1
+      }
+    }
+  },
+  {
+    "seed": 5872273337,
+    "family": "lag_bias",
+    "physics": {},
+    "delayed": 131,
+    "controls": {
+      "raw": {
+        "score": 7077.639191759076,
+        "steps": 1000
+      },
+      "threshold": {
+        "score": 5239.996437625218,
+        "steps": 792
+      },
+      "median5": {
+        "score": 6688.8377604602465,
+        "steps": 1000
+      }
+    },
+    "interventions": {
+      "observed": {
+        "score": 6688.8377604602465,
+        "steps": 1000,
+        "opportunity": null,
+        "support": null,
+        "events": [],
+        "trip": -1
+      },
+      "timely": {
+        "score": 6313.684948360836,
+        "steps": 1000,
+        "opportunity": null,
+        "support": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_height": {
+        "score": 6509.243663199125,
+        "steps": 1000,
+        "opportunity": null,
+        "support": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_pitch": {
+        "score": 6726.689474865535,
+        "steps": 1000,
+        "opportunity": null,
+        "support": null,
+        "events": [],
+        "trip": -1
+      }
+    }
+  },
+  {
+    "seed": 5849815600,
+    "family": "traction",
+    "physics": {
+      "friction_scale": 1.163755616687701,
+      "mass_scale": 0.9063698238641134
+    },
+    "delayed": 0,
+    "controls": {
+      "raw": {
+        "score": 7172.192521304592,
+        "steps": 1000
+      },
+      "threshold": {
+        "score": 5510.019314343377,
+        "steps": 811
+      },
+      "median5": {
+        "score": 6231.792912158597,
+        "steps": 1000
+      }
+    },
+    "interventions": {
+      "observed": {
+        "score": 6254.67343670209,
+        "steps": 1000,
+        "opportunity": "light",
+        "support": [
+          0.999969482421875,
+          0.09503715523002595,
+          0.6778087217903997,
+          0.9487758099015589
+        ],
+        "events": [
+          [
+            262,
+            1,
+            9.402086386696018
+          ]
+        ],
+        "trip": -1
+      },
+      "clean_height": {
+        "score": 5368.621195200723,
+        "steps": 865,
+        "opportunity": "ambiguous",
+        "support": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_pitch": {
+        "score": 6430.319340830729,
+        "steps": 1000,
+        "opportunity": "light",
+        "support": [
+          0.9990234375,
+          1.3470190938239797,
+          0.7458056286919373,
+          0.9524312279397958
+        ],
+        "events": [
+          [
+            225,
+            6,
+            8.439386482487322
+          ]
+        ],
+        "trip": -1
+      },
+      "default_friction_scale": {
+        "score": 6425.591823282112,
+        "steps": 1000,
+        "opportunity": null,
+        "support": null,
+        "events": [],
+        "trip": -1
+      },
+      "default_mass_scale": {
+        "score": 6526.619720783513,
+        "steps": 1000,
+        "opportunity": null,
+        "support": null,
+        "events": [],
+        "trip": -1
+      }
+    }
+  }
+]
