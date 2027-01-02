@@ -1,0 +1,226 @@
+[
+  {
+    "line": 109,
+    "seed": 13460672299,
+    "physics": {
+      "friction_scale": 1.3117164430188764,
+      "mass_scale": 0.9477826596987338
+    },
+    "stride": {
+      "score": 790.6745404520258,
+      "steps": 223,
+      "trip": -1,
+      "mixture": 0,
+      "blend": 72,
+      "discount": 0,
+      "conflict": 0,
+      "posterior": 0,
+      "observations": {
+        "100": [
+          0.9328763840836188,
+          0.95092790659208,
+          0.011330330231099441,
+          1.0,
+          1.0,
+          -0.006244921942606186,
+          -0.002026070959038703,
+          0.027777777777777776,
+          0.00313240122225006,
+          1.0278173402010378,
+          -1.0
+        ],
+        "104": [
+          0.9132745598285502,
+          0.95092790659208,
+          0.011330330231099441,
+          1.1134434537204974,
+          1.0,
+          -0.006244921942606186,
+          -0.002026070959038703,
+          0.027777777777777776,
+          0.0028113129838125443,
+          0.9712991923702182,
+          -1.0
+        ]
+      }
+    },
+    "median5": {
+      "score": 6271.8469293290445,
+      "steps": 1000
+    },
+    "ablations": {
+      "no_phase": {
+        "score": 790.6745404520258,
+        "steps": 223,
+        "trip": -1,
+        "mixture": 0,
+        "blend": 72,
+        "discount": 0,
+        "conflict": 0,
+        "posterior": 0
+      },
+      "no_lqr": {
+        "score": 790.6745404520258,
+        "steps": 223,
+        "trip": -1,
+        "mixture": 0,
+        "blend": 72,
+        "discount": 0,
+        "conflict": 0,
+        "posterior": 0
+      },
+      "short": {
+        "score": 6620.457923667031,
+        "steps": 1000,
+        "trip": 300,
+        "mixture": 0,
+        "blend": 0,
+        "discount": 0,
+        "conflict": 0,
+        "posterior": 0
+      },
+      "fixed_pitch": {
+        "score": 790.6745404520258,
+        "steps": 223,
+        "trip": -1,
+        "mixture": 0,
+        "blend": 72,
+        "discount": 0,
+        "conflict": 0,
+        "posterior": 0
+      },
+      "no_lag_mix": {
+        "score": 790.6745404520258,
+        "steps": 223,
+        "trip": -1,
+        "mixture": 0,
+        "blend": 72,
+        "discount": 0,
+        "conflict": 0,
+        "posterior": 0
+      },
+      "fixed_mix": {
+        "score": 790.6745404520258,
+        "steps": 223,
+        "trip": -1,
+        "mixture": 0,
+        "blend": 72,
+        "discount": 0,
+        "conflict": 0,
+        "posterior": 0
+      }
+    }
+  },
+  {
+    "line": 173,
+    "seed": 13043985123,
+    "physics": {
+      "friction_scale": 1.2932250221539987,
+      "mass_scale": 0.8877396605214077
+    },
+    "stride": {
+      "score": 404.441764708839,
+      "steps": 174,
+      "trip": -1,
+      "mixture": 0,
+      "blend": 0,
+      "discount": 0,
+      "conflict": 0,
+      "posterior": 0,
+      "observations": {
+        "100": [
+          0.9569387494309536,
+          0.9700861671314035,
+          0.08618130312650625,
+          1.0,
+          1.0,
+          0.0,
+          0.03653323402898323,
+          0.03333333333333333,
+          4.685833157055091e-05,
+          1.034597189105948,
+          -1.0
+        ],
+        "104": [
+          0.9569387494309536,
+          0.9700861671314035,
+          0.08618130312650625,
+          0.8484425106387933,
+          1.0,
+          0.0,
+          0.03653323402898323,
+          0.03333333333333333,
+          2.9079186241260302e-05,
+          1.0290889667562826,
+          -1.0
+        ]
+      }
+    },
+    "median5": {
+      "score": 404.441764708839,
+      "steps": 174
+    },
+    "ablations": {
+      "no_phase": {
+        "score": 404.441764708839,
+        "steps": 174,
+        "trip": -1,
+        "mixture": 0,
+        "blend": 0,
+        "discount": 0,
+        "conflict": 0,
+        "posterior": 0
+      },
+      "no_lqr": {
+        "score": 404.441764708839,
+        "steps": 174,
+        "trip": -1,
+        "mixture": 0,
+        "blend": 0,
+        "discount": 0,
+        "conflict": 0,
+        "posterior": 0
+      },
+      "short": {
+        "score": 404.441764708839,
+        "steps": 174,
+        "trip": -1,
+        "mixture": 0,
+        "blend": 0,
+        "discount": 0,
+        "conflict": 0,
+        "posterior": 0
+      },
+      "fixed_pitch": {
+        "score": 404.441764708839,
+        "steps": 174,
+        "trip": -1,
+        "mixture": 0,
+        "blend": 0,
+        "discount": 0,
+        "conflict": 0,
+        "posterior": 0
+      },
+      "no_lag_mix": {
+        "score": 404.441764708839,
+        "steps": 174,
+        "trip": -1,
+        "mixture": 0,
+        "blend": 0,
+        "discount": 0,
+        "conflict": 0,
+        "posterior": 0
+      },
+      "fixed_mix": {
+        "score": 404.441764708839,
+        "steps": 174,
+        "trip": -1,
+        "mixture": 0,
+        "blend": 0,
+        "discount": 0,
+        "conflict": 0,
+        "posterior": 0
+      }
+    }
+  }
+]

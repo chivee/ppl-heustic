@@ -1,0 +1,437 @@
+{
+  "lines": [
+    130,
+    8,
+    10,
+    15,
+    17,
+    23,
+    25,
+    29,
+    146,
+    37,
+    43,
+    48,
+    51,
+    53,
+    60,
+    61,
+    68,
+    164,
+    75,
+    77,
+    170,
+    86,
+    237,
+    240,
+    98,
+    243,
+    108,
+    109,
+    113,
+    188,
+    254,
+    127
+  ],
+  "first_four": {
+    "n": 128,
+    "measured": 127,
+    "hold": 36,
+    "heavy": 40,
+    "true_positive": 35,
+    "mae": {
+      "posterior": 0.014051217512409358,
+      "median5": 0.0197026674213962
+    },
+    "mean": {
+      "raw": 2524.616249638759,
+      "threshold": 3028.859232419147,
+      "median5": 5974.963366854904,
+      "stride": 5999.765966316652,
+      "never": 6005.637073225963,
+      "short_gate": 6235.026032964338,
+      "guard": 6288.496564693874
+    },
+    "full": {
+      "raw": 9,
+      "threshold": 18,
+      "median5": 86,
+      "stride": 95,
+      "never": 89,
+      "short_gate": 103,
+      "guard": 106
+    },
+    "wins": {
+      "raw": 119,
+      "threshold": 109,
+      "median5": 73,
+      "stride": 24,
+      "never": 69,
+      "short_gate": 6
+    },
+    "losses": {
+      "raw": 9,
+      "threshold": 19,
+      "median5": 19,
+      "stride": 12,
+      "never": 22,
+      "short_gate": 1
+    }
+  },
+  "selected": {
+    "n": 32,
+    "measured": 31,
+    "hold": 12,
+    "heavy": 15,
+    "true_positive": 11,
+    "mae": {
+      "posterior": 0.014632433984444367,
+      "median5": 0.025731329811369563
+    },
+    "mean": {
+      "raw": 2312.609704688061,
+      "threshold": 2887.982933222441,
+      "median5": 6157.480475701231,
+      "stride": 4897.071160984309,
+      "never": 5967.347967023611,
+      "short_gate": 5324.123786914652,
+      "guard": 5207.977862375258
+    },
+    "full": {
+      "raw": 0,
+      "threshold": 5,
+      "median5": 28,
+      "stride": 15,
+      "never": 26,
+      "short_gate": 20,
+      "guard": 19
+    },
+    "wins": {
+      "raw": 27,
+      "threshold": 26,
+      "median5": 0,
+      "stride": 6,
+      "never": 2,
+      "short_gate": 0
+    },
+    "losses": {
+      "raw": 5,
+      "threshold": 6,
+      "median5": 20,
+      "stride": 6,
+      "never": 17,
+      "short_gate": 2
+    }
+  },
+  "comparisons": {
+    "raw": {
+      "mean": 2895.368157687197,
+      "low": 1513.1830416693642,
+      "high": 4081.8933715835287,
+      "pass": true
+    },
+    "threshold": {
+      "mean": 2319.9949291528173,
+      "low": 808.8612629645626,
+      "high": 3657.5788329907023,
+      "pass": true
+    },
+    "median5": {
+      "mean": -949.5026133259726,
+      "low": -1731.2992416390848,
+      "high": -312.00216500548896,
+      "pass": false
+    },
+    "stride": {
+      "mean": 310.9067013909489,
+      "low": -9.500352872197867,
+      "high": 755.8812840620338,
+      "pass": false
+    },
+    "never": {
+      "mean": -759.3701046483533,
+      "low": -1426.8788451171297,
+      "high": -209.9023876606952,
+      "pass": false
+    },
+    "short_gate": {
+      "mean": -116.1459245393941,
+      "low": -460.69712285163286,
+      "high": 0.0,
+      "pass": false
+    }
+  },
+  "slices": {
+    "first_four_light": {
+      "n": 45,
+      "measured": 44,
+      "hold": 0,
+      "heavy": 0,
+      "true_positive": 0,
+      "mae": {
+        "posterior": 0.01497079679212953,
+        "median5": 0.015667242700446286
+      },
+      "mean": {
+        "raw": 3676.4360540484604,
+        "threshold": 4210.304178781942,
+        "median5": 6015.859793199156,
+        "stride": 6798.426783035579,
+        "never": 6105.9163130993875,
+        "short_gate": 6798.426783035579,
+        "guard": 6798.426783035579
+      },
+      "full": {
+        "raw": 7,
+        "threshold": 12,
+        "median5": 30,
+        "stride": 42,
+        "never": 33,
+        "short_gate": 42,
+        "guard": 42
+      },
+      "wins": {
+        "raw": 39,
+        "threshold": 34,
+        "median5": 39,
+        "stride": 0,
+        "never": 35,
+        "short_gate": 0
+      },
+      "losses": {
+        "raw": 6,
+        "threshold": 11,
+        "median5": 6,
+        "stride": 0,
+        "never": 9,
+        "short_gate": 0
+      }
+    },
+    "first_four_central": {
+      "n": 43,
+      "measured": 43,
+      "hold": 1,
+      "heavy": 0,
+      "true_positive": 0,
+      "mae": {
+        "posterior": 0.010413439969018785,
+        "median5": 0.016949381284349765
+      },
+      "mean": {
+        "raw": 2433.4417134322794,
+        "threshold": 3267.8639195111564,
+        "median5": 6242.524292666964,
+        "stride": 6437.38060593217,
+        "never": 6239.586874527083,
+        "short_gate": 6322.644008142404,
+        "guard": 6435.934438376469
+      },
+      "full": {
+        "raw": 2,
+        "threshold": 5,
+        "median5": 27,
+        "stride": 36,
+        "never": 27,
+        "short_gate": 34,
+        "guard": 36
+      },
+      "wins": {
+        "raw": 41,
+        "threshold": 37,
+        "median5": 31,
+        "stride": 0,
+        "never": 31,
+        "short_gate": 4
+      },
+      "losses": {
+        "raw": 2,
+        "threshold": 6,
+        "median5": 11,
+        "stride": 1,
+        "never": 11,
+        "short_gate": 1
+      }
+    },
+    "first_four_heavy": {
+      "n": 40,
+      "measured": 40,
+      "hold": 35,
+      "heavy": 40,
+      "true_positive": 35,
+      "mae": {
+        "posterior": 0.01695029116386203,
+        "median5": 0.02710141721176602
+      },
+      "mean": {
+        "raw": 1326.8315960998113,
+        "threshold": 1442.8036291370918,
+        "median5": 5641.326891969658,
+        "stride": 4630.836809921181,
+        "never": 5641.326891969658,
+        "short_gate": 5507.010865817773,
+        "guard": 5556.329354850667
+      },
+      "full": {
+        "raw": 0,
+        "threshold": 1,
+        "median5": 29,
+        "stride": 17,
+        "never": 29,
+        "short_gate": 27,
+        "guard": 28
+      },
+      "wins": {
+        "raw": 39,
+        "threshold": 38,
+        "median5": 3,
+        "stride": 24,
+        "never": 3,
+        "short_gate": 2
+      },
+      "losses": {
+        "raw": 1,
+        "threshold": 2,
+        "median5": 2,
+        "stride": 11,
+        "never": 2,
+        "short_gate": 0
+      }
+    },
+    "selected_light": {
+      "n": 5,
+      "measured": 4,
+      "hold": 0,
+      "heavy": 0,
+      "true_positive": 0,
+      "mae": {
+        "posterior": 0.00606996443326932,
+        "median5": 0.00840542000808639
+      },
+      "mean": {
+        "raw": 4912.637467758618,
+        "threshold": 4505.842582974522,
+        "median5": 6730.162535392052,
+        "stride": 5064.014545700797,
+        "never": 5513.3144798552885,
+        "short_gate": 5064.014545700797,
+        "guard": 5064.014545700797
+      },
+      "full": {
+        "raw": 0,
+        "threshold": 2,
+        "median5": 5,
+        "stride": 3,
+        "never": 3,
+        "short_gate": 3,
+        "guard": 3
+      },
+      "wins": {
+        "raw": 3,
+        "threshold": 2,
+        "median5": 0,
+        "stride": 0,
+        "never": 2,
+        "short_gate": 0
+      },
+      "losses": {
+        "raw": 2,
+        "threshold": 3,
+        "median5": 5,
+        "stride": 0,
+        "never": 2,
+        "short_gate": 0
+      }
+    },
+    "selected_central": {
+      "n": 12,
+      "measured": 12,
+      "hold": 1,
+      "heavy": 0,
+      "true_positive": 0,
+      "mae": {
+        "posterior": 0.008332983112503143,
+        "median5": 0.02036353998122975
+      },
+      "mean": {
+        "raw": 2493.2260852528752,
+        "threshold": 4047.033335087561,
+        "median5": 6364.469680046131,
+        "stride": 5314.120925533388,
+        "never": 6364.469680046131,
+        "short_gate": 5314.120925533388,
+        "guard": 5308.938825125463
+      },
+      "full": {
+        "raw": 0,
+        "threshold": 2,
+        "median5": 11,
+        "stride": 7,
+        "never": 11,
+        "short_gate": 7,
+        "guard": 7
+      },
+      "wins": {
+        "raw": 11,
+        "threshold": 9,
+        "median5": 0,
+        "stride": 0,
+        "never": 0,
+        "short_gate": 0
+      },
+      "losses": {
+        "raw": 1,
+        "threshold": 3,
+        "median5": 11,
+        "stride": 1,
+        "never": 11,
+        "short_gate": 1
+      }
+    },
+    "selected_heavy": {
+      "n": 15,
+      "measured": 15,
+      "hold": 11,
+      "heavy": 15,
+      "true_positive": 11,
+      "mae": {
+        "posterior": 0.021955319895644025,
+        "median5": 0.03464580428969025
+      },
+      "mean": {
+        "raw": 1301.4406792126908,
+        "threshold": 1421.4560618129844,
+        "median5": 5800.995092328372,
+        "stride": 4507.78355443955,
+        "never": 5800.995092328372,
+        "short_gate": 5418.829156424283,
+        "guard": 5175.196864399915
+      },
+      "full": {
+        "raw": 0,
+        "threshold": 1,
+        "median5": 12,
+        "stride": 5,
+        "never": 12,
+        "short_gate": 10,
+        "guard": 9
+      },
+      "wins": {
+        "raw": 13,
+        "threshold": 15,
+        "median5": 0,
+        "stride": 6,
+        "never": 0,
+        "short_gate": 0
+      },
+      "losses": {
+        "raw": 2,
+        "threshold": 0,
+        "median5": 4,
+        "stride": 5,
+        "never": 4,
+        "short_gate": 1
+      }
+    }
+  },
+  "success": false
+}
