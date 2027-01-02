@@ -1,0 +1,270 @@
+{
+  "thresholds": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.07
+  ],
+  "curves": {
+    "posterior": [
+      {
+        "shorter": 139,
+        "mean": 6941.620298703285,
+        "full": 253,
+        "delta": 24.702594892778063,
+        "positive_seeds": 9,
+        "negative_seeds": 23,
+        "without_best_seed": 12.969790577260982,
+        "without_best_three": -10.994900171706435
+      },
+      {
+        "shorter": 64,
+        "mean": 6941.242375980331,
+        "full": 253,
+        "delta": 24.32467216982562,
+        "positive_seeds": 10,
+        "negative_seeds": 19,
+        "without_best_seed": 12.337383682409458,
+        "without_best_three": -11.371928082696831
+      },
+      {
+        "shorter": 62,
+        "mean": 6941.946078553175,
+        "full": 253,
+        "delta": 25.028374742668543,
+        "positive_seeds": 10,
+        "negative_seeds": 19,
+        "without_best_seed": 13.063786338247313,
+        "without_best_three": -10.595428691973607
+      },
+      {
+        "shorter": 58,
+        "mean": 6941.8862612160965,
+        "full": 253,
+        "delta": 24.96855740559039,
+        "positive_seeds": 9,
+        "negative_seeds": 18,
+        "without_best_seed": 13.002039409650509,
+        "without_best_three": -10.661434029439157
+      },
+      {
+        "shorter": 48,
+        "mean": 6928.540715682239,
+        "full": 252,
+        "delta": 11.623011871733048,
+        "positive_seeds": 6,
+        "negative_seeds": 16,
+        "without_best_seed": -0.4082078373405143,
+        "without_best_three": -12.255837026167354
+      },
+      {
+        "shorter": 37,
+        "mean": 6932.367411685411,
+        "full": 252,
+        "delta": 15.44970787490471,
+        "positive_seeds": 5,
+        "negative_seeds": 12,
+        "without_best_seed": 3.5419299723850726,
+        "without_best_three": -8.033275919219312
+      },
+      {
+        "shorter": 33,
+        "mean": 6932.688371707072,
+        "full": 252,
+        "delta": 15.770667896565548,
+        "positive_seeds": 5,
+        "negative_seeds": 9,
+        "without_best_seed": 3.873243543131744,
+        "without_best_three": -7.6791131366970085
+      },
+      {
+        "shorter": 22,
+        "mean": 6924.923879905081,
+        "full": 251,
+        "delta": 8.00617609457474,
+        "positive_seeds": 4,
+        "negative_seeds": 6,
+        "without_best_seed": -2.3050435701127774,
+        "without_best_three": -3.177347061653434
+      }
+    ],
+    "short": [
+      {
+        "shorter": 125,
+        "mean": 6941.987991805971,
+        "full": 253,
+        "delta": 25.07028799546518,
+        "positive_seeds": 9,
+        "negative_seeds": 23,
+        "without_best_seed": 13.349344747776716,
+        "without_best_three": -10.952723294620055
+      },
+      {
+        "shorter": 59,
+        "mean": 6941.8878751308275,
+        "full": 253,
+        "delta": 24.970171320320784,
+        "positive_seeds": 10,
+        "negative_seeds": 19,
+        "without_best_seed": 13.0037053861464,
+        "without_best_three": -10.929534478181205
+      },
+      {
+        "shorter": 57,
+        "mean": 6942.59157770367,
+        "full": 253,
+        "delta": 25.673873893163705,
+        "positive_seeds": 10,
+        "negative_seeds": 19,
+        "without_best_seed": 13.730108041984254,
+        "without_best_three": -10.153035087457981
+      },
+      {
+        "shorter": 53,
+        "mean": 6942.531760366592,
+        "full": 253,
+        "delta": 25.61405655608555,
+        "positive_seeds": 9,
+        "negative_seeds": 18,
+        "without_best_seed": 13.66836111338745,
+        "without_best_three": -10.21904042492353
+      },
+      {
+        "shorter": 43,
+        "mean": 6929.186214832735,
+        "full": 252,
+        "delta": 12.26851102222821,
+        "positive_seeds": 6,
+        "negative_seeds": 16,
+        "without_best_seed": 0.25811386639642725,
+        "without_best_three": -11.813443421651728
+      },
+      {
+        "shorter": 32,
+        "mean": 6933.012910835907,
+        "full": 252,
+        "delta": 16.095207025399873,
+        "positive_seeds": 5,
+        "negative_seeds": 12,
+        "without_best_seed": 4.208251676122014,
+        "without_best_three": -7.590882314703686
+      },
+      {
+        "shorter": 28,
+        "mean": 6933.333870857567,
+        "full": 252,
+        "delta": 16.41616704706071,
+        "positive_seeds": 5,
+        "negative_seeds": 9,
+        "without_best_seed": 4.539565246868685,
+        "without_best_three": -7.236719532181382
+      },
+      {
+        "shorter": 18,
+        "mean": 6925.535085463594,
+        "full": 251,
+        "delta": 8.617381653087815,
+        "positive_seeds": 4,
+        "negative_seeds": 6,
+        "without_best_seed": -1.9265913253538633,
+        "without_best_three": -3.033000157475687
+      }
+    ]
+  },
+  "early": [
+    {
+      "seed": 12169114452,
+      "code": 4,
+      "steps": {
+        "stay": 725,
+        "shorter": 981,
+        "faster": 1000,
+        "adaptive": 1000
+      }
+    },
+    {
+      "seed": 12169114452,
+      "code": 6,
+      "steps": {
+        "stay": 613,
+        "shorter": 1000,
+        "faster": 810,
+        "adaptive": 810
+      }
+    },
+    {
+      "seed": 12414404586,
+      "code": 4,
+      "steps": {
+        "stay": 1000,
+        "shorter": 617,
+        "faster": 599,
+        "adaptive": 599
+      }
+    },
+    {
+      "seed": 12414404586,
+      "code": 6,
+      "steps": {
+        "stay": 1000,
+        "shorter": 1000,
+        "faster": 647,
+        "adaptive": 647
+      }
+    },
+    {
+      "seed": 12125433356,
+      "code": 7,
+      "steps": {
+        "stay": 459,
+        "shorter": 463,
+        "faster": 460,
+        "adaptive": 463
+      }
+    },
+    {
+      "seed": 12239960626,
+      "code": 7,
+      "steps": {
+        "stay": 543,
+        "shorter": 1000,
+        "faster": 1000,
+        "adaptive": 1000
+      }
+    },
+    {
+      "seed": 12104654521,
+      "code": 6,
+      "steps": {
+        "stay": 654,
+        "shorter": 1000,
+        "faster": 1000,
+        "adaptive": 1000
+      }
+    },
+    {
+      "seed": 12430448699,
+      "code": 4,
+      "steps": {
+        "stay": 650,
+        "shorter": 1000,
+        "faster": 642,
+        "adaptive": 642
+      }
+    },
+    {
+      "seed": 12448957827,
+      "code": 4,
+      "steps": {
+        "stay": 1000,
+        "shorter": 1000,
+        "faster": 600,
+        "adaptive": 600
+      }
+    }
+  ]
+}

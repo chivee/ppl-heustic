@@ -1,0 +1,1136 @@
+{
+  "primary": {
+    "friction": {
+      "mean": 0.03178851069039813,
+      "low": 0.020505694703433427,
+      "high": 0.042550078581876934,
+      "pass": true
+    },
+    "stay": {
+      "mean": 46.721678980472944,
+      "low": -44.446530753385964,
+      "high": 126.64249319162028,
+      "pass": false
+    },
+    "shorter": {
+      "mean": -14.39346290077285,
+      "low": -74.30682972013027,
+      "high": 31.256210733992546,
+      "pass": false
+    },
+    "faster": {
+      "mean": -16.591225975540304,
+      "low": -26.159778366813352,
+      "high": -7.797673723264286,
+      "pass": false
+    }
+  },
+  "value": {
+    "true_label_score": 6902.967255964225,
+    "true_label_minus_faster": -13.9504478462811,
+    "estimated_minus_true_label": -2.6407781292592034,
+    "estimated_minus_faster": -16.591225975540304,
+    "best_of_two_minus_true_label": 74.70892995028,
+    "best_of_two_minus_estimated": 77.3497080795392
+  },
+  "success": false,
+  "all": {
+    "n": 256,
+    "measured": 256,
+    "errors": {
+      "grip": 0.07798085726634923,
+      "unit": 0.10976936795674735,
+      "median5": 0.017765747400690708,
+      "mass": 0.011908057871971876,
+      "fixed_pitch": 0.02993422302239647,
+      "pitch": 0.010058455180401008,
+      "high": 64,
+      "detected": 43,
+      "false_high": 17,
+      "brier": 0.10598712068633193
+    },
+    "actions": {
+      "faster": 196,
+      "shorter": 60
+    },
+    "outcomes": {
+      "stay": {
+        "mean": 6853.604798854492,
+        "steps": 990.796875,
+        "full": 250,
+        "wins": 198,
+        "losses": 58
+      },
+      "shorter": {
+        "mean": 6914.719940735738,
+        "steps": 996.33203125,
+        "full": 253,
+        "wins": 125,
+        "losses": 71
+      },
+      "faster": {
+        "mean": 6916.917703810506,
+        "steps": 991.2421875,
+        "full": 250,
+        "wins": 15,
+        "losses": 45
+      },
+      "adaptive": {
+        "mean": 6900.326477834966,
+        "steps": 991.25390625,
+        "full": 250,
+        "wins": 0,
+        "losses": 0
+      },
+      "raw": {
+        "mean": 6103.193346772426,
+        "steps": 845.83203125,
+        "full": 157,
+        "wins": 100,
+        "losses": 156
+      },
+      "threshold": {
+        "mean": 6170.774312205038,
+        "steps": 853.9296875,
+        "full": 167,
+        "wins": 92,
+        "losses": 164
+      },
+      "median5": {
+        "mean": 6569.3347710729595,
+        "steps": 972.8203125,
+        "full": 227,
+        "wins": 228,
+        "losses": 28
+      }
+    }
+  },
+  "cells": {
+    "0": {
+      "n": 32,
+      "measured": 32,
+      "errors": {
+        "grip": 0.0206761897076036,
+        "unit": 0.0,
+        "median5": 0.01636311804218851,
+        "mass": 0.0002998389422246249,
+        "fixed_pitch": 0.003375901069027145,
+        "pitch": 0.005595590130691795,
+        "high": 0,
+        "detected": 0,
+        "false_high": 0,
+        "brier": 0.01510310082506398
+      },
+      "actions": {
+        "faster": 32
+      },
+      "outcomes": {
+        "stay": {
+          "mean": 6889.86749745252,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 27,
+          "losses": 5
+        },
+        "shorter": {
+          "mean": 6921.3603868620385,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 18,
+          "losses": 14
+        },
+        "faster": {
+          "mean": 6934.61142234204,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 0
+        },
+        "adaptive": {
+          "mean": 6934.61142234204,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 0
+        },
+        "raw": {
+          "mean": 7390.753699186822,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 32
+        },
+        "threshold": {
+          "mean": 7385.401174895067,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 32
+        },
+        "median5": {
+          "mean": 6760.912811968408,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 31,
+          "losses": 1
+        }
+      }
+    },
+    "1": {
+      "n": 32,
+      "measured": 32,
+      "errors": {
+        "grip": 0.05512624010236861,
+        "unit": 0.0,
+        "median5": 0.008695609355823527,
+        "mass": 0.01999109155529824,
+        "fixed_pitch": 0.003375901069027145,
+        "pitch": 0.005595590130691795,
+        "high": 0,
+        "detected": 0,
+        "false_high": 5,
+        "brier": 0.12999352371998124
+      },
+      "actions": {
+        "faster": 27,
+        "shorter": 5
+      },
+      "outcomes": {
+        "stay": {
+          "mean": 7058.610022548094,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 29,
+          "losses": 3
+        },
+        "shorter": {
+          "mean": 7085.974263662814,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 22,
+          "losses": 5
+        },
+        "faster": {
+          "mean": 7137.571986693293,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 5
+        },
+        "adaptive": {
+          "mean": 7126.188275755341,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 0
+        },
+        "raw": {
+          "mean": 7217.456073313953,
+          "steps": 955.03125,
+          "full": 23,
+          "wins": 9,
+          "losses": 23
+        },
+        "threshold": {
+          "mean": 7565.481999110383,
+          "steps": 994.625,
+          "full": 30,
+          "wins": 3,
+          "losses": 29
+        },
+        "median5": {
+          "mean": 6816.283528461985,
+          "steps": 992.75,
+          "full": 31,
+          "wins": 31,
+          "losses": 1
+        }
+      }
+    },
+    "2": {
+      "n": 32,
+      "measured": 32,
+      "errors": {
+        "grip": 0.07903366853636778,
+        "unit": 0.2195387359134947,
+        "median5": 0.012756997441523345,
+        "mass": 0.0004871216641426472,
+        "fixed_pitch": 0.003375901069027145,
+        "pitch": 0.005595590130691795,
+        "high": 16,
+        "detected": 10,
+        "false_high": 0,
+        "brier": 0.07505549438188426
+      },
+      "actions": {
+        "faster": 22,
+        "shorter": 10
+      },
+      "outcomes": {
+        "stay": {
+          "mean": 6860.75786707152,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 25,
+          "losses": 7
+        },
+        "shorter": {
+          "mean": 6938.433492790103,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 10,
+          "losses": 12
+        },
+        "faster": {
+          "mean": 6941.029881496808,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 2,
+          "losses": 8
+        },
+        "adaptive": {
+          "mean": 6922.895976314056,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 0
+        },
+        "raw": {
+          "mean": 7402.439447511017,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 32
+        },
+        "threshold": {
+          "mean": 7387.500925159229,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 32
+        },
+        "median5": {
+          "mean": 6738.533918022475,
+          "steps": 995.6875,
+          "full": 31,
+          "wins": 31,
+          "losses": 1
+        }
+      }
+    },
+    "3": {
+      "n": 32,
+      "measured": 32,
+      "errors": {
+        "grip": 0.12897978261402787,
+        "unit": 0.2195387359134947,
+        "median5": 0.013659208427629802,
+        "mass": 0.023977727003916347,
+        "fixed_pitch": 0.003375901069027145,
+        "pitch": 0.005595590130691795,
+        "high": 16,
+        "detected": 11,
+        "false_high": 0,
+        "brier": 0.10359572354333924
+      },
+      "actions": {
+        "faster": 21,
+        "shorter": 11
+      },
+      "outcomes": {
+        "stay": {
+          "mean": 7022.905536358032,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 24,
+          "losses": 8
+        },
+        "shorter": {
+          "mean": 7031.742143740741,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 14,
+          "losses": 7
+        },
+        "faster": {
+          "mean": 7083.520734484161,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 3,
+          "losses": 8
+        },
+        "adaptive": {
+          "mean": 7057.334774232867,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 0
+        },
+        "raw": {
+          "mean": 7092.285675294081,
+          "steps": 949.84375,
+          "full": 24,
+          "wins": 9,
+          "losses": 23
+        },
+        "threshold": {
+          "mean": 6777.802157716393,
+          "steps": 920.59375,
+          "full": 23,
+          "wins": 11,
+          "losses": 21
+        },
+        "median5": {
+          "mean": 6709.350029470274,
+          "steps": 989.09375,
+          "full": 27,
+          "wins": 30,
+          "losses": 2
+        }
+      }
+    },
+    "4": {
+      "n": 32,
+      "measured": 32,
+      "errors": {
+        "grip": 0.04324932058805939,
+        "unit": 0.0,
+        "median5": 0.027571740838447985,
+        "mass": 0.0007918430279742796,
+        "fixed_pitch": 0.05649254497576579,
+        "pitch": 0.014436019809655153,
+        "high": 0,
+        "detected": 0,
+        "false_high": 1,
+        "brier": 0.06611327331175393
+      },
+      "actions": {
+        "faster": 31,
+        "shorter": 1
+      },
+      "outcomes": {
+        "stay": {
+          "mean": 6643.842383519045,
+          "steps": 980.46875,
+          "full": 30,
+          "wins": 23,
+          "losses": 9
+        },
+        "shorter": {
+          "mean": 6708.529717780702,
+          "steps": 987.4375,
+          "full": 30,
+          "wins": 19,
+          "losses": 12
+        },
+        "faster": {
+          "mean": 6566.601054420205,
+          "steps": 963.78125,
+          "full": 29,
+          "wins": 0,
+          "losses": 1
+        },
+        "adaptive": {
+          "mean": 6561.826268792132,
+          "steps": 963.78125,
+          "full": 29,
+          "wins": 0,
+          "losses": 0
+        },
+        "raw": {
+          "mean": 4912.600870329671,
+          "steps": 715.15625,
+          "full": 14,
+          "wins": 17,
+          "losses": 15
+        },
+        "threshold": {
+          "mean": 4842.286108678377,
+          "steps": 707.59375,
+          "full": 14,
+          "wins": 18,
+          "losses": 14
+        },
+        "median5": {
+          "mean": 6748.207986038734,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 21,
+          "losses": 11
+        }
+      }
+    },
+    "5": {
+      "n": 32,
+      "measured": 32,
+      "errors": {
+        "grip": 0.0871526020109222,
+        "unit": 0.0,
+        "median5": 0.022789198723335864,
+        "mass": 0.026492792266575416,
+        "fixed_pitch": 0.05649254497576579,
+        "pitch": 0.013849684623410987,
+        "high": 0,
+        "detected": 0,
+        "false_high": 10,
+        "brier": 0.2626075539751069
+      },
+      "actions": {
+        "faster": 22,
+        "shorter": 10
+      },
+      "outcomes": {
+        "stay": {
+          "mean": 6992.515353060955,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 23,
+          "losses": 9
+        },
+        "shorter": {
+          "mean": 6974.630719275765,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 16,
+          "losses": 6
+        },
+        "faster": {
+          "mean": 7052.032174211845,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 10
+        },
+        "adaptive": {
+          "mean": 7015.055361294477,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 0
+        },
+        "raw": {
+          "mean": 5371.955153041901,
+          "steps": 767.03125,
+          "full": 11,
+          "wins": 22,
+          "losses": 10
+        },
+        "threshold": {
+          "mean": 5974.2063891128055,
+          "steps": 827.4375,
+          "full": 17,
+          "wins": 15,
+          "losses": 17
+        },
+        "median5": {
+          "mean": 6489.054024685895,
+          "steps": 954.125,
+          "full": 27,
+          "wins": 29,
+          "losses": 3
+        }
+      }
+    },
+    "6": {
+      "n": 32,
+      "measured": 32,
+      "errors": {
+        "grip": 0.0813266602359322,
+        "unit": 0.2195387359134947,
+        "median5": 0.023504600553284946,
+        "mass": 0.0007754610386982372,
+        "fixed_pitch": 0.05649254497576579,
+        "pitch": 0.013616058462204024,
+        "high": 16,
+        "detected": 11,
+        "false_high": 0,
+        "brier": 0.06531420692733642
+      },
+      "actions": {
+        "faster": 21,
+        "shorter": 11
+      },
+      "outcomes": {
+        "stay": {
+          "mean": 6607.486852623484,
+          "steps": 977.09375,
+          "full": 30,
+          "wins": 24,
+          "losses": 8
+        },
+        "shorter": {
+          "mean": 6831.5767809990775,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 12,
+          "losses": 9
+        },
+        "faster": {
+          "mean": 6747.564912922663,
+          "steps": 983.03125,
+          "full": 30,
+          "wins": 4,
+          "losses": 7
+        },
+        "adaptive": {
+          "mean": 6742.673880719194,
+          "steps": 983.03125,
+          "full": 30,
+          "wins": 0,
+          "losses": 0
+        },
+        "raw": {
+          "mean": 4656.362705416201,
+          "steps": 689.65625,
+          "full": 11,
+          "wins": 21,
+          "losses": 11
+        },
+        "threshold": {
+          "mean": 4486.634379862844,
+          "steps": 665.3125,
+          "full": 9,
+          "wins": 22,
+          "losses": 10
+        },
+        "median5": {
+          "mean": 6318.755707446055,
+          "steps": 947.0625,
+          "full": 26,
+          "wins": 25,
+          "losses": 7
+        }
+      }
+    },
+    "7": {
+      "n": 32,
+      "measured": 32,
+      "errors": {
+        "grip": 0.12830239433551213,
+        "unit": 0.2195387359134947,
+        "median5": 0.016785505823291694,
+        "mass": 0.02244858747694521,
+        "fixed_pitch": 0.05649254497576579,
+        "pitch": 0.01618351802517072,
+        "high": 16,
+        "detected": 11,
+        "false_high": 1,
+        "brier": 0.13011408880618947
+      },
+      "actions": {
+        "faster": 20,
+        "shorter": 12
+      },
+      "outcomes": {
+        "stay": {
+          "mean": 6752.852878202293,
+          "steps": 968.8125,
+          "full": 30,
+          "wins": 23,
+          "losses": 9
+        },
+        "shorter": {
+          "mean": 6825.512020774666,
+          "steps": 983.21875,
+          "full": 31,
+          "wins": 14,
+          "losses": 6
+        },
+        "faster": {
+          "mean": 6872.409463913034,
+          "steps": 983.125,
+          "full": 31,
+          "wins": 6,
+          "losses": 6
+        },
+        "adaptive": {
+          "mean": 6842.025863229619,
+          "steps": 983.21875,
+          "full": 31,
+          "wins": 0,
+          "losses": 0
+        },
+        "raw": {
+          "mean": 4781.693150085757,
+          "steps": 689.9375,
+          "full": 10,
+          "wins": 22,
+          "losses": 10
+        },
+        "threshold": {
+          "mean": 4946.881363105209,
+          "steps": 715.875,
+          "full": 10,
+          "wins": 23,
+          "losses": 9
+        },
+        "median5": {
+          "mean": 5973.5801624898595,
+          "steps": 903.84375,
+          "full": 21,
+          "wins": 30,
+          "losses": 2
+        }
+      }
+    }
+  },
+  "choices": {
+    "shorter": {
+      "n": 60,
+      "measured": 60,
+      "errors": {
+        "grip": 0.0843600397961758,
+        "unit": 0.15927923018983497,
+        "median5": 0.013671183803036674,
+        "mass": 0.00884931741955777,
+        "fixed_pitch": 0.033815576546137587,
+        "pitch": 0.009220682553033153,
+        "high": 43,
+        "detected": 43,
+        "false_high": 17,
+        "brier": 0.20429299185962035
+      },
+      "actions": {
+        "shorter": 60
+      },
+      "outcomes": {
+        "stay": {
+          "mean": 6964.566023190109,
+          "steps": 990.9833333333333,
+          "full": 59,
+          "wins": 40,
+          "losses": 20
+        },
+        "shorter": {
+          "mean": 6989.428561442846,
+          "steps": 991.05,
+          "full": 59,
+          "wins": 0,
+          "losses": 0
+        },
+        "faster": {
+          "mean": 7060.217792271816,
+          "steps": 991.0,
+          "full": 59,
+          "wins": 15,
+          "losses": 45
+        },
+        "adaptive": {
+          "mean": 6989.428561442846,
+          "steps": 991.05,
+          "full": 59,
+          "wins": 0,
+          "losses": 0
+        },
+        "raw": {
+          "mean": 5789.140327464822,
+          "steps": 797.0166666666667,
+          "full": 32,
+          "wins": 27,
+          "losses": 33
+        },
+        "threshold": {
+          "mean": 5949.90100376071,
+          "steps": 818.2833333333333,
+          "full": 35,
+          "wins": 27,
+          "losses": 33
+        },
+        "median5": {
+          "mean": 6509.593927931056,
+          "steps": 952.6166666666667,
+          "full": 48,
+          "wins": 52,
+          "losses": 8
+        }
+      }
+    },
+    "faster": {
+      "n": 196,
+      "measured": 196,
+      "errors": {
+        "grip": 0.07602804628783089,
+        "unit": 0.09461328768131237,
+        "median5": 0.019019185236707252,
+        "mass": 0.012844406990057827,
+        "fixed_pitch": 0.028746053576353275,
+        "pitch": 0.010314916188778923,
+        "high": 21,
+        "detected": 0,
+        "false_high": 0,
+        "brier": 0.0758934866536926
+      },
+      "actions": {
+        "faster": 196
+      },
+      "outcomes": {
+        "stay": {
+          "mean": 6819.6370771191,
+          "steps": 990.7397959183673,
+          "full": 191,
+          "wins": 158,
+          "losses": 38
+        },
+        "shorter": {
+          "mean": 6891.849954804992,
+          "steps": 997.9489795918367,
+          "full": 194,
+          "wins": 125,
+          "losses": 71
+        },
+        "faster": {
+          "mean": 6873.0503297917385,
+          "steps": 991.3163265306123,
+          "full": 191,
+          "wins": 0,
+          "losses": 0
+        },
+        "adaptive": {
+          "mean": 6873.0503297917385,
+          "steps": 991.3163265306123,
+          "full": 191,
+          "wins": 0,
+          "losses": 0
+        },
+        "raw": {
+          "mean": 6199.332026152304,
+          "steps": 860.7755102040817,
+          "full": 125,
+          "wins": 73,
+          "losses": 123
+        },
+        "threshold": {
+          "mean": 6238.388590300239,
+          "steps": 864.8418367346939,
+          "full": 132,
+          "wins": 65,
+          "losses": 131
+        },
+        "median5": {
+          "mean": 6587.622784279666,
+          "steps": 979.0051020408164,
+          "full": 179,
+          "wins": 176,
+          "losses": 20
+        }
+      }
+    }
+  },
+  "worst": {
+    "raw": {
+      "n": 32,
+      "measured": 32,
+      "errors": {
+        "grip": 0.07858713389211194,
+        "unit": 0.1180975183459507,
+        "median5": 0.02002497958125359,
+        "mass": 0.01414856041454354,
+        "fixed_pitch": 0.013026105093064863,
+        "pitch": 0.0062515947711146444,
+        "high": 7,
+        "detected": 5,
+        "false_high": 2,
+        "brier": 0.08584749591239965
+      },
+      "actions": {
+        "faster": 25,
+        "shorter": 7
+      },
+      "outcomes": {
+        "stay": {
+          "mean": 6902.214626975542,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 19,
+          "losses": 13
+        },
+        "shorter": {
+          "mean": 6840.262238194784,
+          "steps": 988.03125,
+          "full": 31,
+          "wins": 9,
+          "losses": 16
+        },
+        "faster": {
+          "mean": 6745.443272447513,
+          "steps": 974.96875,
+          "full": 30,
+          "wins": 1,
+          "losses": 6
+        },
+        "adaptive": {
+          "mean": 6720.591851661689,
+          "steps": 974.96875,
+          "full": 30,
+          "wins": 0,
+          "losses": 0
+        },
+        "raw": {
+          "mean": 7559.604125843483,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 32
+        },
+        "threshold": {
+          "mean": 7248.621605429595,
+          "steps": 974.96875,
+          "full": 28,
+          "wins": 5,
+          "losses": 27
+        },
+        "median5": {
+          "mean": 6641.879562391479,
+          "steps": 982.03125,
+          "full": 28,
+          "wins": 26,
+          "losses": 6
+        }
+      },
+      "codes": [
+        0,
+        3,
+        1,
+        6,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3,
+        4,
+        2,
+        1,
+        3,
+        1,
+        0,
+        0,
+        3,
+        5,
+        5,
+        1,
+        3,
+        1,
+        3,
+        3,
+        7,
+        2,
+        1,
+        1,
+        0,
+        2,
+        4
+      ]
+    },
+    "threshold": {
+      "n": 32,
+      "measured": 32,
+      "errors": {
+        "grip": 0.07732832970011087,
+        "unit": 0.06388777815380128,
+        "median5": 0.019807837010080452,
+        "mass": 0.017603045453314876,
+        "fixed_pitch": 0.020186121472128168,
+        "pitch": 0.00670634923403142,
+        "high": 5,
+        "detected": 3,
+        "false_high": 7,
+        "brier": 0.18560211610429575
+      },
+      "actions": {
+        "faster": 22,
+        "shorter": 10
+      },
+      "outcomes": {
+        "stay": {
+          "mean": 6826.238063986577,
+          "steps": 989.0625,
+          "full": 31,
+          "wins": 18,
+          "losses": 14
+        },
+        "shorter": {
+          "mean": 6829.98807224753,
+          "steps": 988.03125,
+          "full": 31,
+          "wins": 10,
+          "losses": 12
+        },
+        "faster": {
+          "mean": 6678.517735150004,
+          "steps": 963.78125,
+          "full": 29,
+          "wins": 0,
+          "losses": 10
+        },
+        "adaptive": {
+          "mean": 6630.189370074889,
+          "steps": 963.78125,
+          "full": 29,
+          "wins": 0,
+          "losses": 0
+        },
+        "raw": {
+          "mean": 6939.326032246769,
+          "steps": 935.6875,
+          "full": 24,
+          "wins": 7,
+          "losses": 25
+        },
+        "threshold": {
+          "mean": 7544.770879161578,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 0,
+          "losses": 32
+        },
+        "median5": {
+          "mean": 6692.801071522041,
+          "steps": 986.4375,
+          "full": 30,
+          "wins": 25,
+          "losses": 7
+        }
+      },
+      "codes": [
+        6,
+        0,
+        5,
+        6,
+        2,
+        1,
+        1,
+        1,
+        5,
+        1,
+        4,
+        2,
+        3,
+        1,
+        1,
+        1,
+        5,
+        3,
+        5,
+        5,
+        0,
+        1,
+        1,
+        3,
+        3,
+        5,
+        4,
+        1,
+        3,
+        0,
+        2,
+        4
+      ]
+    },
+    "median5": {
+      "n": 32,
+      "measured": 32,
+      "errors": {
+        "grip": 0.06829225544073547,
+        "unit": 0.12252582468964963,
+        "median5": 0.01986314693072461,
+        "mass": 0.0026940866252578542,
+        "fixed_pitch": 0.04274326634202305,
+        "pitch": 0.015133116708779043,
+        "high": 10,
+        "detected": 8,
+        "false_high": 2,
+        "brier": 0.07570568304131545
+      },
+      "actions": {
+        "faster": 22,
+        "shorter": 10
+      },
+      "outcomes": {
+        "stay": {
+          "mean": 6527.186006396068,
+          "steps": 960.0625,
+          "full": 29,
+          "wins": 15,
+          "losses": 17
+        },
+        "shorter": {
+          "mean": 6578.0735545124735,
+          "steps": 971.25,
+          "full": 30,
+          "wins": 8,
+          "losses": 14
+        },
+        "faster": {
+          "mean": 6371.061224811645,
+          "steps": 940.96875,
+          "full": 27,
+          "wins": 3,
+          "losses": 7
+        },
+        "adaptive": {
+          "mean": 6324.570269459424,
+          "steps": 941.0625,
+          "full": 27,
+          "wins": 0,
+          "losses": 0
+        },
+        "raw": {
+          "mean": 5301.371539356007,
+          "steps": 753.5,
+          "full": 16,
+          "wins": 14,
+          "losses": 18
+        },
+        "threshold": {
+          "mean": 5492.7265766333085,
+          "steps": 776.25,
+          "full": 16,
+          "wins": 15,
+          "losses": 17
+        },
+        "median5": {
+          "mean": 6801.007222721969,
+          "steps": 1000.0,
+          "full": 32,
+          "wins": 17,
+          "losses": 15
+        }
+      },
+      "codes": [
+        2,
+        3,
+        6,
+        6,
+        2,
+        4,
+        6,
+        7,
+        5,
+        3,
+        4,
+        5,
+        0,
+        4,
+        4,
+        0,
+        5,
+        7,
+        4,
+        6,
+        6,
+        5,
+        7,
+        6,
+        2,
+        2,
+        4,
+        2,
+        3,
+        4,
+        6,
+        4
+      ]
+    }
+  }
+}

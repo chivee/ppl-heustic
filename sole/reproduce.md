@@ -51,3 +51,10 @@ cmp sole/results/summary.json "$work/summary.json"
 "$py" -m sole.study sole/results/seed.txt "$work/blind"
 cmp sole/results/trials.jsonl "$work/blind/trials.jsonl"
 ```
+
+揭晓后的[敏感性检查](diagnostic.py)仅复用原始记录。对两种质量估计及从 0 至 0.07 的八个俯仰门槛逐一计分，同时报告剔除收益最大的一个或三个种子后的差值。
+
+```bash
+"$py" -m sole.diagnostic > "$work/diagnostic.json"
+cmp sole/results/diagnostic.json "$work/diagnostic.json"
+```
