@@ -52,3 +52,12 @@ cmp joint/results/search.jsonl "$work/rebuild/search.jsonl"
 ```
 
 [分时诊断](windows.py)在冻结后另加。重放全部获选点并核对五个控制器的全部原记录。只对叠加扰动条件，按偏差起点前 40 步、前 10 步偏差、余下 150 步偏差、结束后 10 步和随后 40 步汇总。实际进入较快步态且仍存活时才计入。每条记录依次为偏差概率、高度及俯仰角原始绝对误差、两者校正后绝对误差。时刻、扰动类型和真实误差只在控制器给出动作后由评测端使用。该项诊断不改变主检验。
+
+## 揭晓后单通道实验
+
+[干预程序](ablation.py)在已公开的 72 个获选点重跑三种变体，分别只扣除高度、只扣除角度或把反馈中的两个偏差限制在 ±0.07 米和 ±0.09 弧度。上限也影响后续递推。每个变体独立驾驶，没有重新攻击。原始 [ablation.jsonl](results/ablation.jsonl) 各行与获选点顺序一致。
+
+```bash
+"$py" -m joint.ablation > "$work/ablation.jsonl"
+cmp joint/results/ablation.jsonl "$work/ablation.jsonl"
+```
