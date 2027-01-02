@@ -1,0 +1,99 @@
+{
+  "lower": 0.10469012707783747,
+  "upper": 0.4074182827709484,
+  "cuts": [
+    {
+      "target": "break",
+      "control": "raw",
+      "share": 0.830297125517132,
+      "requires": "below"
+    },
+    {
+      "target": "break",
+      "control": "threshold",
+      "share": 0.7949771997467933,
+      "requires": "below"
+    },
+    {
+      "target": "stronger",
+      "control": "raw",
+      "share": 0.830297125517132,
+      "requires": "below"
+    },
+    {
+      "target": "stronger",
+      "control": "threshold",
+      "share": 0.7949771997467933,
+      "requires": "below"
+    },
+    {
+      "target": "raw",
+      "control": "raw",
+      "share": 0.44048366893401053,
+      "requires": "below"
+    },
+    {
+      "target": "raw",
+      "control": "threshold",
+      "share": 0.8321842087940593,
+      "requires": "below"
+    },
+    {
+      "target": "threshold",
+      "control": "raw",
+      "share": 0.8324925619866134,
+      "requires": "below"
+    },
+    {
+      "target": "threshold",
+      "control": "threshold",
+      "share": 0.4074182827709484,
+      "requires": "below"
+    },
+    {
+      "target": "median5",
+      "control": "median5",
+      "share": 0.10469012707783747,
+      "requires": "above"
+    },
+    {
+      "target": "lowest",
+      "control": "threshold",
+      "share": 0.9558055292062337,
+      "requires": "below"
+    }
+  ],
+  "share": 0.25,
+  "differences": {
+    "break": {
+      "raw": 1257.8593869627414,
+      "threshold": 1088.3734424850984,
+      "median5": 86.00032103372473
+    },
+    "stronger": {
+      "raw": 1257.8593869627414,
+      "threshold": 1088.3734424850984,
+      "median5": 86.00032103372473
+    },
+    "raw": {
+      "raw": 185.32658600230707,
+      "threshold": 887.2208746445439,
+      "median5": 84.94030197703478
+    },
+    "threshold": {
+      "raw": 993.6578430306517,
+      "threshold": 149.21525412555775,
+      "median5": 91.01176723793515
+    },
+    "median5": {
+      "raw": 3020.302168392103,
+      "threshold": 2945.1502294237353,
+      "median5": 23.054053083992585
+    },
+    "lowest": {
+      "raw": 1797.823358021321,
+      "threshold": 1711.7343376843467,
+      "median5": 72.52996520146098
+    }
+  }
+}

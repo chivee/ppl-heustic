@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cadence 在哪些环境组合下领先？</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#152c39;--soft:#516470;--line:#d9e2e6;--pos:#056a61;--neg:#aa3e26;--paper:#f1f5f5}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:990px;margin:auto;padding:32px 24px}
+header{color:var(--pos);font-weight:700;font-size:13px;letter-spacing:.08em}
+h1{font-size:clamp(22px,3.8vw,36px);line-height:1.32;letter-spacing:-.03em;margin:.3em 0}
+p{color:var(--soft);margin:8px 0}
+section{margin:22px 0;padding:20px 24px;background:white;border:1px solid var(--line);border-radius:14px}
+label{font-weight:650}output{color:var(--pos);font-weight:700}
+.line{display:flex;align-items:baseline;justify-content:space-between;gap:4px;flex-wrap:wrap}
+input{width:100%;margin:16px 0 8px;accent-color:var(--pos);cursor:pointer;min-height:25px}
+button{background:white;border:1px solid #9cb5b9;padding:5px 12px;border-radius:100px;color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
+button:hover,button:focus-visible{background:#e1f5ee}
+#band{position:relative;height:12px;background:#dae4e7;border-radius:6px;margin:2px 8px 8px}
+#good{position:absolute;top:0;height:100%;background:#319382}
+#cursor{position:absolute;top:-3px;width:3px;bottom:-3px;background:var(--ink);border-radius:2px}
+small,.fine{font-size:13px;color:var(--soft)}
+#count{font-size:26px;font-weight:720;color:var(--pos)}
+#weak{font-size:15px;font-weight:650}
+table{width:100%;text-align:right;border-collapse:collapse;table-layout:fixed;margin-top:10px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);font-size:15px}
+th:first-child{text-align:left;width:32%}th{font-weight:550;color:var(--soft)}
+td{font-weight:650;color:var(--pos)}
+td.loss{color:var(--neg);background:#fff1e9}
+td.closest{outline:2px solid currentColor;outline-offset:-3px}
+details{font-size:14px;color:var(--soft);margin:10px 0}
+summary{cursor:pointer;font-weight:600;color:var(--ink)}
+a{color:var(--pos)}
+@media(max-width:570px){main{padding:20px 10px}section{padding:14px 10px}p,label{font-size:14px}td,th{padding:8px 2px;font-size:12px}th:first-child{width:29%}.line{gap:8px}}
+</style>
+</head>
+<body>
+<main>
+<header>WALKER2D　/　CADENCE　·　576 个初态</header>
+<h1>环境比例变了，平均回报还能领先吗？</h1>
+<p>每个攻击目标都保留原种子上最不利的提案。滑动调节中途减重、只变摩擦和复合变化这三类环境的总权重，其余九类分配剩余权重。两组内部各类等权。</p>
+<section>
+<div class="line"><label for="share">三类物理变化的权重　<output id="pct">25%</output></label><button id="reset" type="button">恢复十二类等权</button></div>
+<input id="share" type="range" min="0" max="1000" step="1" value="250" aria-label="三类物理变化的总权重">
+<div id="band" aria-hidden="true"><span id="good"></span><span id="cursor"></span></div>
+<div class="line"><small>0%　仅原九类</small><small>100%　仅新增三类</small></div>
+<p class="fine" id="range"></p>
+</section>
+<section>
+<div class="line" aria-live="polite"><span id="count"></span><span id="weak"></span></div>
+<table aria-label="Cadence 相对每个对照的平均回报差">
+<thead><tr><th scope="col">攻击目标</th><th scope="col">标准 code</th><th scope="col">简单阈值</th><th scope="col">五次中位数</th></tr></thead>
+<tbody id="grid"></tbody></table>
+<p class="fine">正数表示 Cadence 平均领先。负数表示对照领先。描边标出最小分差。使用未取整的回报判定严格领先。</p>
+</section>
+<details open><summary>如何解释这个范围？</summary>
+<p>这是揭晓后的权重敏感性分析。每格按所选权重对两组环境的均分差加权，搜索路径和每个初态的获选结果不变。绿色区间取 18 个正分差条件的交集。它描述这批样本的均值。抽样不确定性另见试验报告。预注册的十二类等权结果有 16 项联合校正区间下界为正。</p>
+<p>原九类包括持续偏差、动作延迟、漂移与延迟、偏差和间歇延迟、突发读数异常、质量与摩擦伴强噪声、持续延迟、间歇延迟、分段延迟。新增组的复合变化同时包含减重、摩擦变化和临时传感器偏差。前两个攻击目标本次选中相同路径。</p></details>
+<footer class="fine">基于 <a href="https://github.com/chivee/ppl-heustic/tree/main/cadence">ppl-heustic / cadence</a> 公开结果。页面计算可完全离线运行。</footer>
+</main>
+<script>
+const data=__MIX_DATA__;
+const targets=["优先找反例","最强对照领先","原版领先","阈值领先","中位数领先","自身回报最低"];
+const names=["原版","阈值","中位数"];
+const byId=k=>document.getElementById(k);
+const fmt=x=>(x>0?"+":"")+x.toFixed(2);
+const pc=x=>(100*x).toFixed(2)+"%";
+const slider=byId("share");
+function gaps(w){
+  return data.values.previous.map((r,i)=>r.map((x,j)=>(1-w)*x+w*data.values.added[i][j]));
+}
+function render(){
+  const w=Number(slider.value)/1000;
+  const a=gaps(w), scores=a.flat(), n=scores.filter(x=>x>0).length;
+  const low=Math.min(...scores), ix=scores.indexOf(low);
+  byId("pct").textContent=(w*100).toFixed(1)+"%";
+  byId("cursor").style.left=(w*100)+"%";
+  byId("count").textContent=n+" / 18 项领先";
+  byId("weak").textContent="最小分差　"+targets[Math.floor(ix/3)]+" · 对"+names[ix%3]+"　"+fmt(low);
+  byId("grid").innerHTML=a.map((r,i)=>'<tr><th scope="row">'+targets[i]+'</th>'+r.map(x=>'<td class="'+(x<=0?'loss ':'')+(x===low?'closest':'')+'">'+fmt(x)+'</td>').join("")+'</tr>').join("");
+}
+byId("good").style.left=pc(data.bounds.lower);
+byId("good").style.width=pc(data.bounds.upper-data.bounds.lower);
+byId("range").textContent="绿色区间内 18 项均分都领先，两个临界权重约为 "+pc(data.bounds.lower)+" 和 "+pc(data.bounds.upper)+"。";
+slider.addEventListener("input",render);
+byId("reset").addEventListener("click",()=>{slider.value=250;render()});
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+[
+  {
+    "line": 1294,
+    "seed": 15590542065,
+    "family": "latency",
+    "observed_steps": 148,
+    "physics": {},
+    "delays_before_end": 68,
+    "controls": {
+      "no_delay": {
+        "steps": 1000,
+        "score": 7423.164973128267,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      }
+    }
+  },
+  {
+    "line": 1296,
+    "seed": 15590542065,
+    "family": "latency",
+    "observed_steps": 135,
+    "physics": {},
+    "delays_before_end": 56,
+    "controls": {
+      "no_delay": {
+        "steps": 1000,
+        "score": 7423.164973128267,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      }
+    }
+  },
+  {
+    "line": 1543,
+    "seed": 15925919198,
+    "family": "lag_bias",
+    "observed_steps": 470,
+    "physics": {},
+    "delays_before_end": 89,
+    "controls": {
+      "no_delay": {
+        "steps": 1000,
+        "score": 6763.438196279835,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_height": {
+        "steps": 1000,
+        "score": 6647.522827997742,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_pitch": {
+        "steps": 719,
+        "score": 4694.131301248418,
+        "opportunity": "ambiguous",
+        "events": [],
+        "trip": -1
+      },
+      "clean_all": {
+        "steps": 1000,
+        "score": 6667.429454333843,
+        "opportunity": "timing",
+        "events": [],
+        "trip": -1
+      }
+    }
+  },
+  {
+    "line": 1813,
+    "seed": 15903965404,
+    "family": "traction",
+    "observed_steps": 246,
+    "physics": {
+      "friction_scale": 1.1447895918565565,
+      "mass_scale": 0.8332280689999207
+    },
+    "delays_before_end": 0,
+    "controls": {
+      "clean_height": {
+        "steps": 1000,
+        "score": 6603.198426558985,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_pitch": {
+        "steps": 1000,
+        "score": 6595.860014264586,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_all": {
+        "steps": 935,
+        "score": 6349.190457200668,
+        "opportunity": "timing",
+        "events": [],
+        "trip": -1
+      },
+      "default_friction_scale": {
+        "steps": 252,
+        "score": 1023.966768008698,
+        "opportunity": "ambiguous",
+        "events": [],
+        "trip": -1
+      },
+      "default_mass_scale": {
+        "steps": 1000,
+        "score": 6686.566889404784,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      }
+    }
+  },
+  {
+    "line": 4676,
+    "seed": 16450352649,
+    "family": "traction",
+    "observed_steps": 223,
+    "physics": {
+      "friction_scale": 1.134740534470205,
+      "mass_scale": 1.0073089461384859
+    },
+    "delays_before_end": 0,
+    "controls": {
+      "clean_height": {
+        "steps": 1000,
+        "score": 6748.015845441485,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_pitch": {
+        "steps": 1000,
+        "score": 6379.501605480274,
+        "opportunity": "ambiguous",
+        "events": [],
+        "trip": -1
+      },
+      "clean_all": {
+        "steps": 1000,
+        "score": 7498.647909377996,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "default_friction_scale": {
+        "steps": 1000,
+        "score": 6719.422790410735,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "default_mass_scale": {
+        "steps": 912,
+        "score": 5876.737431354644,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      }
+    }
+  },
+  {
+    "line": 5429,
+    "seed": 16338630649,
+    "family": "latency",
+    "observed_steps": 154,
+    "physics": {},
+    "delays_before_end": 70,
+    "controls": {
+      "no_delay": {
+        "steps": 1000,
+        "score": 7426.355190173015,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      }
+    }
+  },
+  {
+    "line": 5805,
+    "seed": 16273639839,
+    "family": "glitches",
+    "observed_steps": 420,
+    "physics": {},
+    "delays_before_end": 0,
+    "controls": {
+      "clean_height": {
+        "steps": 1000,
+        "score": 6710.231552356859,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_pitch": {
+        "steps": 1000,
+        "score": 6692.490937294074,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_all": {
+        "steps": 1000,
+        "score": 7420.567826704218,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      }
+    }
+  },
+  {
+    "line": 6994,
+    "seed": 16011405354,
+    "family": "drift_lag",
+    "observed_steps": 487,
+    "physics": {},
+    "delays_before_end": 304,
+    "controls": {
+      "no_delay": {
+        "steps": 1000,
+        "score": 6702.348005368029,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_height": {
+        "steps": 422,
+        "score": 2366.0563317305628,
+        "opportunity": null,
+        "events": [],
+        "trip": 210
+      },
+      "clean_pitch": {
+        "steps": 1000,
+        "score": 6737.31462312134,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_all": {
+        "steps": 887,
+        "score": 6021.291601653281,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      }
+    }
+  },
+  {
+    "line": 7385,
+    "seed": 16070052425,
+    "family": "traction",
+    "observed_steps": 441,
+    "physics": {
+      "friction_scale": 1.2902721039486138,
+      "mass_scale": 1.0801737099711186
+    },
+    "delays_before_end": 0,
+    "controls": {
+      "clean_height": {
+        "steps": 1000,
+        "score": 6432.2939589622665,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_pitch": {
+        "steps": 481,
+        "score": 2640.803729138016,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "clean_all": {
+        "steps": 1000,
+        "score": 6739.482802767625,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      },
+      "default_friction_scale": {
+        "steps": 524,
+        "score": 3120.522741593171,
+        "opportunity": "ambiguous",
+        "events": [],
+        "trip": -1
+      },
+      "default_mass_scale": {
+        "steps": 1000,
+        "score": 6960.571133499349,
+        "opportunity": null,
+        "events": [],
+        "trip": -1
+      }
+    }
+  }
+]
