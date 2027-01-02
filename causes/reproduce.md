@@ -76,3 +76,18 @@ for name in delay mixed; do
   cmp "$file" "$work/$name.jsonl"
 done
 ```
+
+## 补充诊断
+
+```bash
+python3 -m causes.explain > "$work/decomposition.json"
+cmp causes/results/decomposition.json "$work/decomposition.json"
+"$py" -m causes.explain --witnesses > "$work/diagnoses.jsonl"
+cmp causes/results/diagnoses.jsonl "$work/diagnoses.jsonl"
+# 重画图表还需要 Matplotlib 和 Noto Sans CJK JP
+python3 -m causes.plot
+```
+
+[回报分解](results/decomposition.json)把回报写成步数乘以实际每步平均回报。两者的回报差精确等于步数差乘两者平均的每步回报，加上每步回报差乘两者的平均步数。另按双方是否走满列出四类贡献，每项贡献除以全部入选数。这是描述性恒等式，不能直接解释因果效应。
+
+[反例诊断](results/diagnoses.jsonl)先核对四个主控制器的重放成绩与原始搜索记录逐项一致，再用相同初态和外部随机序列，逐项去掉全部观测误差、去掉延迟、恢复单位质量或单位摩擦，另测四种消融及上一版。只在存在相应扰动时重跑该项。各项都会改变之后的身体轨迹。它们不参与主检验。

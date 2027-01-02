@@ -1,0 +1,1372 @@
+{
+  "comparisons": {
+    "raw": {
+      "mean": -764.436024712704,
+      "low": -1207.3796570301834,
+      "high": -348.5000158043535,
+      "pass": false
+    },
+    "threshold": {
+      "mean": -724.6905715921857,
+      "low": -1217.9132045250108,
+      "high": -208.9607086285784,
+      "pass": false
+    },
+    "median5": {
+      "mean": -883.9555775743106,
+      "low": -1184.251664404779,
+      "high": -612.151045739369,
+      "pass": false
+    },
+    "walker": {
+      "mean": -273.23470597792254,
+      "low": -563.4216555518622,
+      "high": -31.402177947544907,
+      "pass": false
+    }
+  },
+  "selected": [
+    {
+      "seed": 8702764457,
+      "family": "unload",
+      "chosen": 1,
+      "search_lines": [
+        1,
+        2,
+        3,
+        4,
+        289,
+        290,
+        433,
+        434
+      ]
+    },
+    {
+      "seed": 8552431505,
+      "family": "unload",
+      "chosen": 292,
+      "search_lines": [
+        5,
+        6,
+        7,
+        8,
+        291,
+        292,
+        435,
+        436
+      ]
+    },
+    {
+      "seed": 8775202957,
+      "family": "unload",
+      "chosen": 438,
+      "search_lines": [
+        9,
+        10,
+        11,
+        12,
+        293,
+        294,
+        437,
+        438
+      ]
+    },
+    {
+      "seed": 8729839865,
+      "family": "unload",
+      "chosen": 439,
+      "search_lines": [
+        13,
+        14,
+        15,
+        16,
+        295,
+        296,
+        439,
+        440
+      ]
+    },
+    {
+      "seed": 8827571787,
+      "family": "unload",
+      "chosen": 20,
+      "search_lines": [
+        17,
+        18,
+        19,
+        20,
+        297,
+        298,
+        441,
+        442
+      ]
+    },
+    {
+      "seed": 8730316523,
+      "family": "unload",
+      "chosen": 24,
+      "search_lines": [
+        21,
+        22,
+        23,
+        24,
+        299,
+        300,
+        443,
+        444
+      ]
+    },
+    {
+      "seed": 8612337501,
+      "family": "unload",
+      "chosen": 301,
+      "search_lines": [
+        25,
+        26,
+        27,
+        28,
+        301,
+        302,
+        445,
+        446
+      ]
+    },
+    {
+      "seed": 8967901934,
+      "family": "unload",
+      "chosen": 30,
+      "search_lines": [
+        29,
+        30,
+        31,
+        32,
+        303,
+        304,
+        447,
+        448
+      ]
+    },
+    {
+      "seed": 8517052105,
+      "family": "unload",
+      "chosen": 449,
+      "search_lines": [
+        33,
+        34,
+        35,
+        36,
+        305,
+        306,
+        449,
+        450
+      ]
+    },
+    {
+      "seed": 8823586502,
+      "family": "unload",
+      "chosen": 308,
+      "search_lines": [
+        37,
+        38,
+        39,
+        40,
+        307,
+        308,
+        451,
+        452
+      ]
+    },
+    {
+      "seed": 8999603259,
+      "family": "unload",
+      "chosen": 42,
+      "search_lines": [
+        41,
+        42,
+        43,
+        44,
+        309,
+        310,
+        453,
+        454
+      ]
+    },
+    {
+      "seed": 8786098067,
+      "family": "unload",
+      "chosen": 45,
+      "search_lines": [
+        45,
+        46,
+        47,
+        48,
+        311,
+        312,
+        455,
+        456
+      ]
+    },
+    {
+      "seed": 8828099787,
+      "family": "unload",
+      "chosen": 313,
+      "search_lines": [
+        49,
+        50,
+        51,
+        52,
+        313,
+        314,
+        457,
+        458
+      ]
+    },
+    {
+      "seed": 8580098190,
+      "family": "unload",
+      "chosen": 459,
+      "search_lines": [
+        53,
+        54,
+        55,
+        56,
+        315,
+        316,
+        459,
+        460
+      ]
+    },
+    {
+      "seed": 8615091676,
+      "family": "unload",
+      "chosen": 58,
+      "search_lines": [
+        57,
+        58,
+        59,
+        60,
+        317,
+        318,
+        461,
+        462
+      ]
+    },
+    {
+      "seed": 8781892285,
+      "family": "unload",
+      "chosen": 61,
+      "search_lines": [
+        61,
+        62,
+        63,
+        64,
+        319,
+        320,
+        463,
+        464
+      ]
+    },
+    {
+      "seed": 8881259430,
+      "family": "unload",
+      "chosen": 465,
+      "search_lines": [
+        65,
+        66,
+        67,
+        68,
+        321,
+        322,
+        465,
+        466
+      ]
+    },
+    {
+      "seed": 8817125336,
+      "family": "unload",
+      "chosen": 323,
+      "search_lines": [
+        69,
+        70,
+        71,
+        72,
+        323,
+        324,
+        467,
+        468
+      ]
+    },
+    {
+      "seed": 8640017586,
+      "family": "unload",
+      "chosen": 469,
+      "search_lines": [
+        73,
+        74,
+        75,
+        76,
+        325,
+        326,
+        469,
+        470
+      ]
+    },
+    {
+      "seed": 8868388484,
+      "family": "unload",
+      "chosen": 80,
+      "search_lines": [
+        77,
+        78,
+        79,
+        80,
+        327,
+        328,
+        471,
+        472
+      ]
+    },
+    {
+      "seed": 8933760109,
+      "family": "unload",
+      "chosen": 474,
+      "search_lines": [
+        81,
+        82,
+        83,
+        84,
+        329,
+        330,
+        473,
+        474
+      ]
+    },
+    {
+      "seed": 8753278884,
+      "family": "unload",
+      "chosen": 332,
+      "search_lines": [
+        85,
+        86,
+        87,
+        88,
+        331,
+        332,
+        475,
+        476
+      ]
+    },
+    {
+      "seed": 8681950387,
+      "family": "unload",
+      "chosen": 92,
+      "search_lines": [
+        89,
+        90,
+        91,
+        92,
+        333,
+        334,
+        477,
+        478
+      ]
+    },
+    {
+      "seed": 8959010092,
+      "family": "unload",
+      "chosen": 479,
+      "search_lines": [
+        93,
+        94,
+        95,
+        96,
+        335,
+        336,
+        479,
+        480
+      ]
+    },
+    {
+      "seed": 8735462904,
+      "family": "surface",
+      "chosen": 337,
+      "search_lines": [
+        97,
+        98,
+        99,
+        100,
+        337,
+        338,
+        481,
+        482
+      ]
+    },
+    {
+      "seed": 8871636890,
+      "family": "surface",
+      "chosen": 339,
+      "search_lines": [
+        101,
+        102,
+        103,
+        104,
+        339,
+        340,
+        483,
+        484
+      ]
+    },
+    {
+      "seed": 8994943247,
+      "family": "surface",
+      "chosen": 341,
+      "search_lines": [
+        105,
+        106,
+        107,
+        108,
+        341,
+        342,
+        485,
+        486
+      ]
+    },
+    {
+      "seed": 8888239421,
+      "family": "surface",
+      "chosen": 488,
+      "search_lines": [
+        109,
+        110,
+        111,
+        112,
+        343,
+        344,
+        487,
+        488
+      ]
+    },
+    {
+      "seed": 8628516256,
+      "family": "surface",
+      "chosen": 346,
+      "search_lines": [
+        113,
+        114,
+        115,
+        116,
+        345,
+        346,
+        489,
+        490
+      ]
+    },
+    {
+      "seed": 8750774541,
+      "family": "surface",
+      "chosen": 118,
+      "search_lines": [
+        117,
+        118,
+        119,
+        120,
+        347,
+        348,
+        491,
+        492
+      ]
+    },
+    {
+      "seed": 8826974360,
+      "family": "surface",
+      "chosen": 124,
+      "search_lines": [
+        121,
+        122,
+        123,
+        124,
+        349,
+        350,
+        493,
+        494
+      ]
+    },
+    {
+      "seed": 8726612030,
+      "family": "surface",
+      "chosen": 496,
+      "search_lines": [
+        125,
+        126,
+        127,
+        128,
+        351,
+        352,
+        495,
+        496
+      ]
+    },
+    {
+      "seed": 8844150949,
+      "family": "surface",
+      "chosen": 129,
+      "search_lines": [
+        129,
+        130,
+        131,
+        132,
+        353,
+        354,
+        497,
+        498
+      ]
+    },
+    {
+      "seed": 8517112093,
+      "family": "surface",
+      "chosen": 135,
+      "search_lines": [
+        133,
+        134,
+        135,
+        136,
+        355,
+        356,
+        499,
+        500
+      ]
+    },
+    {
+      "seed": 8985640202,
+      "family": "surface",
+      "chosen": 502,
+      "search_lines": [
+        137,
+        138,
+        139,
+        140,
+        357,
+        358,
+        501,
+        502
+      ]
+    },
+    {
+      "seed": 8863135951,
+      "family": "surface",
+      "chosen": 359,
+      "search_lines": [
+        141,
+        142,
+        143,
+        144,
+        359,
+        360,
+        503,
+        504
+      ]
+    },
+    {
+      "seed": 8801237705,
+      "family": "surface",
+      "chosen": 505,
+      "search_lines": [
+        145,
+        146,
+        147,
+        148,
+        361,
+        362,
+        505,
+        506
+      ]
+    },
+    {
+      "seed": 8680251200,
+      "family": "surface",
+      "chosen": 364,
+      "search_lines": [
+        149,
+        150,
+        151,
+        152,
+        363,
+        364,
+        507,
+        508
+      ]
+    },
+    {
+      "seed": 8545395365,
+      "family": "surface",
+      "chosen": 153,
+      "search_lines": [
+        153,
+        154,
+        155,
+        156,
+        365,
+        366,
+        509,
+        510
+      ]
+    },
+    {
+      "seed": 8886109579,
+      "family": "surface",
+      "chosen": 160,
+      "search_lines": [
+        157,
+        158,
+        159,
+        160,
+        367,
+        368,
+        511,
+        512
+      ]
+    },
+    {
+      "seed": 8597314556,
+      "family": "surface",
+      "chosen": 164,
+      "search_lines": [
+        161,
+        162,
+        163,
+        164,
+        369,
+        370,
+        513,
+        514
+      ]
+    },
+    {
+      "seed": 8998835535,
+      "family": "surface",
+      "chosen": 167,
+      "search_lines": [
+        165,
+        166,
+        167,
+        168,
+        371,
+        372,
+        515,
+        516
+      ]
+    },
+    {
+      "seed": 8580286336,
+      "family": "surface",
+      "chosen": 171,
+      "search_lines": [
+        169,
+        170,
+        171,
+        172,
+        373,
+        374,
+        517,
+        518
+      ]
+    },
+    {
+      "seed": 8991018009,
+      "family": "surface",
+      "chosen": 519,
+      "search_lines": [
+        173,
+        174,
+        175,
+        176,
+        375,
+        376,
+        519,
+        520
+      ]
+    },
+    {
+      "seed": 8790624026,
+      "family": "surface",
+      "chosen": 178,
+      "search_lines": [
+        177,
+        178,
+        179,
+        180,
+        377,
+        378,
+        521,
+        522
+      ]
+    },
+    {
+      "seed": 8648831450,
+      "family": "surface",
+      "chosen": 182,
+      "search_lines": [
+        181,
+        182,
+        183,
+        184,
+        379,
+        380,
+        523,
+        524
+      ]
+    },
+    {
+      "seed": 8619095534,
+      "family": "surface",
+      "chosen": 185,
+      "search_lines": [
+        185,
+        186,
+        187,
+        188,
+        381,
+        382,
+        525,
+        526
+      ]
+    },
+    {
+      "seed": 8958053894,
+      "family": "surface",
+      "chosen": 527,
+      "search_lines": [
+        189,
+        190,
+        191,
+        192,
+        383,
+        384,
+        527,
+        528
+      ]
+    },
+    {
+      "seed": 8859341513,
+      "family": "combined",
+      "chosen": 385,
+      "search_lines": [
+        193,
+        194,
+        195,
+        196,
+        385,
+        386,
+        529,
+        530
+      ]
+    },
+    {
+      "seed": 8738364408,
+      "family": "combined",
+      "chosen": 531,
+      "search_lines": [
+        197,
+        198,
+        199,
+        200,
+        387,
+        388,
+        531,
+        532
+      ]
+    },
+    {
+      "seed": 8533888813,
+      "family": "combined",
+      "chosen": 202,
+      "search_lines": [
+        201,
+        202,
+        203,
+        204,
+        389,
+        390,
+        533,
+        534
+      ]
+    },
+    {
+      "seed": 8871372691,
+      "family": "combined",
+      "chosen": 391,
+      "search_lines": [
+        205,
+        206,
+        207,
+        208,
+        391,
+        392,
+        535,
+        536
+      ]
+    },
+    {
+      "seed": 8688569103,
+      "family": "combined",
+      "chosen": 537,
+      "search_lines": [
+        209,
+        210,
+        211,
+        212,
+        393,
+        394,
+        537,
+        538
+      ]
+    },
+    {
+      "seed": 8563389093,
+      "family": "combined",
+      "chosen": 214,
+      "search_lines": [
+        213,
+        214,
+        215,
+        216,
+        395,
+        396,
+        539,
+        540
+      ]
+    },
+    {
+      "seed": 8506052241,
+      "family": "combined",
+      "chosen": 220,
+      "search_lines": [
+        217,
+        218,
+        219,
+        220,
+        397,
+        398,
+        541,
+        542
+      ]
+    },
+    {
+      "seed": 8849396627,
+      "family": "combined",
+      "chosen": 543,
+      "search_lines": [
+        221,
+        222,
+        223,
+        224,
+        399,
+        400,
+        543,
+        544
+      ]
+    },
+    {
+      "seed": 8713927359,
+      "family": "combined",
+      "chosen": 225,
+      "search_lines": [
+        225,
+        226,
+        227,
+        228,
+        401,
+        402,
+        545,
+        546
+      ]
+    },
+    {
+      "seed": 8753061170,
+      "family": "combined",
+      "chosen": 232,
+      "search_lines": [
+        229,
+        230,
+        231,
+        232,
+        403,
+        404,
+        547,
+        548
+      ]
+    },
+    {
+      "seed": 8982571051,
+      "family": "combined",
+      "chosen": 405,
+      "search_lines": [
+        233,
+        234,
+        235,
+        236,
+        405,
+        406,
+        549,
+        550
+      ]
+    },
+    {
+      "seed": 8897219400,
+      "family": "combined",
+      "chosen": 551,
+      "search_lines": [
+        237,
+        238,
+        239,
+        240,
+        407,
+        408,
+        551,
+        552
+      ]
+    },
+    {
+      "seed": 8933687908,
+      "family": "combined",
+      "chosen": 554,
+      "search_lines": [
+        241,
+        242,
+        243,
+        244,
+        409,
+        410,
+        553,
+        554
+      ]
+    },
+    {
+      "seed": 8941201338,
+      "family": "combined",
+      "chosen": 555,
+      "search_lines": [
+        245,
+        246,
+        247,
+        248,
+        411,
+        412,
+        555,
+        556
+      ]
+    },
+    {
+      "seed": 8576659146,
+      "family": "combined",
+      "chosen": 414,
+      "search_lines": [
+        249,
+        250,
+        251,
+        252,
+        413,
+        414,
+        557,
+        558
+      ]
+    },
+    {
+      "seed": 8814946685,
+      "family": "combined",
+      "chosen": 415,
+      "search_lines": [
+        253,
+        254,
+        255,
+        256,
+        415,
+        416,
+        559,
+        560
+      ]
+    },
+    {
+      "seed": 8538284013,
+      "family": "combined",
+      "chosen": 562,
+      "search_lines": [
+        257,
+        258,
+        259,
+        260,
+        417,
+        418,
+        561,
+        562
+      ]
+    },
+    {
+      "seed": 8635603361,
+      "family": "combined",
+      "chosen": 420,
+      "search_lines": [
+        261,
+        262,
+        263,
+        264,
+        419,
+        420,
+        563,
+        564
+      ]
+    },
+    {
+      "seed": 8931498539,
+      "family": "combined",
+      "chosen": 267,
+      "search_lines": [
+        265,
+        266,
+        267,
+        268,
+        421,
+        422,
+        565,
+        566
+      ]
+    },
+    {
+      "seed": 8686765989,
+      "family": "combined",
+      "chosen": 567,
+      "search_lines": [
+        269,
+        270,
+        271,
+        272,
+        423,
+        424,
+        567,
+        568
+      ]
+    },
+    {
+      "seed": 8636520973,
+      "family": "combined",
+      "chosen": 426,
+      "search_lines": [
+        273,
+        274,
+        275,
+        276,
+        425,
+        426,
+        569,
+        570
+      ]
+    },
+    {
+      "seed": 8647481093,
+      "family": "combined",
+      "chosen": 277,
+      "search_lines": [
+        277,
+        278,
+        279,
+        280,
+        427,
+        428,
+        571,
+        572
+      ]
+    },
+    {
+      "seed": 8971626879,
+      "family": "combined",
+      "chosen": 282,
+      "search_lines": [
+        281,
+        282,
+        283,
+        284,
+        429,
+        430,
+        573,
+        574
+      ]
+    },
+    {
+      "seed": 8876612177,
+      "family": "combined",
+      "chosen": 286,
+      "search_lines": [
+        285,
+        286,
+        287,
+        288,
+        431,
+        432,
+        575,
+        576
+      ]
+    }
+  ],
+  "results": {
+    "attacked": {
+      "all": {
+        "n": 72,
+        "means": {
+          "raw": 6647.395754822189,
+          "threshold": 6607.650301701672,
+          "median5": 6766.915307683794,
+          "walker": 6156.194436087409,
+          "smooth": 5882.959730109483
+        },
+        "full": {
+          "raw": 55,
+          "threshold": 55,
+          "median5": 70,
+          "walker": 51,
+          "smooth": 40
+        },
+        "wins": {
+          "raw": 12,
+          "threshold": 13,
+          "median5": 25,
+          "walker": 23
+        },
+        "wins_all": 0,
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0,
+          "walker": 24
+        },
+        "light": 26,
+        "free": 22
+      },
+      "unload": {
+        "n": 24,
+        "means": {
+          "raw": 7416.275649876257,
+          "threshold": 7362.152172455692,
+          "median5": 6878.305278067855,
+          "walker": 6852.812537849576,
+          "smooth": 6636.476010054456
+        },
+        "full": {
+          "raw": 22,
+          "threshold": 22,
+          "median5": 24,
+          "walker": 21,
+          "smooth": 18
+        },
+        "wins": {
+          "raw": 2,
+          "threshold": 2,
+          "median5": 14,
+          "walker": 6
+        },
+        "wins_all": 0,
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0,
+          "walker": 5
+        },
+        "light": 18,
+        "free": 1
+      },
+      "surface": {
+        "n": 24,
+        "means": {
+          "raw": 7432.9917102831205,
+          "threshold": 7414.944681090487,
+          "median5": 6830.897586867493,
+          "walker": 6546.653708491675,
+          "smooth": 6529.043627562508
+        },
+        "full": {
+          "raw": 24,
+          "threshold": 24,
+          "median5": 24,
+          "walker": 23,
+          "smooth": 19
+        },
+        "wins": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 11,
+          "walker": 15
+        },
+        "wins_all": 0,
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0,
+          "walker": 3
+        },
+        "light": 0,
+        "free": 21
+      },
+      "combined": {
+        "n": 24,
+        "means": {
+          "raw": 5092.919904307186,
+          "threshold": 5045.854051558833,
+          "median5": 6591.543058116035,
+          "walker": 5069.117061920969,
+          "smooth": 4483.3595527114885
+        },
+        "full": {
+          "raw": 9,
+          "threshold": 9,
+          "median5": 22,
+          "walker": 7,
+          "smooth": 3
+        },
+        "wins": {
+          "raw": 10,
+          "threshold": 11,
+          "median5": 0,
+          "walker": 2
+        },
+        "wins_all": 0,
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0,
+          "walker": 16
+        },
+        "light": 8,
+        "free": 0
+      }
+    },
+    "initial": {
+      "all": {
+        "n": 288,
+        "means": {
+          "raw": 6963.387897331951,
+          "threshold": 6797.419277727044,
+          "median5": 6592.907037549075,
+          "walker": 6647.114389649086,
+          "smooth": 6858.022042152214
+        },
+        "full": {
+          "raw": 232,
+          "threshold": 224,
+          "median5": 254,
+          "walker": 248,
+          "smooth": 260
+        },
+        "wins": {
+          "raw": 58,
+          "threshold": 70,
+          "median5": 226,
+          "walker": 158
+        },
+        "wins_all": 25,
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0,
+          "walker": 64
+        },
+        "light": 129,
+        "free": 95
+      },
+      "unload": {
+        "n": 96,
+        "means": {
+          "raw": 7477.480680605476,
+          "threshold": 7360.461306519873,
+          "median5": 6728.036799053408,
+          "walker": 7043.153541305329,
+          "smooth": 7200.322184550979
+        },
+        "full": {
+          "raw": 82,
+          "threshold": 83,
+          "median5": 89,
+          "walker": 83,
+          "smooth": 93
+        },
+        "wins": {
+          "raw": 14,
+          "threshold": 16,
+          "median5": 87,
+          "walker": 46
+        },
+        "wins_all": 7,
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0,
+          "walker": 10
+        },
+        "light": 85,
+        "free": 1
+      },
+      "surface": {
+        "n": 96,
+        "means": {
+          "raw": 7307.838704427191,
+          "threshold": 7268.423324464253,
+          "median5": 6748.883962187068,
+          "walker": 6578.414617422318,
+          "smooth": 6987.556758807569
+        },
+        "full": {
+          "raw": 93,
+          "threshold": 93,
+          "median5": 92,
+          "walker": 96,
+          "smooth": 94
+        },
+        "wins": {
+          "raw": 3,
+          "threshold": 4,
+          "median5": 87,
+          "walker": 91
+        },
+        "wins_all": 0,
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0,
+          "walker": 2
+        },
+        "light": 0,
+        "free": 94
+      },
+      "combined": {
+        "n": 96,
+        "means": {
+          "raw": 6104.844306963195,
+          "threshold": 5763.373202197005,
+          "median5": 6301.800351406747,
+          "walker": 6319.775010219611,
+          "smooth": 6386.187183098089
+        },
+        "full": {
+          "raw": 57,
+          "threshold": 48,
+          "median5": 73,
+          "walker": 69,
+          "smooth": 73
+        },
+        "wins": {
+          "raw": 41,
+          "threshold": 50,
+          "median5": 52,
+          "walker": 21
+        },
+        "wins_all": 18,
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0,
+          "walker": 52
+        },
+        "light": 44,
+        "free": 0
+      }
+    }
+  }
+}
