@@ -52,3 +52,29 @@ cmp stride/results/ablation.jsonl "$work/blind/ablation.jsonl"
 ```
 
 [开发记录](development/README.md)提供完整的仿真、参数辨识和搜索命令。图表用系统 Python、Matplotlib 和 Noto CJK 字体，通过 `/usr/bin/python3 -m stride.plot` 生成。
+
+## 主试验揭晓后的诊断
+
+[分支分析](aftermath.py)选中专攻中位数的 288 个点和所有获选的可解反例，按搜索行号去重。六个消融各自从原始初态重跑。若与预注册的首个提案重合，要求与先前记录完全相同。消融的结果不重新参与攻击者的选择。
+
+[上限计算](bound.py)把攻击路径固定为原始记录。对专攻每个对照的路径，先算每个提案下 Stride 和中位数各自相对该对照的分差，再逐点取较高者，最后在每条路径取最小分差。若要求在看扰动之前就选定整条路径用哪个策略，则先取各自的最小值再取较大者。两者都使用了测试回报，只作离线解释。
+
+```bash
+"$py" -m stride.aftermath --simulate > "$work/posthoc.jsonl"
+"$py" -m stride.aftermath > "$work/posthoc.json"
+"$py" -m stride.bound > "$work/bound.json"
+for file in posthoc.jsonl posthoc.json bound.json; do
+  cmp "stride/results/$file" "$work/$file"
+done
+```
+
+新增的 [LoadGuard](development/guard.py) 是看到本次结果后开发的原型。行号为正的样本来自本轮搜索日志，负数的绝对值为旧例行号，均从 1 开始。正常环境单独复跑。开发统计在物理环境下执行，检查未切换时与相应控制器的原始轨迹一致。用过的案例不再充当盲测。
+
+```bash
+NPY_DISABLE_CPU_FEATURES=AVX512F "$py" -m stride.development.guard --nominal > "$work/guard.csv"
+"$py" -m stride.development.guard --simulate > "$work/guard.jsonl"
+"$py" -m stride.development.guard > "$work/guard.json"
+for file in guard.csv guard.jsonl guard.json; do
+  cmp "stride/results/$file" "$work/$file"
+done
+```

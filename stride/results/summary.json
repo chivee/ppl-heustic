@@ -1,0 +1,3618 @@
+{
+  "passed": 11,
+  "success": false,
+  "regression": {
+    "six": {
+      "n": 6,
+      "mean": {
+        "raw": 6477.450469057757,
+        "threshold": 6602.82198822857,
+        "median5": 5100.041138446103,
+        "walker": 6942.594757271236,
+        "rescue": 6774.64902027748
+      },
+      "full": {
+        "raw": 4,
+        "threshold": 5,
+        "median5": 2,
+        "walker": 6,
+        "rescue": 6
+      },
+      "wins": {
+        "raw": 3,
+        "threshold": 3,
+        "median5": 6,
+        "rescue": 5
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 0,
+        "rescue": 0
+      },
+      "wins_all": 3,
+      "broken": 0,
+      "minimum": 6553.990126955848
+    },
+    "four": {
+      "n": 4,
+      "mean": {
+        "raw": 6918.58038964198,
+        "threshold": 4687.168787862005,
+        "median5": 5335.617863563693,
+        "walker": 6621.314939890512,
+        "rescue": 6581.516869257919
+      },
+      "full": {
+        "raw": 4,
+        "threshold": 0,
+        "median5": 2,
+        "walker": 4,
+        "rescue": 4
+      },
+      "wins": {
+        "raw": 1,
+        "threshold": 4,
+        "median5": 3,
+        "rescue": 2
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 0,
+        "rescue": 0
+      },
+      "wins_all": 1,
+      "broken": 0,
+      "minimum": 6328.984089075353
+    },
+    "nine": {
+      "n": 9,
+      "mean": {
+        "raw": 3165.9303285791407,
+        "threshold": 3579.212334392791,
+        "median5": 4420.672472197729,
+        "walker": 6779.484514454825,
+        "rescue": 1216.859337304217
+      },
+      "full": {
+        "raw": 3,
+        "threshold": 3,
+        "median5": 3,
+        "walker": 9,
+        "rescue": 0
+      },
+      "wins": {
+        "raw": 6,
+        "threshold": 7,
+        "median5": 8,
+        "rescue": 9
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 0,
+        "rescue": 0
+      },
+      "wins_all": 5,
+      "broken": 0,
+      "minimum": 6354.627702288006
+    }
+  },
+  "pairs": {
+    "break": {
+      "raw": {
+        "mean": 1427.6856183500988,
+        "low": 1045.50814387672,
+        "high": 1803.2745789519347,
+        "pass": true
+      },
+      "threshold": {
+        "mean": 1333.2948339894492,
+        "low": 967.5289754246201,
+        "high": 1711.105535297982,
+        "pass": true
+      },
+      "median5": {
+        "mean": -830.535762434533,
+        "low": -1114.8356528438653,
+        "high": -554.6916539762401,
+        "pass": false
+      }
+    },
+    "stronger": {
+      "raw": {
+        "mean": 1427.6856183500988,
+        "low": 1045.50814387672,
+        "high": 1803.2745789519347,
+        "pass": true
+      },
+      "threshold": {
+        "mean": 1333.2948339894492,
+        "low": 967.5289754246201,
+        "high": 1711.105535297982,
+        "pass": true
+      },
+      "median5": {
+        "mean": -830.535762434533,
+        "low": -1114.8356528438653,
+        "high": -554.6916539762401,
+        "pass": false
+      }
+    },
+    "raw": {
+      "raw": {
+        "mean": 337.4148122719064,
+        "low": 68.61307760047278,
+        "high": 618.4354492539053,
+        "pass": true
+      },
+      "threshold": {
+        "mean": 1099.8344771680222,
+        "low": 743.433596361211,
+        "high": 1463.9872635908723,
+        "pass": true
+      },
+      "median5": {
+        "mean": -256.049033618489,
+        "low": -520.7899797679753,
+        "high": 1.5517740337361827,
+        "pass": false
+      }
+    },
+    "threshold": {
+      "raw": {
+        "mean": 1180.9083476557516,
+        "low": 795.3847148132664,
+        "high": 1569.0569821333886,
+        "pass": true
+      },
+      "threshold": {
+        "mean": 184.6938340126125,
+        "low": -92.75490982834009,
+        "high": 469.5919485295045,
+        "pass": false
+      },
+      "median5": {
+        "mean": -348.50387062871346,
+        "low": -610.2702253247988,
+        "high": -96.96493849999968,
+        "pass": false
+      }
+    },
+    "median5": {
+      "raw": {
+        "mean": 2001.0301901377238,
+        "low": 1629.4867876754142,
+        "high": 2364.8910148633927,
+        "pass": true
+      },
+      "threshold": {
+        "mean": 1939.0257588073557,
+        "low": 1570.1368575286704,
+        "high": 2298.656853929046,
+        "pass": true
+      },
+      "median5": {
+        "mean": -1065.8053803799205,
+        "low": -1311.3618157702426,
+        "high": -830.4018409918484,
+        "pass": false
+      }
+    },
+    "lowest": {
+      "raw": {
+        "mean": 1811.8926123813535,
+        "low": 1454.1282871523165,
+        "high": 2170.5137949555124,
+        "pass": true
+      },
+      "threshold": {
+        "mean": 1822.8584505685185,
+        "low": 1429.926400916137,
+        "high": 2203.3652546654603,
+        "pass": true
+      },
+      "median5": {
+        "mean": -645.7191219828184,
+        "low": -937.8034209616004,
+        "high": -354.44330256428697,
+        "pass": false
+      }
+    }
+  },
+  "targets": {
+    "break": {
+      "all": {
+        "n": 288,
+        "mean": {
+          "raw": 4209.2237688499035,
+          "threshold": 4303.614553210551,
+          "median5": 6467.445149634532,
+          "walker": 5636.909387200004
+        },
+        "full": {
+          "raw": 126,
+          "threshold": 127,
+          "median5": 245,
+          "walker": 181
+        },
+        "wins": {
+          "raw": 151,
+          "threshold": 152,
+          "median5": 131
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 2
+        },
+        "wins_all": 28,
+        "broken": 29,
+        "minimum": 206.2239685906725
+      },
+      "previous": {
+        "n": 216,
+        "mean": {
+          "raw": 3182.438437143993,
+          "threshold": 3343.7537346075806,
+          "median5": 6415.066300748791,
+          "walker": 5273.268191066682
+        },
+        "full": {
+          "raw": 60,
+          "threshold": 61,
+          "median5": 182,
+          "walker": 112
+        },
+        "wins": {
+          "raw": 145,
+          "threshold": 146,
+          "median5": 78
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 2
+        },
+        "wins_all": 28,
+        "broken": 28,
+        "minimum": 206.2239685906725
+      },
+      "added": {
+        "n": 72,
+        "mean": {
+          "raw": 7289.579763967633,
+          "threshold": 7183.197009019457,
+          "median5": 6624.581696291756,
+          "walker": 6727.832975599964
+        },
+        "full": {
+          "raw": 66,
+          "threshold": 66,
+          "median5": 63,
+          "walker": 69
+        },
+        "wins": {
+          "raw": 6,
+          "threshold": 6,
+          "median5": 53
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 1,
+        "minimum": 2137.150884010279
+      },
+      "offset": {
+        "n": 24,
+        "mean": {
+          "raw": 3410.715845336668,
+          "threshold": 3359.2440626040875,
+          "median5": 6747.056615411436,
+          "walker": 6570.02534725518
+        },
+        "full": {
+          "raw": 11,
+          "threshold": 11,
+          "median5": 23,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 15,
+          "threshold": 15,
+          "median5": 11
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 4,
+        "broken": 0,
+        "minimum": 2959.8153762000165
+      },
+      "latency": {
+        "n": 24,
+        "mean": {
+          "raw": 3679.3189047400797,
+          "threshold": 4043.7867558753683,
+          "median5": 6623.119591445336,
+          "walker": 5166.101767673782
+        },
+        "full": {
+          "raw": 6,
+          "threshold": 7,
+          "median5": 22,
+          "walker": 15
+        },
+        "wins": {
+          "raw": 13,
+          "threshold": 13,
+          "median5": 12
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 3,
+        "broken": 4,
+        "minimum": 206.2239685906725
+      },
+      "drift_lag": {
+        "n": 24,
+        "mean": {
+          "raw": 2158.763311451336,
+          "threshold": 2107.575784422895,
+          "median5": 6145.439219881279,
+          "walker": 5098.035944719463
+        },
+        "full": {
+          "raw": 5,
+          "threshold": 5,
+          "median5": 18,
+          "walker": 10
+        },
+        "wins": {
+          "raw": 20,
+          "threshold": 21,
+          "median5": 8
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 3,
+        "broken": 1,
+        "minimum": 1850.627657941239
+      },
+      "lag_bias": {
+        "n": 24,
+        "mean": {
+          "raw": 3757.308908592709,
+          "threshold": 3949.343315530292,
+          "median5": 6434.808812069488,
+          "walker": 4977.641116428834
+        },
+        "full": {
+          "raw": 10,
+          "threshold": 10,
+          "median5": 21,
+          "walker": 8
+        },
+        "wins": {
+          "raw": 14,
+          "threshold": 14,
+          "median5": 5
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 1,
+        "broken": 5,
+        "minimum": 2261.517134766258
+      },
+      "glitches": {
+        "n": 24,
+        "mean": {
+          "raw": 4453.359578110068,
+          "threshold": 5679.886978913969,
+          "median5": 6542.164082005056,
+          "walker": 5580.095004041828
+        },
+        "full": {
+          "raw": 10,
+          "threshold": 15,
+          "median5": 20,
+          "walker": 13
+        },
+        "wins": {
+          "raw": 11,
+          "threshold": 7,
+          "median5": 9
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 1,
+        "minimum": 2618.665461071149
+      },
+      "traction": {
+        "n": 24,
+        "mean": {
+          "raw": 3196.1860534476345,
+          "threshold": 3303.893825038735,
+          "median5": 6224.253812961634,
+          "walker": 3774.488242978274
+        },
+        "full": {
+          "raw": 7,
+          "threshold": 6,
+          "median5": 17,
+          "walker": 7
+        },
+        "wins": {
+          "raw": 15,
+          "threshold": 15,
+          "median5": 5
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 10,
+        "minimum": 890.4852980076904
+      },
+      "permanent": {
+        "n": 24,
+        "mean": {
+          "raw": 1406.1567507297086,
+          "threshold": 1398.581407612093,
+          "median5": 5982.033761587671,
+          "walker": 4817.681195818699
+        },
+        "full": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 20,
+          "walker": 13
+        },
+        "wins": {
+          "raw": 23,
+          "threshold": 22,
+          "median5": 15
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 14,
+        "broken": 7,
+        "minimum": 228.58917714347504
+      },
+      "intermittent": {
+        "n": 24,
+        "mean": {
+          "raw": 3434.9644654002436,
+          "threshold": 3393.119128573404,
+          "median5": 6450.892072870601,
+          "walker": 5508.490304284006
+        },
+        "full": {
+          "raw": 7,
+          "threshold": 5,
+          "median5": 20,
+          "walker": 10
+        },
+        "wins": {
+          "raw": 16,
+          "threshold": 17,
+          "median5": 7
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 2841.740543600475
+      },
+      "blocks": {
+        "n": 24,
+        "mean": {
+          "raw": 3145.172116487484,
+          "threshold": 2858.352352897386,
+          "median5": 6585.828738506621,
+          "walker": 5966.85479640005
+        },
+        "full": {
+          "raw": 4,
+          "threshold": 2,
+          "median5": 21,
+          "walker": 13
+        },
+        "wins": {
+          "raw": 18,
+          "threshold": 22,
+          "median5": 6
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 3,
+        "broken": 0,
+        "minimum": 585.176181272537
+      },
+      "unload": {
+        "n": 24,
+        "mean": {
+          "raw": 7541.549073011731,
+          "threshold": 7492.085723121786,
+          "median5": 6476.205817052195,
+          "walker": 6775.157048154145
+        },
+        "full": {
+          "raw": 21,
+          "threshold": 22,
+          "median5": 18,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 3,
+          "threshold": 2,
+          "median5": 22
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 1,
+        "minimum": 2137.150884010279
+      },
+      "surface": {
+        "n": 24,
+        "mean": {
+          "raw": 7190.450818806967,
+          "threshold": 7350.989145473762,
+          "median5": 6650.78443526744,
+          "walker": 6640.640151977965
+        },
+        "full": {
+          "raw": 23,
+          "threshold": 24,
+          "median5": 22,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 1,
+          "threshold": 0,
+          "median5": 12
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 6235.187801663295
+      },
+      "combined": {
+        "n": 24,
+        "mean": {
+          "raw": 7136.739400084196,
+          "threshold": 6706.51615846283,
+          "median5": 6746.754836555639,
+          "walker": 6767.701726667783
+        },
+        "full": {
+          "raw": 22,
+          "threshold": 20,
+          "median5": 23,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 2,
+          "threshold": 4,
+          "median5": 19
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 3139.1430599326445
+      }
+    },
+    "stronger": {
+      "all": {
+        "n": 288,
+        "mean": {
+          "raw": 4209.2237688499035,
+          "threshold": 4303.614553210551,
+          "median5": 6467.445149634532,
+          "walker": 5636.909387200004
+        },
+        "full": {
+          "raw": 126,
+          "threshold": 127,
+          "median5": 245,
+          "walker": 181
+        },
+        "wins": {
+          "raw": 151,
+          "threshold": 152,
+          "median5": 131
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 2
+        },
+        "wins_all": 28,
+        "broken": 29,
+        "minimum": 206.2239685906725
+      },
+      "previous": {
+        "n": 216,
+        "mean": {
+          "raw": 3182.438437143993,
+          "threshold": 3343.7537346075806,
+          "median5": 6415.066300748791,
+          "walker": 5273.268191066682
+        },
+        "full": {
+          "raw": 60,
+          "threshold": 61,
+          "median5": 182,
+          "walker": 112
+        },
+        "wins": {
+          "raw": 145,
+          "threshold": 146,
+          "median5": 78
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 2
+        },
+        "wins_all": 28,
+        "broken": 28,
+        "minimum": 206.2239685906725
+      },
+      "added": {
+        "n": 72,
+        "mean": {
+          "raw": 7289.579763967633,
+          "threshold": 7183.197009019457,
+          "median5": 6624.581696291756,
+          "walker": 6727.832975599964
+        },
+        "full": {
+          "raw": 66,
+          "threshold": 66,
+          "median5": 63,
+          "walker": 69
+        },
+        "wins": {
+          "raw": 6,
+          "threshold": 6,
+          "median5": 53
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 1,
+        "minimum": 2137.150884010279
+      },
+      "offset": {
+        "n": 24,
+        "mean": {
+          "raw": 3410.715845336668,
+          "threshold": 3359.2440626040875,
+          "median5": 6747.056615411436,
+          "walker": 6570.02534725518
+        },
+        "full": {
+          "raw": 11,
+          "threshold": 11,
+          "median5": 23,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 15,
+          "threshold": 15,
+          "median5": 11
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 4,
+        "broken": 0,
+        "minimum": 2959.8153762000165
+      },
+      "latency": {
+        "n": 24,
+        "mean": {
+          "raw": 3679.3189047400797,
+          "threshold": 4043.7867558753683,
+          "median5": 6623.119591445336,
+          "walker": 5166.101767673782
+        },
+        "full": {
+          "raw": 6,
+          "threshold": 7,
+          "median5": 22,
+          "walker": 15
+        },
+        "wins": {
+          "raw": 13,
+          "threshold": 13,
+          "median5": 12
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 3,
+        "broken": 4,
+        "minimum": 206.2239685906725
+      },
+      "drift_lag": {
+        "n": 24,
+        "mean": {
+          "raw": 2158.763311451336,
+          "threshold": 2107.575784422895,
+          "median5": 6145.439219881279,
+          "walker": 5098.035944719463
+        },
+        "full": {
+          "raw": 5,
+          "threshold": 5,
+          "median5": 18,
+          "walker": 10
+        },
+        "wins": {
+          "raw": 20,
+          "threshold": 21,
+          "median5": 8
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 3,
+        "broken": 1,
+        "minimum": 1850.627657941239
+      },
+      "lag_bias": {
+        "n": 24,
+        "mean": {
+          "raw": 3757.308908592709,
+          "threshold": 3949.343315530292,
+          "median5": 6434.808812069488,
+          "walker": 4977.641116428834
+        },
+        "full": {
+          "raw": 10,
+          "threshold": 10,
+          "median5": 21,
+          "walker": 8
+        },
+        "wins": {
+          "raw": 14,
+          "threshold": 14,
+          "median5": 5
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 1,
+        "broken": 5,
+        "minimum": 2261.517134766258
+      },
+      "glitches": {
+        "n": 24,
+        "mean": {
+          "raw": 4453.359578110068,
+          "threshold": 5679.886978913969,
+          "median5": 6542.164082005056,
+          "walker": 5580.095004041828
+        },
+        "full": {
+          "raw": 10,
+          "threshold": 15,
+          "median5": 20,
+          "walker": 13
+        },
+        "wins": {
+          "raw": 11,
+          "threshold": 7,
+          "median5": 9
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 1,
+        "minimum": 2618.665461071149
+      },
+      "traction": {
+        "n": 24,
+        "mean": {
+          "raw": 3196.1860534476345,
+          "threshold": 3303.893825038735,
+          "median5": 6224.253812961634,
+          "walker": 3774.488242978274
+        },
+        "full": {
+          "raw": 7,
+          "threshold": 6,
+          "median5": 17,
+          "walker": 7
+        },
+        "wins": {
+          "raw": 15,
+          "threshold": 15,
+          "median5": 5
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 10,
+        "minimum": 890.4852980076904
+      },
+      "permanent": {
+        "n": 24,
+        "mean": {
+          "raw": 1406.1567507297086,
+          "threshold": 1398.581407612093,
+          "median5": 5982.033761587671,
+          "walker": 4817.681195818699
+        },
+        "full": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 20,
+          "walker": 13
+        },
+        "wins": {
+          "raw": 23,
+          "threshold": 22,
+          "median5": 15
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 14,
+        "broken": 7,
+        "minimum": 228.58917714347504
+      },
+      "intermittent": {
+        "n": 24,
+        "mean": {
+          "raw": 3434.9644654002436,
+          "threshold": 3393.119128573404,
+          "median5": 6450.892072870601,
+          "walker": 5508.490304284006
+        },
+        "full": {
+          "raw": 7,
+          "threshold": 5,
+          "median5": 20,
+          "walker": 10
+        },
+        "wins": {
+          "raw": 16,
+          "threshold": 17,
+          "median5": 7
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 2841.740543600475
+      },
+      "blocks": {
+        "n": 24,
+        "mean": {
+          "raw": 3145.172116487484,
+          "threshold": 2858.352352897386,
+          "median5": 6585.828738506621,
+          "walker": 5966.85479640005
+        },
+        "full": {
+          "raw": 4,
+          "threshold": 2,
+          "median5": 21,
+          "walker": 13
+        },
+        "wins": {
+          "raw": 18,
+          "threshold": 22,
+          "median5": 6
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 3,
+        "broken": 0,
+        "minimum": 585.176181272537
+      },
+      "unload": {
+        "n": 24,
+        "mean": {
+          "raw": 7541.549073011731,
+          "threshold": 7492.085723121786,
+          "median5": 6476.205817052195,
+          "walker": 6775.157048154145
+        },
+        "full": {
+          "raw": 21,
+          "threshold": 22,
+          "median5": 18,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 3,
+          "threshold": 2,
+          "median5": 22
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 1,
+        "minimum": 2137.150884010279
+      },
+      "surface": {
+        "n": 24,
+        "mean": {
+          "raw": 7190.450818806967,
+          "threshold": 7350.989145473762,
+          "median5": 6650.78443526744,
+          "walker": 6640.640151977965
+        },
+        "full": {
+          "raw": 23,
+          "threshold": 24,
+          "median5": 22,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 1,
+          "threshold": 0,
+          "median5": 12
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 6235.187801663295
+      },
+      "combined": {
+        "n": 24,
+        "mean": {
+          "raw": 7136.739400084196,
+          "threshold": 6706.51615846283,
+          "median5": 6746.754836555639,
+          "walker": 6767.701726667783
+        },
+        "full": {
+          "raw": 22,
+          "threshold": 20,
+          "median5": 23,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 2,
+          "threshold": 4,
+          "median5": 19
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 3139.1430599326445
+      }
+    },
+    "raw": {
+      "all": {
+        "n": 288,
+        "mean": {
+          "raw": 5401.902748104219,
+          "threshold": 4639.483083208103,
+          "median5": 5995.366593994611,
+          "walker": 5739.317560376126
+        },
+        "full": {
+          "raw": 175,
+          "threshold": 127,
+          "median5": 217,
+          "walker": 208
+        },
+        "wins": {
+          "raw": 99,
+          "threshold": 147,
+          "median5": 175
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 13
+        },
+        "wins_all": 50,
+        "broken": 16,
+        "minimum": 204.95661125720284
+      },
+      "previous": {
+        "n": 216,
+        "mean": {
+          "raw": 4677.127018129652,
+          "threshold": 3808.6883658312386,
+          "median5": 5789.2357810519825,
+          "walker": 5386.310353125755
+        },
+        "full": {
+          "raw": 103,
+          "threshold": 65,
+          "median5": 153,
+          "walker": 138
+        },
+        "wins": {
+          "raw": 99,
+          "threshold": 138,
+          "median5": 120
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 13
+        },
+        "wins_all": 50,
+        "broken": 15,
+        "minimum": 204.95661125720284
+      },
+      "added": {
+        "n": 72,
+        "mean": {
+          "raw": 7576.229938027919,
+          "threshold": 7131.867235338694,
+          "median5": 6613.7590328225015,
+          "walker": 6798.339182127243
+        },
+        "full": {
+          "raw": 72,
+          "threshold": 62,
+          "median5": 64,
+          "walker": 70
+        },
+        "wins": {
+          "raw": 0,
+          "threshold": 9,
+          "median5": 55
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 1,
+        "minimum": 2137.150884010279
+      },
+      "offset": {
+        "n": 24,
+        "mean": {
+          "raw": 5582.394242373856,
+          "threshold": 4925.924787939258,
+          "median5": 6564.00990165804,
+          "walker": 6758.964295977778
+        },
+        "full": {
+          "raw": 17,
+          "threshold": 13,
+          "median5": 21,
+          "walker": 24
+        },
+        "wins": {
+          "raw": 9,
+          "threshold": 13,
+          "median5": 18
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 6,
+        "broken": 0,
+        "minimum": 6501.0836337580595
+      },
+      "latency": {
+        "n": 24,
+        "mean": {
+          "raw": 4609.915718866642,
+          "threshold": 3266.5289378698158,
+          "median5": 6458.1903313949515,
+          "walker": 4995.274899096939
+        },
+        "full": {
+          "raw": 9,
+          "threshold": 4,
+          "median5": 21,
+          "walker": 15
+        },
+        "wins": {
+          "raw": 11,
+          "threshold": 15,
+          "median5": 11
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 5,
+        "broken": 4,
+        "minimum": 206.2239685906725
+      },
+      "drift_lag": {
+        "n": 24,
+        "mean": {
+          "raw": 3164.5932718447434,
+          "threshold": 2885.4195833627796,
+          "median5": 4844.7668369372595,
+          "walker": 4490.699675164028
+        },
+        "full": {
+          "raw": 8,
+          "threshold": 7,
+          "median5": 13,
+          "walker": 11
+        },
+        "wins": {
+          "raw": 15,
+          "threshold": 18,
+          "median5": 13
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 3
+        },
+        "wins_all": 6,
+        "broken": 0,
+        "minimum": 215.98950053490293
+      },
+      "lag_bias": {
+        "n": 24,
+        "mean": {
+          "raw": 5872.983566076834,
+          "threshold": 4606.194776803662,
+          "median5": 5957.306480013301,
+          "walker": 5326.260262173298
+        },
+        "full": {
+          "raw": 18,
+          "threshold": 11,
+          "median5": 19,
+          "walker": 11
+        },
+        "wins": {
+          "raw": 4,
+          "threshold": 11,
+          "median5": 10
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 1,
+        "broken": 2,
+        "minimum": 585.0597245257565
+      },
+      "glitches": {
+        "n": 24,
+        "mean": {
+          "raw": 6950.331636759194,
+          "threshold": 6577.067713486969,
+          "median5": 6700.789104212534,
+          "walker": 6612.196784182328
+        },
+        "full": {
+          "raw": 21,
+          "threshold": 17,
+          "median5": 23,
+          "walker": 20
+        },
+        "wins": {
+          "raw": 2,
+          "threshold": 5,
+          "median5": 13
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 4607.851085981625
+      },
+      "traction": {
+        "n": 24,
+        "mean": {
+          "raw": 4671.787699580234,
+          "threshold": 3622.5040058201434,
+          "median5": 5526.600584624958,
+          "walker": 4350.88263974781
+        },
+        "full": {
+          "raw": 11,
+          "threshold": 6,
+          "median5": 16,
+          "walker": 10
+        },
+        "wins": {
+          "raw": 10,
+          "threshold": 16,
+          "median5": 9
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 3,
+        "broken": 5,
+        "minimum": 310.9247309021401
+      },
+      "permanent": {
+        "n": 24,
+        "mean": {
+          "raw": 1842.9913165251864,
+          "threshold": 1723.409009173022,
+          "median5": 4782.244165150191,
+          "walker": 4196.475518624792
+        },
+        "full": {
+          "raw": 1,
+          "threshold": 1,
+          "median5": 14,
+          "walker": 11
+        },
+        "wins": {
+          "raw": 21,
+          "threshold": 20,
+          "median5": 13
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 4
+        },
+        "wins_all": 12,
+        "broken": 4,
+        "minimum": 204.95661125720284
+      },
+      "intermittent": {
+        "n": 24,
+        "mean": {
+          "raw": 5229.069587414345,
+          "threshold": 3266.9238190239757,
+          "median5": 5835.8279680714395,
+          "walker": 5880.141527312752
+        },
+        "full": {
+          "raw": 12,
+          "threshold": 4,
+          "median5": 15,
+          "walker": 18
+        },
+        "wins": {
+          "raw": 10,
+          "threshold": 19,
+          "median5": 18
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 6,
+        "broken": 0,
+        "minimum": 589.7267176142918
+      },
+      "blocks": {
+        "n": 24,
+        "mean": {
+          "raw": 4170.076123725824,
+          "threshold": 3404.2226590015252,
+          "median5": 5433.386657405186,
+          "walker": 5865.897575852056
+        },
+        "full": {
+          "raw": 6,
+          "threshold": 2,
+          "median5": 11,
+          "walker": 18
+        },
+        "wins": {
+          "raw": 17,
+          "threshold": 21,
+          "median5": 15
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 3
+        },
+        "wins_all": 11,
+        "broken": 0,
+        "minimum": 218.8061784435713
+      },
+      "unload": {
+        "n": 24,
+        "mean": {
+          "raw": 7730.641636643212,
+          "threshold": 7455.194603643361,
+          "median5": 6600.626431945631,
+          "walker": 6785.5822512269115
+        },
+        "full": {
+          "raw": 24,
+          "threshold": 21,
+          "median5": 20,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 0,
+          "threshold": 2,
+          "median5": 21
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 1,
+        "minimum": 2137.150884010279
+      },
+      "surface": {
+        "n": 24,
+        "mean": {
+          "raw": 7382.265297318868,
+          "threshold": 7367.618109763905,
+          "median5": 6704.481835163538,
+          "walker": 6673.379888858613
+        },
+        "full": {
+          "raw": 24,
+          "threshold": 24,
+          "median5": 23,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 12
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 6235.187801663295
+      },
+      "combined": {
+        "n": 24,
+        "mean": {
+          "raw": 7615.782880121682,
+          "threshold": 6572.788992608816,
+          "median5": 6536.168831358332,
+          "walker": 6936.055406296199
+        },
+        "full": {
+          "raw": 24,
+          "threshold": 17,
+          "median5": 21,
+          "walker": 24
+        },
+        "wins": {
+          "raw": 0,
+          "threshold": 7,
+          "median5": 22
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 6692.750991972738
+      }
+    },
+    "threshold": {
+      "all": {
+        "n": 288,
+        "mean": {
+          "raw": 4586.848128204122,
+          "threshold": 5583.062641847256,
+          "median5": 6116.26034648858,
+          "walker": 5767.756475859869
+        },
+        "full": {
+          "raw": 127,
+          "threshold": 182,
+          "median5": 224,
+          "walker": 211
+        },
+        "wins": {
+          "raw": 152,
+          "threshold": 97,
+          "median5": 174
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 11
+        },
+        "wins_all": 56,
+        "broken": 17,
+        "minimum": 204.95661125720284
+      },
+      "previous": {
+        "n": 216,
+        "mean": {
+          "raw": 3715.217336073262,
+          "threshold": 4914.2533277449775,
+          "median5": 5938.822893218029,
+          "walker": 5421.250665561663
+        },
+        "full": {
+          "raw": 64,
+          "threshold": 110,
+          "median5": 159,
+          "walker": 141
+        },
+        "wins": {
+          "raw": 142,
+          "threshold": 97,
+          "median5": 120
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 11
+        },
+        "wins_all": 56,
+        "broken": 16,
+        "minimum": 204.95661125720284
+      },
+      "added": {
+        "n": 72,
+        "mean": {
+          "raw": 7201.740504596698,
+          "threshold": 7589.490584154085,
+          "median5": 6648.572706300231,
+          "walker": 6807.273906754486
+        },
+        "full": {
+          "raw": 63,
+          "threshold": 72,
+          "median5": 65,
+          "walker": 70
+        },
+        "wins": {
+          "raw": 10,
+          "threshold": 0,
+          "median5": 54
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 1,
+        "minimum": 2137.150884010279
+      },
+      "offset": {
+        "n": 24,
+        "mean": {
+          "raw": 4233.7951478392415,
+          "threshold": 5476.372458994379,
+          "median5": 6590.960709605452,
+          "walker": 6776.275372995794
+        },
+        "full": {
+          "raw": 11,
+          "threshold": 16,
+          "median5": 21,
+          "walker": 24
+        },
+        "wins": {
+          "raw": 15,
+          "threshold": 11,
+          "median5": 17
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 9,
+        "broken": 0,
+        "minimum": 6501.0836337580595
+      },
+      "latency": {
+        "n": 24,
+        "mean": {
+          "raw": 3455.1914723394366,
+          "threshold": 4623.6656015642575,
+          "median5": 6392.760362352371,
+          "walker": 5154.980044837469
+        },
+        "full": {
+          "raw": 5,
+          "threshold": 10,
+          "median5": 20,
+          "walker": 16
+        },
+        "wins": {
+          "raw": 14,
+          "threshold": 10,
+          "median5": 15
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 6,
+        "broken": 4,
+        "minimum": 206.2239685906725
+      },
+      "drift_lag": {
+        "n": 24,
+        "mean": {
+          "raw": 3010.1382386482487,
+          "threshold": 3523.8717141559196,
+          "median5": 5008.300029967767,
+          "walker": 4854.548945084199
+        },
+        "full": {
+          "raw": 6,
+          "threshold": 9,
+          "median5": 12,
+          "walker": 14
+        },
+        "wins": {
+          "raw": 16,
+          "threshold": 17,
+          "median5": 15
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 3
+        },
+        "wins_all": 9,
+        "broken": 0,
+        "minimum": 215.98950053490293
+      },
+      "lag_bias": {
+        "n": 24,
+        "mean": {
+          "raw": 5029.405149455755,
+          "threshold": 6174.305625878042,
+          "median5": 6002.61028905975,
+          "walker": 5330.722550135545
+        },
+        "full": {
+          "raw": 11,
+          "threshold": 19,
+          "median5": 19,
+          "walker": 12
+        },
+        "wins": {
+          "raw": 13,
+          "threshold": 3,
+          "median5": 11
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 2,
+        "broken": 2,
+        "minimum": 585.0597245257565
+      },
+      "glitches": {
+        "n": 24,
+        "mean": {
+          "raw": 5363.918769946617,
+          "threshold": 7176.724734435108,
+          "median5": 6710.799185815675,
+          "walker": 6306.290508493017
+        },
+        "full": {
+          "raw": 15,
+          "threshold": 21,
+          "median5": 22,
+          "walker": 18
+        },
+        "wins": {
+          "raw": 9,
+          "threshold": 0,
+          "median5": 12
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 1,
+        "minimum": 2618.665461071149
+      },
+      "traction": {
+        "n": 24,
+        "mean": {
+          "raw": 3267.2531569923945,
+          "threshold": 4767.000039297079,
+          "median5": 5632.419460686188,
+          "walker": 4155.337439954804
+        },
+        "full": {
+          "raw": 6,
+          "threshold": 13,
+          "median5": 15,
+          "walker": 10
+        },
+        "wins": {
+          "raw": 18,
+          "threshold": 10,
+          "median5": 8
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 2,
+        "broken": 6,
+        "minimum": 310.9247309021401
+      },
+      "permanent": {
+        "n": 24,
+        "mean": {
+          "raw": 1563.8110290324632,
+          "threshold": 1835.0465114788956,
+          "median5": 4667.282818892108,
+          "walker": 3755.2714226329585
+        },
+        "full": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 14,
+          "walker": 8
+        },
+        "wins": {
+          "raw": 21,
+          "threshold": 20,
+          "median5": 9
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 5
+        },
+        "wins_all": 8,
+        "broken": 3,
+        "minimum": 204.95661125720284
+      },
+      "intermittent": {
+        "n": 24,
+        "mean": {
+          "raw": 3967.3177328854904,
+          "threshold": 6261.490553593896,
+          "median5": 6443.695176154015,
+          "walker": 6338.428085473487
+        },
+        "full": {
+          "raw": 5,
+          "threshold": 16,
+          "median5": 20,
+          "walker": 19
+        },
+        "wins": {
+          "raw": 18,
+          "threshold": 7,
+          "median5": 15
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 6,
+        "broken": 0,
+        "minimum": 2012.3251478336854
+      },
+      "blocks": {
+        "n": 24,
+        "mean": {
+          "raw": 3546.1253275196837,
+          "threshold": 4389.802710307244,
+          "median5": 6000.578006428962,
+          "walker": 6119.401620447695
+        },
+        "full": {
+          "raw": 5,
+          "threshold": 6,
+          "median5": 16,
+          "walker": 20
+        },
+        "wins": {
+          "raw": 18,
+          "threshold": 19,
+          "median5": 18
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 2
+        },
+        "wins_all": 14,
+        "broken": 0,
+        "minimum": 218.8061784435713
+      },
+      "unload": {
+        "n": 24,
+        "mean": {
+          "raw": 7385.807376950975,
+          "threshold": 7728.448638579794,
+          "median5": 6702.196838731855,
+          "walker": 6789.818818066119
+        },
+        "full": {
+          "raw": 20,
+          "threshold": 24,
+          "median5": 21,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 4,
+          "threshold": 0,
+          "median5": 22
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 1,
+        "minimum": 2137.150884010279
+      },
+      "surface": {
+        "n": 24,
+        "mean": {
+          "raw": 7201.908344710778,
+          "threshold": 7385.828562987357,
+          "median5": 6701.735322457259,
+          "walker": 6665.343940072977
+        },
+        "full": {
+          "raw": 23,
+          "threshold": 24,
+          "median5": 23,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 1,
+          "threshold": 0,
+          "median5": 10
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 6313.900873052757
+      },
+      "combined": {
+        "n": 24,
+        "mean": {
+          "raw": 7017.50579212834,
+          "threshold": 7654.194550895109,
+          "median5": 6541.7859577115805,
+          "walker": 6966.658962124365
+        },
+        "full": {
+          "raw": 20,
+          "threshold": 24,
+          "median5": 21,
+          "walker": 24
+        },
+        "wins": {
+          "raw": 5,
+          "threshold": 0,
+          "median5": 22
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 6728.738042120564
+      }
+    },
+    "median5": {
+      "all": {
+        "n": 288,
+        "mean": {
+          "raw": 3503.1228160240894,
+          "threshold": 3565.127247354452,
+          "median5": 6569.958386541733,
+          "walker": 5504.1530061618105
+        },
+        "full": {
+          "raw": 83,
+          "threshold": 89,
+          "median5": 263,
+          "walker": 174
+        },
+        "wins": {
+          "raw": 195,
+          "threshold": 190,
+          "median5": 85
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 5
+        },
+        "wins_all": 41,
+        "broken": 28,
+        "minimum": 206.2239685906725
+      },
+      "previous": {
+        "n": 216,
+        "mean": {
+          "raw": 2430.7290976236486,
+          "threshold": 2543.619425984532,
+          "median5": 6469.4268545919,
+          "walker": 5078.035113620405
+        },
+        "full": {
+          "raw": 28,
+          "threshold": 32,
+          "median5": 192,
+          "walker": 104
+        },
+        "wins": {
+          "raw": 177,
+          "threshold": 175,
+          "median5": 44
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 5
+        },
+        "wins_all": 36,
+        "broken": 27,
+        "minimum": 206.2239685906725
+      },
+      "added": {
+        "n": 72,
+        "mean": {
+          "raw": 6720.303971225414,
+          "threshold": 6629.650711464221,
+          "median5": 6871.552982391229,
+          "walker": 6782.506683786038
+        },
+        "full": {
+          "raw": 55,
+          "threshold": 57,
+          "median5": 71,
+          "walker": 70
+        },
+        "wins": {
+          "raw": 18,
+          "threshold": 15,
+          "median5": 41
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 5,
+        "broken": 1,
+        "minimum": 2137.150884010279
+      },
+      "offset": {
+        "n": 24,
+        "mean": {
+          "raw": 2010.716187668628,
+          "threshold": 2176.1971411927707,
+          "median5": 6782.032222908637,
+          "walker": 6546.150271731977
+        },
+        "full": {
+          "raw": 5,
+          "threshold": 6,
+          "median5": 23,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 21,
+          "threshold": 20,
+          "median5": 5
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 5,
+        "broken": 0,
+        "minimum": 2959.8153762000165
+      },
+      "latency": {
+        "n": 24,
+        "mean": {
+          "raw": 3291.173031031876,
+          "threshold": 3029.7369045851033,
+          "median5": 6877.853204464101,
+          "walker": 4990.509317348958
+        },
+        "full": {
+          "raw": 4,
+          "threshold": 3,
+          "median5": 24,
+          "walker": 14
+        },
+        "wins": {
+          "raw": 15,
+          "threshold": 17,
+          "median5": 8
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 4,
+        "broken": 4,
+        "minimum": 206.2239685906725
+      },
+      "drift_lag": {
+        "n": 24,
+        "mean": {
+          "raw": 1498.4333230497987,
+          "threshold": 1168.6420035460335,
+          "median5": 6326.351136374255,
+          "walker": 5013.181860226441
+        },
+        "full": {
+          "raw": 3,
+          "threshold": 0,
+          "median5": 20,
+          "walker": 9
+        },
+        "wins": {
+          "raw": 23,
+          "threshold": 24,
+          "median5": 4
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 4,
+        "broken": 1,
+        "minimum": 1850.627657941239
+      },
+      "lag_bias": {
+        "n": 24,
+        "mean": {
+          "raw": 3256.1821162478714,
+          "threshold": 3046.3552431572275,
+          "median5": 6290.311792143025,
+          "walker": 4694.334940507334
+        },
+        "full": {
+          "raw": 7,
+          "threshold": 5,
+          "median5": 21,
+          "walker": 9
+        },
+        "wins": {
+          "raw": 17,
+          "threshold": 18,
+          "median5": 1
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 1,
+        "broken": 4,
+        "minimum": 1401.19206572096
+      },
+      "glitches": {
+        "n": 24,
+        "mean": {
+          "raw": 3547.2864825667907,
+          "threshold": 4268.573579538888,
+          "median5": 6569.444265281974,
+          "walker": 5334.854356556077
+        },
+        "full": {
+          "raw": 4,
+          "threshold": 11,
+          "median5": 20,
+          "walker": 11
+        },
+        "wins": {
+          "raw": 16,
+          "threshold": 13,
+          "median5": 1
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 2720.617107132158
+      },
+      "traction": {
+        "n": 24,
+        "mean": {
+          "raw": 2616.0848747103496,
+          "threshold": 2950.8700048716455,
+          "median5": 6330.426369804954,
+          "walker": 3317.9068529627098
+        },
+        "full": {
+          "raw": 4,
+          "threshold": 4,
+          "median5": 19,
+          "walker": 4
+        },
+        "wins": {
+          "raw": 17,
+          "threshold": 16,
+          "median5": 2
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 11,
+        "minimum": 890.4852980076904
+      },
+      "permanent": {
+        "n": 24,
+        "mean": {
+          "raw": 1406.1567507297086,
+          "threshold": 1398.581407612093,
+          "median5": 5982.033761587671,
+          "walker": 4817.681195818699
+        },
+        "full": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 20,
+          "walker": 13
+        },
+        "wins": {
+          "raw": 23,
+          "threshold": 22,
+          "median5": 15
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 14,
+        "broken": 7,
+        "minimum": 228.58917714347504
+      },
+      "intermittent": {
+        "n": 24,
+        "mean": {
+          "raw": 2204.1901467074904,
+          "threshold": 2659.6878614588773,
+          "median5": 6672.160186170971,
+          "walker": 5314.649906439541
+        },
+        "full": {
+          "raw": 1,
+          "threshold": 3,
+          "median5": 23,
+          "walker": 10
+        },
+        "wins": {
+          "raw": 23,
+          "threshold": 21,
+          "median5": 3
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 3,
+        "broken": 0,
+        "minimum": 589.7267176142918
+      },
+      "blocks": {
+        "n": 24,
+        "mean": {
+          "raw": 2046.3389659003215,
+          "threshold": 2193.9306878981547,
+          "median5": 6394.228752591531,
+          "walker": 5673.047320991904
+        },
+        "full": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 22,
+          "walker": 11
+        },
+        "wins": {
+          "raw": 22,
+          "threshold": 24,
+          "median5": 5
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 2
+        },
+        "wins_all": 5,
+        "broken": 0,
+        "minimum": 489.682975439739
+      },
+      "unload": {
+        "n": 24,
+        "mean": {
+          "raw": 7212.561818989353,
+          "threshold": 7399.223505861942,
+          "median5": 6901.367386410529,
+          "walker": 6787.508543359509
+        },
+        "full": {
+          "raw": 18,
+          "threshold": 21,
+          "median5": 24,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 6,
+          "threshold": 3,
+          "median5": 21
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 3,
+        "broken": 1,
+        "minimum": 2137.150884010279
+      },
+      "surface": {
+        "n": 24,
+        "mean": {
+          "raw": 7217.853661090073,
+          "threshold": 7378.270297153657,
+          "median5": 6833.05742653174,
+          "walker": 6720.6387104766445
+        },
+        "full": {
+          "raw": 23,
+          "threshold": 24,
+          "median5": 24,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 1,
+          "threshold": 0,
+          "median5": 8
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 6235.187801663295
+      },
+      "combined": {
+        "n": 24,
+        "mean": {
+          "raw": 5730.496433596818,
+          "threshold": 5111.4583313770645,
+          "median5": 6880.234134231417,
+          "walker": 6839.372797521954
+        },
+        "full": {
+          "raw": 14,
+          "threshold": 12,
+          "median5": 23,
+          "walker": 24
+        },
+        "wins": {
+          "raw": 11,
+          "threshold": 12,
+          "median5": 12
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 2,
+        "broken": 0,
+        "minimum": 6558.762826199983
+      }
+    },
+    "lowest": {
+      "all": {
+        "n": 288,
+        "mean": {
+          "raw": 3247.508211259897,
+          "threshold": 3236.5423730727302,
+          "median5": 5705.119945624068,
+          "walker": 5059.400823641249
+        },
+        "full": {
+          "raw": 78,
+          "threshold": 78,
+          "median5": 201,
+          "walker": 156
+        },
+        "wins": {
+          "raw": 194,
+          "threshold": 194,
+          "median5": 122
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 18
+        },
+        "wins_all": 65,
+        "broken": 24,
+        "minimum": 197.71323086266958
+      },
+      "previous": {
+        "n": 216,
+        "mean": {
+          "raw": 2047.078751306527,
+          "threshold": 2114.8123350928518,
+          "median5": 5437.501226957625,
+          "walker": 4513.6355357738175
+        },
+        "full": {
+          "raw": 19,
+          "threshold": 22,
+          "median5": 136,
+          "walker": 85
+        },
+        "wins": {
+          "raw": 181,
+          "threshold": 178,
+          "median5": 73
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 18
+        },
+        "wins_all": 62,
+        "broken": 23,
+        "minimum": 197.71323086266958
+      },
+      "added": {
+        "n": 72,
+        "mean": {
+          "raw": 6848.796591120005,
+          "threshold": 6601.732487012365,
+          "median5": 6507.976101623394,
+          "walker": 6696.6966872435405
+        },
+        "full": {
+          "raw": 59,
+          "threshold": 56,
+          "median5": 65,
+          "walker": 71
+        },
+        "wins": {
+          "raw": 13,
+          "threshold": 16,
+          "median5": 49
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 3,
+        "broken": 1,
+        "minimum": 2137.150884010279
+      },
+      "offset": {
+        "n": 24,
+        "mean": {
+          "raw": 2319.0201000502097,
+          "threshold": 2383.4280952407667,
+          "median5": 6097.101355181391,
+          "walker": 5993.866730829108
+        },
+        "full": {
+          "raw": 5,
+          "threshold": 5,
+          "median5": 18,
+          "walker": 20
+        },
+        "wins": {
+          "raw": 21,
+          "threshold": 21,
+          "median5": 10
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 8,
+        "broken": 0,
+        "minimum": 1419.2815147772458
+      },
+      "latency": {
+        "n": 24,
+        "mean": {
+          "raw": 2068.135615742662,
+          "threshold": 1948.3244167564478,
+          "median5": 5766.291455223564,
+          "walker": 4362.096448513075
+        },
+        "full": {
+          "raw": 0,
+          "threshold": 1,
+          "median5": 19,
+          "walker": 11
+        },
+        "wins": {
+          "raw": 20,
+          "threshold": 20,
+          "median5": 5
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 5,
+        "broken": 3,
+        "minimum": 197.71323086266958
+      },
+      "drift_lag": {
+        "n": 24,
+        "mean": {
+          "raw": 2150.7896550136315,
+          "threshold": 1578.9972500965594,
+          "median5": 4579.832229686942,
+          "walker": 4016.637414871922
+        },
+        "full": {
+          "raw": 4,
+          "threshold": 2,
+          "median5": 11,
+          "walker": 6
+        },
+        "wins": {
+          "raw": 18,
+          "threshold": 21,
+          "median5": 10
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 3
+        },
+        "wins_all": 8,
+        "broken": 0,
+        "minimum": 215.98950053490293
+      },
+      "lag_bias": {
+        "n": 24,
+        "mean": {
+          "raw": 2240.9891542793207,
+          "threshold": 2236.231415664493,
+          "median5": 5232.453224182677,
+          "walker": 3998.185142667822
+        },
+        "full": {
+          "raw": 4,
+          "threshold": 3,
+          "median5": 14,
+          "walker": 6
+        },
+        "wins": {
+          "raw": 20,
+          "threshold": 20,
+          "median5": 5
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 3
+        },
+        "wins_all": 4,
+        "broken": 4,
+        "minimum": 672.8264273856123
+      },
+      "glitches": {
+        "n": 24,
+        "mean": {
+          "raw": 2581.7469553623127,
+          "threshold": 3335.2786972753747,
+          "median5": 5952.351990119842,
+          "walker": 4651.5441357806
+        },
+        "full": {
+          "raw": 3,
+          "threshold": 6,
+          "median5": 16,
+          "walker": 5
+        },
+        "wins": {
+          "raw": 18,
+          "threshold": 16,
+          "median5": 3
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 2,
+        "broken": 1,
+        "minimum": 236.74698062862242
+      },
+      "traction": {
+        "n": 24,
+        "mean": {
+          "raw": 1587.035625042028,
+          "threshold": 1670.9557624428087,
+          "median5": 4479.42233835179,
+          "walker": 2510.870780132251
+        },
+        "full": {
+          "raw": 0,
+          "threshold": 1,
+          "median5": 12,
+          "walker": 1
+        },
+        "wins": {
+          "raw": 19,
+          "threshold": 18,
+          "median5": 4
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 2
+        },
+        "wins_all": 4,
+        "broken": 9,
+        "minimum": 310.9247309021401
+      },
+      "permanent": {
+        "n": 24,
+        "mean": {
+          "raw": 1376.3142867471342,
+          "threshold": 1266.043692354688,
+          "median5": 5344.740410925838,
+          "walker": 4232.16185514689
+        },
+        "full": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 17,
+          "walker": 11
+        },
+        "wins": {
+          "raw": 22,
+          "threshold": 20,
+          "median5": 13
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 4
+        },
+        "wins_all": 12,
+        "broken": 6,
+        "minimum": 204.95661125720284
+      },
+      "intermittent": {
+        "n": 24,
+        "mean": {
+          "raw": 2540.2334029387907,
+          "threshold": 2843.707965237252,
+          "median5": 5996.4649174583865,
+          "walker": 5190.361829215836
+        },
+        "full": {
+          "raw": 3,
+          "threshold": 4,
+          "median5": 16,
+          "walker": 11
+        },
+        "wins": {
+          "raw": 20,
+          "threshold": 19,
+          "median5": 10
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 1
+        },
+        "wins_all": 6,
+        "broken": 0,
+        "minimum": 589.7267176142918
+      },
+      "blocks": {
+        "n": 24,
+        "mean": {
+          "raw": 1559.443966582647,
+          "threshold": 1770.343720767279,
+          "median5": 5488.853121488189,
+          "walker": 5666.995484806856
+        },
+        "full": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 13,
+          "walker": 14
+        },
+        "wins": {
+          "raw": 23,
+          "threshold": 23,
+          "median5": 13
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 3
+        },
+        "wins_all": 13,
+        "broken": 0,
+        "minimum": 218.8061784435713
+      },
+      "unload": {
+        "n": 24,
+        "mean": {
+          "raw": 7475.84641755073,
+          "threshold": 7368.621012433447,
+          "median5": 6602.801968220484,
+          "walker": 6768.428525762043
+        },
+        "full": {
+          "raw": 22,
+          "threshold": 20,
+          "median5": 22,
+          "walker": 23
+        },
+        "wins": {
+          "raw": 2,
+          "threshold": 4,
+          "median5": 22
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 1,
+        "broken": 1,
+        "minimum": 2137.150884010279
+      },
+      "surface": {
+        "n": 24,
+        "mean": {
+          "raw": 7038.803140604942,
+          "threshold": 7124.983595680348,
+          "median5": 6573.527809269394,
+          "walker": 6585.887577212524
+        },
+        "full": {
+          "raw": 22,
+          "threshold": 23,
+          "median5": 23,
+          "walker": 24
+        },
+        "wins": {
+          "raw": 2,
+          "threshold": 1,
+          "median5": 13
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 0,
+        "broken": 0,
+        "minimum": 6235.187801663295
+      },
+      "combined": {
+        "n": 24,
+        "mean": {
+          "raw": 6031.7402152043405,
+          "threshold": 5311.592852923304,
+          "median5": 6347.598527380309,
+          "walker": 6735.773958756057
+        },
+        "full": {
+          "raw": 15,
+          "threshold": 13,
+          "median5": 20,
+          "walker": 24
+        },
+        "wins": {
+          "raw": 9,
+          "threshold": 11,
+          "median5": 14
+        },
+        "ties": {
+          "raw": 0,
+          "threshold": 0,
+          "median5": 0
+        },
+        "wins_all": 2,
+        "broken": 0,
+        "minimum": 6479.958510356736
+      }
+    }
+  },
+  "first_four": {
+    "all": {
+      "n": 1152,
+      "mean": {
+        "raw": 3542.2234428969186,
+        "threshold": 3650.9871584210323,
+        "median5": 6354.707684812528,
+        "walker": 6610.286957291766
+      },
+      "full": {
+        "raw": 334,
+        "threshold": 357,
+        "median5": 931,
+        "walker": 1040
+      },
+      "wins": {
+        "raw": 816,
+        "threshold": 807,
+        "median5": 907
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 9
+      },
+      "wins_all": 576,
+      "broken": 11,
+      "minimum": 204.95661125720284
+    },
+    "previous": {
+      "n": 864,
+      "mean": {
+        "raw": 2381.058255707552,
+        "threshold": 2580.3569719516845,
+        "median5": 6274.107826509224,
+        "walker": 6485.947342298936
+      },
+      "full": {
+        "raw": 99,
+        "threshold": 127,
+        "median5": 680,
+        "walker": 752
+      },
+      "wins": {
+        "raw": 763,
+        "threshold": 748,
+        "median5": 646
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 9
+      },
+      "wins_all": 543,
+      "broken": 11,
+      "minimum": 204.95661125720284
+    },
+    "added": {
+      "n": 288,
+      "mean": {
+        "raw": 7025.71900446502,
+        "threshold": 6862.877717829077,
+        "median5": 6596.507259722418,
+        "walker": 6983.30580227025
+      },
+      "full": {
+        "raw": 235,
+        "threshold": 230,
+        "median5": 251,
+        "walker": 288
+      },
+      "wins": {
+        "raw": 53,
+        "threshold": 59,
+        "median5": 261
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 0
+      },
+      "wins_all": 33,
+      "broken": 0,
+      "minimum": 6235.187801663295
+    },
+    "offset": {
+      "n": 96,
+      "mean": {
+        "raw": 1828.5096968096334,
+        "threshold": 1920.5137770923764,
+        "median5": 6528.721268657424,
+        "walker": 6809.151208796014
+      },
+      "full": {
+        "raw": 15,
+        "threshold": 18,
+        "median5": 83,
+        "walker": 96
+      },
+      "wins": {
+        "raw": 89,
+        "threshold": 89,
+        "median5": 76
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 0
+      },
+      "wins_all": 70,
+      "broken": 0,
+      "minimum": 6272.440242246023
+    },
+    "latency": {
+      "n": 96,
+      "mean": {
+        "raw": 2121.2316363855766,
+        "threshold": 2417.541287876909,
+        "median5": 6086.417561518686,
+        "walker": 6631.845816103196
+      },
+      "full": {
+        "raw": 4,
+        "threshold": 8,
+        "median5": 70,
+        "walker": 90
+      },
+      "wins": {
+        "raw": 89,
+        "threshold": 86,
+        "median5": 81
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 0
+      },
+      "wins_all": 75,
+      "broken": 3,
+      "minimum": 208.05509577610187
+    },
+    "drift_lag": {
+      "n": 96,
+      "mean": {
+        "raw": 1526.6977568804161,
+        "threshold": 1716.8101226758845,
+        "median5": 5873.345167681252,
+        "walker": 6237.38472251003
+      },
+      "full": {
+        "raw": 6,
+        "threshold": 8,
+        "median5": 65,
+        "walker": 79
+      },
+      "wins": {
+        "raw": 92,
+        "threshold": 91,
+        "median5": 74
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 2
+      },
+      "wins_all": 69,
+      "broken": 0,
+      "minimum": 1298.4429274255165
+    },
+    "lag_bias": {
+      "n": 96,
+      "mean": {
+        "raw": 2824.2330356891985,
+        "threshold": 2650.9331471657392,
+        "median5": 6214.68799712514,
+        "walker": 6287.470172189682
+      },
+      "full": {
+        "raw": 21,
+        "threshold": 19,
+        "median5": 74,
+        "walker": 78
+      },
+      "wins": {
+        "raw": 76,
+        "threshold": 80,
+        "median5": 60
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 2
+      },
+      "wins_all": 44,
+      "broken": 1,
+      "minimum": 672.8264273856123
+    },
+    "glitches": {
+      "n": 96,
+      "mean": {
+        "raw": 3915.2141372609954,
+        "threshold": 4620.5620718738655,
+        "median5": 6568.702518864484,
+        "walker": 6505.669894365819
+      },
+      "full": {
+        "raw": 28,
+        "threshold": 39,
+        "median5": 87,
+        "walker": 79
+      },
+      "wins": {
+        "raw": 64,
+        "threshold": 54,
+        "median5": 62
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 0
+      },
+      "wins_all": 27,
+      "broken": 0,
+      "minimum": 2720.617107132158
+    },
+    "traction": {
+      "n": 96,
+      "mean": {
+        "raw": 2652.0198137048797,
+        "threshold": 2824.0533360849263,
+        "median5": 6070.24303056025,
+        "walker": 5820.451938521368
+      },
+      "full": {
+        "raw": 11,
+        "threshold": 15,
+        "median5": 76,
+        "walker": 66
+      },
+      "wins": {
+        "raw": 82,
+        "threshold": 80,
+        "median5": 54
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 0
+      },
+      "wins_all": 41,
+      "broken": 4,
+      "minimum": 310.9247309021401
+    },
+    "permanent": {
+      "n": 96,
+      "mean": {
+        "raw": 1547.0933352382951,
+        "threshold": 1566.739451843925,
+        "median5": 6606.4766436930295,
+        "walker": 6627.700605750596
+      },
+      "full": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 91,
+        "walker": 89
+      },
+      "wins": {
+        "raw": 94,
+        "threshold": 94,
+        "median5": 88
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 2
+      },
+      "wins_all": 88,
+      "broken": 3,
+      "minimum": 204.95661125720284
+    },
+    "intermittent": {
+      "n": 96,
+      "mean": {
+        "raw": 2888.845263846101,
+        "threshold": 3100.093326787477,
+        "median5": 6467.259777193595,
+        "walker": 6603.919400451195
+      },
+      "full": {
+        "raw": 11,
+        "threshold": 16,
+        "median5": 75,
+        "walker": 84
+      },
+      "wins": {
+        "raw": 84,
+        "threshold": 80,
+        "median5": 69
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 1
+      },
+      "wins_all": 51,
+      "broken": 0,
+      "minimum": 589.7267176142918
+    },
+    "blocks": {
+      "n": 96,
+      "mean": {
+        "raw": 2125.6796255528598,
+        "threshold": 2405.9662261640588,
+        "median5": 6051.116473289169,
+        "walker": 6849.932322002601
+      },
+      "full": {
+        "raw": 3,
+        "threshold": 4,
+        "median5": 59,
+        "walker": 91
+      },
+      "wins": {
+        "raw": 93,
+        "threshold": 94,
+        "median5": 82
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 2
+      },
+      "wins_all": 78,
+      "broken": 0,
+      "minimum": 489.682975439739
+    },
+    "unload": {
+      "n": 96,
+      "mean": {
+        "raw": 7338.418937144187,
+        "threshold": 7340.682400106228,
+        "median5": 6585.524791181776,
+        "walker": 7048.6318006846295
+      },
+      "full": {
+        "raw": 78,
+        "threshold": 81,
+        "median5": 82,
+        "walker": 96
+      },
+      "wins": {
+        "raw": 15,
+        "threshold": 12,
+        "median5": 95
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 0
+      },
+      "wins_all": 7,
+      "broken": 0,
+      "minimum": 6775.9157037695
+    },
+    "surface": {
+      "n": 96,
+      "mean": {
+        "raw": 7365.8501028014425,
+        "threshold": 7327.831340012133,
+        "median5": 6762.865279694877,
+        "walker": 6882.903757917905
+      },
+      "full": {
+        "raw": 95,
+        "threshold": 93,
+        "median5": 93,
+        "walker": 96
+      },
+      "wins": {
+        "raw": 1,
+        "threshold": 3,
+        "median5": 79
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 0
+      },
+      "wins_all": 0,
+      "broken": 0,
+      "minimum": 6235.187801663295
+    },
+    "combined": {
+      "n": 96,
+      "mean": {
+        "raw": 6372.88797344944,
+        "threshold": 5920.119413368872,
+        "median5": 6441.131708290599,
+        "walker": 7018.381848208225
+      },
+      "full": {
+        "raw": 62,
+        "threshold": 56,
+        "median5": 76,
+        "walker": 96
+      },
+      "wins": {
+        "raw": 37,
+        "threshold": 44,
+        "median5": 87
+      },
+      "ties": {
+        "raw": 0,
+        "threshold": 0,
+        "median5": 0
+      },
+      "wins_all": 26,
+      "broken": 0,
+      "minimum": 6558.762826199983
+    }
+  },
+  "effects": {
+    "walker minus no_phase": {
+      "mean": 206.43315775159124,
+      "low": 95.65787038494518,
+      "high": 318.81492708330615,
+      "wins": 233,
+      "ties": 0,
+      "losses": 55,
+      "by_family": {
+        "offset": 405.14192688457086,
+        "latency": 208.94861597605458,
+        "drift_lag": 85.44046174293048,
+        "lag_bias": 57.80042297689814,
+        "glitches": -177.18381544127473,
+        "traction": -261.6628737836233,
+        "permanent": 135.43130100459663,
+        "intermittent": 103.63103786894156,
+        "blocks": 929.0778243226426,
+        "unload": 543.9212487059938,
+        "surface": 210.62973591908917,
+        "combined": 236.0220068422749
+      }
+    },
+    "walker minus no_lqr": {
+      "mean": 1464.1322083446655,
+      "low": 1286.8986275110324,
+      "high": 1642.3935125644284,
+      "wins": 216,
+      "ties": 0,
+      "losses": 72,
+      "by_family": {
+        "offset": 1238.3369624889824,
+        "latency": 2081.5205686323648,
+        "drift_lag": 1207.851984230091,
+        "lag_bias": 1434.2558782107187,
+        "glitches": 1034.4270649685234,
+        "traction": 1300.6810240574748,
+        "permanent": 1843.8736777000474,
+        "intermittent": 1099.9139025454874,
+        "blocks": 1386.2732993150792,
+        "unload": 1649.1087828114205,
+        "surface": 754.4674259712775,
+        "combined": 2538.875929204518
+      }
+    },
+    "walker minus short": {
+      "mean": 16.25768379864347,
+      "low": -55.66545684679008,
+      "high": 91.43812250828158,
+      "wins": 145,
+      "ties": 10,
+      "losses": 133,
+      "by_family": {
+        "offset": 32.6192325596611,
+        "latency": 153.08832228634506,
+        "drift_lag": -195.43387143776218,
+        "lag_bias": 11.774948970406001,
+        "glitches": -44.70657289648591,
+        "traction": -164.70700728904794,
+        "permanent": 267.33660703271397,
+        "intermittent": 153.48506140473535,
+        "blocks": 6.414904940133435,
+        "unload": 2.336664548327917,
+        "surface": -18.11870012761767,
+        "combined": -8.997384407687491
+      }
+    },
+    "walker minus fixed_pitch": {
+      "mean": -18.601982754621318,
+      "low": -98.71447696404924,
+      "high": 59.35612315789897,
+      "wins": 93,
+      "ties": 97,
+      "losses": 98,
+      "by_family": {
+        "offset": 251.33508437962203,
+        "latency": 0.0,
+        "drift_lag": 153.2369720061075,
+        "lag_bias": -84.32558139796812,
+        "glitches": -35.95249521439757,
+        "traction": -456.10597176842276,
+        "permanent": 0.0,
+        "intermittent": 0.0,
+        "blocks": 0.0,
+        "unload": -24.80796492850929,
+        "surface": -7.157832612846467,
+        "combined": -19.446003519041028
+      }
+    },
+    "walker minus no_lag_mix": {
+      "mean": 36.26496133275177,
+      "low": -16.413923337776424,
+      "high": 93.06966699893448,
+      "wins": 23,
+      "ties": 250,
+      "losses": 15,
+      "by_family": {
+        "offset": 0.0,
+        "latency": 281.9090371222466,
+        "drift_lag": 28.991588386343143,
+        "lag_bias": 123.72584242257533,
+        "glitches": 0.0,
+        "traction": 0.0,
+        "permanent": 0.0,
+        "intermittent": 0.0,
+        "blocks": 0.0,
+        "unload": 0.553068061856114,
+        "surface": 0.0,
+        "combined": 0.0
+      }
+    },
+    "walker minus fixed_mix": {
+      "mean": -5.861690965158465,
+      "low": -17.75324366786654,
+      "high": 0.35712416578301204,
+      "wins": 3,
+      "ties": 283,
+      "losses": 2,
+      "by_family": {
+        "offset": 0.0,
+        "latency": 0.0,
+        "drift_lag": 0.0,
+        "lag_bias": 0.0,
+        "glitches": 0.0,
+        "traction": -70.34029158190158,
+        "permanent": 0.0,
+        "intermittent": 0.0,
+        "blocks": 0.0,
+        "unload": 0.0,
+        "surface": 0.0,
+        "combined": 0.0
+      }
+    },
+    "walker minus median5": {
+      "mean": 229.77092072145376,
+      "low": 113.97456257641025,
+      "high": 348.06152900149084,
+      "wins": 231,
+      "ties": 0,
+      "losses": 57,
+      "by_family": {
+        "offset": 405.14192688457086,
+        "latency": 496.6328692890182,
+        "drift_lag": 85.44046174293048,
+        "lag_bias": 54.914239102614715,
+        "glitches": -177.18381544127473,
+        "traction": -268.61519162653815,
+        "permanent": 135.43130100459663,
+        "intermittent": 103.63103786894156,
+        "blocks": 929.0778243226426,
+        "unload": 546.1286527485786,
+        "surface": 210.62973591908917,
+        "combined": 236.0220068422749
+      }
+    }
+  },
+  "initial": {
+    "n": 288,
+    "mean": {
+      "raw": 3475.2037259899025,
+      "threshold": 3629.4124518869226,
+      "median5": 6420.673576878956,
+      "walker": 6650.444497600412,
+      "no_phase": 6444.011339848819,
+      "no_lqr": 5186.312289255749,
+      "short": 6634.186813801766,
+      "fixed_pitch": 6669.046480355033,
+      "no_lag_mix": 6614.1795362676585,
+      "fixed_mix": 6656.306188565571
+    },
+    "full": {
+      "raw": 80,
+      "threshold": 86,
+      "median5": 238,
+      "walker": 261,
+      "no_phase": 240,
+      "no_lqr": 100,
+      "short": 262,
+      "fixed_pitch": 261,
+      "no_lag_mix": 259,
+      "fixed_mix": 262
+    },
+    "wins": {
+      "raw": 212,
+      "threshold": 204,
+      "median5": 231,
+      "no_phase": 233,
+      "no_lqr": 216,
+      "short": 145,
+      "fixed_pitch": 93,
+      "no_lag_mix": 23,
+      "fixed_mix": 3
+    },
+    "ties": {
+      "raw": 0,
+      "threshold": 0,
+      "median5": 0,
+      "no_phase": 0,
+      "no_lqr": 0,
+      "short": 10,
+      "fixed_pitch": 97,
+      "no_lag_mix": 250,
+      "fixed_mix": 283
+    },
+    "wins_all": 151,
+    "broken": 1,
+    "minimum": 1831.3493551449312
+  },
+  "interventions": {
+    "break": {
+      "mixture": {
+        "episodes": 8,
+        "steps": 1071
+      },
+      "blend": {
+        "episodes": 5,
+        "steps": 2612
+      },
+      "discount": {
+        "episodes": 3,
+        "steps": 473
+      },
+      "conflict": {
+        "episodes": 0,
+        "steps": 0
+      },
+      "posterior": {
+        "episodes": 268,
+        "steps": 140141
+      },
+      "phase": 281,
+      "advanced": 22,
+      "early_stop": 7
+    },
+    "stronger": {
+      "mixture": {
+        "episodes": 8,
+        "steps": 1071
+      },
+      "blend": {
+        "episodes": 5,
+        "steps": 2612
+      },
+      "discount": {
+        "episodes": 3,
+        "steps": 473
+      },
+      "conflict": {
+        "episodes": 0,
+        "steps": 0
+      },
+      "posterior": {
+        "episodes": 268,
+        "steps": 140141
+      },
+      "phase": 281,
+      "advanced": 22,
+      "early_stop": 7
+    },
+    "raw": {
+      "mixture": {
+        "episodes": 11,
+        "steps": 1545
+      },
+      "blend": {
+        "episodes": 11,
+        "steps": 5266
+      },
+      "discount": {
+        "episodes": 4,
+        "steps": 396
+      },
+      "conflict": {
+        "episodes": 0,
+        "steps": 0
+      },
+      "posterior": {
+        "episodes": 262,
+        "steps": 140765
+      },
+      "phase": 269,
+      "advanced": 16,
+      "early_stop": 19
+    },
+    "threshold": {
+      "mixture": {
+        "episodes": 12,
+        "steps": 1548
+      },
+      "blend": {
+        "episodes": 8,
+        "steps": 4428
+      },
+      "discount": {
+        "episodes": 5,
+        "steps": 1636
+      },
+      "conflict": {
+        "episodes": 0,
+        "steps": 0
+      },
+      "posterior": {
+        "episodes": 258,
+        "steps": 143564
+      },
+      "phase": 271,
+      "advanced": 13,
+      "early_stop": 17
+    },
+    "median5": {
+      "mixture": {
+        "episodes": 9,
+        "steps": 1229
+      },
+      "blend": {
+        "episodes": 4,
+        "steps": 1243
+      },
+      "discount": {
+        "episodes": 2,
+        "steps": 180
+      },
+      "conflict": {
+        "episodes": 0,
+        "steps": 0
+      },
+      "posterior": {
+        "episodes": 260,
+        "steps": 131505
+      },
+      "phase": 278,
+      "advanced": 21,
+      "early_stop": 10
+    },
+    "lowest": {
+      "mixture": {
+        "episodes": 9,
+        "steps": 1291
+      },
+      "blend": {
+        "episodes": 2,
+        "steps": 106
+      },
+      "discount": {
+        "episodes": 1,
+        "steps": 60
+      },
+      "conflict": {
+        "episodes": 0,
+        "steps": 0
+      },
+      "posterior": {
+        "episodes": 249,
+        "steps": 121325
+      },
+      "phase": 265,
+      "advanced": 17,
+      "early_stop": 23
+    },
+    "first_four": {
+      "mixture": {
+        "episodes": 49,
+        "steps": 7138
+      },
+      "blend": {
+        "episodes": 31,
+        "steps": 19301
+      },
+      "discount": {
+        "episodes": 17,
+        "steps": 3467
+      },
+      "conflict": {
+        "episodes": 0,
+        "steps": 0
+      },
+      "posterior": {
+        "episodes": 1103,
+        "steps": 666515
+      },
+      "phase": 1138,
+      "advanced": 94,
+      "early_stop": 14
+    }
+  },
+  "search_points": 3896,
+  "episodes": 17312,
+  "selections": 1728,
+  "unique": 831,
+  "failures": [
+    135,
+    138,
+    168,
+    347,
+    495,
+    516,
+    545,
+    554,
+    602,
+    658,
+    667,
+    1401,
+    1445,
+    1493,
+    1544,
+    1587,
+    1659,
+    1686,
+    1701,
+    1702,
+    1752,
+    1768,
+    1771,
+    1856,
+    2104,
+    2529,
+    2531,
+    2815,
+    2829,
+    2863,
+    3013,
+    3023,
+    3045,
+    3065,
+    3066,
+    3069,
+    3072,
+    3192,
+    3197,
+    3234,
+    3253
+  ],
+  "same_paths": [
+    [
+      "stronger",
+      "break"
+    ]
+  ]
+}

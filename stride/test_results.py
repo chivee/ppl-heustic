@@ -6,6 +6,8 @@ import unittest
 from causes.contest import CONTROLS, SIZE, TARGETS
 from causes.replay import points
 from causes.score import selections
+from stride.aftermath import analyze
+from stride.bound import ceiling
 from stride.contest import RESULTS
 from stride.diagnostic import summarize
 from stride.score import result, verify
@@ -58,3 +60,9 @@ class Analysis(unittest.TestCase):
             out["all"]["999"]["n"],
             sum(r["walker"]["steps"] == 1000 for c, r in log.items() if c.trial < 4),
         )
+
+    def test_retrospective(self):
+        self.assertEqual(ceiling(*self.data[:3]), json.loads((RESULTS / "bound.json").read_text()))
+        post = analyze(*self.data, read_rows("posthoc"))
+        self.assertEqual(post, json.loads((RESULTS / "posthoc.json").read_text()))
+        self.assertEqual(post["failures"]["n"], len(read_rows("failures")))

@@ -1,0 +1,32 @@
+{
+  "regression": {
+    "n": 19,
+    "hold": 0,
+    "better": 0,
+    "worse": 0,
+    "stride": 6797.694154383309,
+    "mean": 6797.694154383309,
+    "full": 19,
+    "solved": 19
+  },
+  "counterexamples": {
+    "n": 41,
+    "hold": 12,
+    "better": 12,
+    "worse": 0,
+    "stride": 2169.999585600168,
+    "mean": 3371.09321281183,
+    "full": 10,
+    "solved": 12
+  },
+  "random_traction": {
+    "n": 96,
+    "hold": 41,
+    "better": 23,
+    "worse": 18,
+    "stride": 5820.451938521367,
+    "mean": 6067.905891063838,
+    "full": 76,
+    "solved": 77
+  }
+}

@@ -112,3 +112,40 @@ class Study(unittest.TestCase):
                 self.assertEqual(list(range(8)), [c.trial for c in path])
                 self.assertEqual({pick.seed}, {c.seed for c in path})
                 self.assertEqual(pick, max(path, key=lambda c: objective(log[c], t)))
+
+
+class Guard(unittest.TestCase):
+    def test_published_development(self):
+        from stride.development.guard import analyze
+        from stride.score import verify
+
+        root = ROOT / "results"
+
+        def records(name):
+            return map(json.loads, (root / name).read_text().splitlines())
+
+        report = analyze(*verify(), records("guard.jsonl"), records("posthoc.jsonl"))
+        self.assertEqual(report, json.loads((root / "guard.json").read_text()))
+        self.assertEqual((root / "guard.csv").read_bytes(), (root / "nominal.csv").read_bytes())
+
+    def test_gate_before_phase(self):
+        from stride.development.guard import LoadGuard
+
+        act = LoadGuard().start()
+        agent = act.__self__
+        o = np.r_[1.25, np.zeros(16)]
+        act(o, 0)
+        agent.mass.pdf.mean = 1.11
+        from unittest.mock import patch
+
+        with patch.object(Stride, "_response"):
+            agent._response(o, 249)
+            self.assertTrue(agent.track_phase)
+            agent._response(o, 250)
+            self.assertFalse(agent.track_phase)
+            agent.mass.pdf.mean = 0.95
+            agent._response(o, 251)
+            self.assertFalse(agent.track_phase)
+        act(o, 0)
+        self.assertTrue(agent.track_phase)
+        self.assertIsNone(agent.decision)
