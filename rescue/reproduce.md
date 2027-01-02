@@ -59,3 +59,25 @@ cmp rescue/results/ablation.jsonl "$work/blind/ablation.jsonl"
 [诊断统计](diagnostic.py)用模拟器端的物理倍数和该帧实际注入的传感器误差作参照。均值上下两倍标准差的覆盖率按有效样本统计。constant 是控制器沿用的起步俯仰偏差，tracking 是只读的旧版跳变估计。二者都与当帧误差比较，包含随机噪声。摩擦为起步估计，在第 104 步之后保持不变。固定时刻仅统计尚未终止的轨迹。
 
 首次修正时，把质量倍数的 0.82 次方当作物理缩放参考。这只是控制律的近似，未必对应最优动作。按是否接近该参考分组后的整局回报差含后续所有动作的影响，属于观察性分析。折腿预警在中位数轨迹上检查，使用与开发一致的提前 11 至 29 步窗口。实测的恢复动作效果另用 no_mass 与中位数成对比较。
+
+[搜索次数分析](selection.py)逐一取已记录攻击路径的前 1 至 8 个点，按各自对照的最大领先分差重新选择。图表用系统 Python、Matplotlib 和 Noto CJK 字体生成。下图的变化只是同一路径上的描述，不另作八次独立检验。
+
+```bash
+python3 -m rescue.selection > "$work/selection.json"
+cmp rescue/results/selection.json "$work/selection.json"
+/usr/bin/python3 -m rescue.plot
+python3 -m unittest rescue.test_results
+```
+
+补充的[步态过渡试验](../glide/README.md)使用另一份密钥，沿用旧开发数据。它不参与此次评分。
+
+## 揭晓后的追加检查
+
+只在已选中的中位数攻击点和全部可解反例上重跑两种消融，二者各自从初态控制。复用先前单点搜索结果只用于核验。没有用消融结果替换原始分数，也没有把攻击者改为专攻消融策略。另对同一批固定的候选路径，计算事后逐点取候选和中位数中较高分、再在路径内取最差差值的上界。它只适用于已看过的提案和这两条完整轨迹之间的选择。
+
+```bash
+"$py" -m rescue.aftermath --simulate > "$work/posthoc.jsonl"
+cmp rescue/results/posthoc.jsonl "$work/posthoc.jsonl"
+python3 -m rescue.aftermath > "$work/posthoc.json"
+cmp rescue/results/posthoc.json "$work/posthoc.json"
+```

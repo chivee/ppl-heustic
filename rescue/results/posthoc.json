@@ -1,0 +1,128 @@
+{
+  "median_target": {
+    "walker": {
+      "mean": 5973.521937588688,
+      "gap": -415.10173753022815,
+      "wins": 1,
+      "ties": 95,
+      "losses": 192,
+      "full": 192
+    },
+    "no_mass": {
+      "mean": 6384.229208321473,
+      "gap": -4.394466797443205,
+      "wins": 10,
+      "ties": 241,
+      "losses": 37,
+      "full": 239
+    },
+    "no_pulse": {
+      "mean": 5971.311530742041,
+      "gap": -417.31214437687555,
+      "wins": 0,
+      "ties": 128,
+      "losses": 160,
+      "full": 193
+    }
+  },
+  "failure_steps": {
+    "446": {
+      "raw": 227,
+      "threshold": 559,
+      "median5": 1000,
+      "walker": 446,
+      "no_mass": 1000,
+      "no_pulse": 446
+    },
+    "504": {
+      "raw": 1000,
+      "threshold": 1000,
+      "median5": 810,
+      "walker": 223,
+      "no_mass": 810,
+      "no_pulse": 223
+    },
+    "513": {
+      "raw": 7,
+      "threshold": 7,
+      "median5": 979,
+      "walker": 233,
+      "no_mass": 958,
+      "no_pulse": 233
+    },
+    "1339": {
+      "raw": 457,
+      "threshold": 1000,
+      "median5": 136,
+      "walker": 136,
+      "no_mass": 136,
+      "no_pulse": 136
+    },
+    "2639": {
+      "raw": 1000,
+      "threshold": 1000,
+      "median5": 161,
+      "walker": 161,
+      "no_mass": 161,
+      "no_pulse": 161
+    },
+    "2727": {
+      "raw": 235,
+      "threshold": 373,
+      "median5": 951,
+      "walker": 413,
+      "no_mass": 951,
+      "no_pulse": 413
+    },
+    "2752": {
+      "raw": 8,
+      "threshold": 8,
+      "median5": 1000,
+      "walker": 256,
+      "no_mass": 1000,
+      "no_pulse": 256
+    },
+    "2927": {
+      "raw": 527,
+      "threshold": 435,
+      "median5": 1000,
+      "walker": 187,
+      "no_mass": 1000,
+      "no_pulse": 187
+    },
+    "3999": {
+      "raw": 1000,
+      "threshold": 482,
+      "median5": 383,
+      "walker": 418,
+      "no_mass": 418,
+      "no_pulse": 383
+    }
+  },
+  "abstention": {
+    "1": {
+      "any_tie": 148,
+      "all_wins": 78,
+      "any_loss": 62,
+      "hindsight": 134.39148779785373
+    },
+    "2": {
+      "any_tie": 202,
+      "all_wins": 22,
+      "any_loss": 107,
+      "hindsight": 13.199111452771989
+    },
+    "4": {
+      "any_tie": 251,
+      "all_wins": 6,
+      "any_loss": 156,
+      "hindsight": 0.3592931988526071
+    },
+    "8": {
+      "any_tie": 275,
+      "all_wins": 1,
+      "any_loss": 192,
+      "hindsight": 0.021149440838403026
+    }
+  }
+}

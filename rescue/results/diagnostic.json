@@ -1,0 +1,925 @@
+{
+  "sensors": {
+    "offset": {
+      "104": {
+        "n": 96,
+        "mass": {
+          "median": 0.012327069599910529,
+          "mean": 0.0006079495595191833
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.06408769746368413,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.02193967030414204,
+          "tracking": 0.01415175765595634
+        },
+        "zero_pitch": 0.03922540251318655
+      },
+      "onset+100": {
+        "n": 96,
+        "mass": {
+          "median": 0.012339107622104724,
+          "mean": 0.0005925027727795365
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.0,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.022269227214302422,
+          "tracking": 0.014196346354642059
+        },
+        "zero_pitch": 0.038572160296887106
+      },
+      "onset+250": {
+        "n": 96,
+        "mass": {
+          "median": 0.02847273223427128,
+          "mean": 0.001347294349306977
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.06408769746368413,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.031788608775088885,
+          "tracking": 0.01902270000933827
+        },
+        "zero_pitch": 0.04796163367162757
+      }
+    },
+    "latency": {
+      "104": {
+        "n": 93,
+        "mass": {
+          "median": 0.013882705288570238,
+          "mean": 0.004178467215269254
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.08853996485981465,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0,
+          "tracking": 0.006655681766817303
+        },
+        "zero_pitch": 0.0
+      },
+      "onset+100": {
+        "n": 95,
+        "mass": {
+          "median": 0.01087891748187875,
+          "mean": 0.003432993556488378
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 0.9894736842105263,
+        "grip": 0.0,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0,
+          "tracking": 0.0067089950828798164
+        },
+        "zero_pitch": 0.0
+      },
+      "onset+250": {
+        "n": 92,
+        "mass": {
+          "median": 0.012311024978672208,
+          "mean": 0.001601301346700757
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.08845620997365869,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0,
+          "tracking": 0.0065806449719015584
+        },
+        "zero_pitch": 0.0
+      }
+    },
+    "drift_lag": {
+      "104": {
+        "n": 96,
+        "mass": {
+          "median": 0.015398747224548232,
+          "mean": 0.005105330849097966
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 0.9895833333333334,
+        "grip": 0.07424278277486358,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.022203382474000877,
+          "tracking": 0.021683157926699625
+        },
+        "zero_pitch": 0.04012616954751753
+      },
+      "onset+100": {
+        "n": 96,
+        "mass": {
+          "median": 0.015563502502088197,
+          "mean": 0.0050861910865346105
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 0.9895833333333334,
+        "grip": 0.0,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.02252376091894094,
+          "tracking": 0.021629953751904286
+        },
+        "zero_pitch": 0.039612240031086494
+      },
+      "onset+250": {
+        "n": 94,
+        "mass": {
+          "median": 0.02507009899571995,
+          "mean": 0.008423535053106413
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 0.9680851063829787,
+        "grip": 0.0758224164509245,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.027521227394707713,
+          "tracking": 0.02379459878063534
+        },
+        "zero_pitch": 0.04327335889172378
+      }
+    },
+    "lag_bias": {
+      "104": {
+        "n": 96,
+        "mass": {
+          "median": 0.00856995905337198,
+          "mean": 0.0016465528037421032
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 0.9895833333333334,
+        "grip": 0.08647747792849954,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.01714212869399426,
+          "tracking": 0.015997753924424638
+        },
+        "zero_pitch": 0.01895058447933952
+      },
+      "onset+100": {
+        "n": 96,
+        "mass": {
+          "median": 0.008394796491293837,
+          "mean": 0.0016495041531748185
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 0.9895833333333334,
+        "grip": 0.0,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.01720537436565157,
+          "tracking": 0.017486503151381307
+        },
+        "zero_pitch": 0.018375193193609477
+      },
+      "onset+250": {
+        "n": 95,
+        "mass": {
+          "median": 0.006393243411183046,
+          "mean": 0.0017427851355689584
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.08549311759204925,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.019879281844672317,
+          "tracking": 0.0249479197490795
+        },
+        "zero_pitch": 0.019049375339999907
+      }
+    },
+    "glitches": {
+      "104": {
+        "n": 96,
+        "mass": {
+          "median": 0.029991256820547246,
+          "mean": 0.0037237753479929503
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.07144346692370711,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.03694618398755311,
+          "tracking": 0.036588825402933074
+        },
+        "zero_pitch": 0.03607737152272294
+      },
+      "onset+100": {
+        "n": 96,
+        "mass": {
+          "median": 0.029991256820547246,
+          "mean": 0.003723790659030659
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.0,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.05538814467881451,
+          "tracking": 0.0583669752379924
+        },
+        "zero_pitch": 0.054228922224414035
+      },
+      "onset+250": {
+        "n": 95,
+        "mass": {
+          "median": 0.030369876086260204,
+          "mean": 0.003804303020792227
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.07185760385550143,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.03108113317443366,
+          "tracking": 0.03237575814779115
+        },
+        "zero_pitch": 0.029566690454210193
+      }
+    },
+    "traction": {
+      "104": {
+        "n": 96,
+        "mass": {
+          "median": 0.03850104255885995,
+          "mean": 0.02118385591553527
+        },
+        "nominal_mass": 0.09148730413372252,
+        "mass_coverage": 0.96875,
+        "grip": 0.09284504720803011,
+        "nominal_grip": 0.16296010423656823,
+        "pitch": {
+          "constant": 0.041411011816753544,
+          "tracking": 0.04875661953808513
+        },
+        "zero_pitch": 0.041436122858180685
+      },
+      "onset+100": {
+        "n": 96,
+        "mass": {
+          "median": 0.038494347423922375,
+          "mean": 0.02122472104407752
+        },
+        "nominal_mass": 0.09148730413372252,
+        "mass_coverage": 0.96875,
+        "grip": 0.16296010423656823,
+        "nominal_grip": 0.16296010423656823,
+        "pitch": {
+          "constant": 0.025258460750930075,
+          "tracking": 0.03273233505884118
+        },
+        "zero_pitch": 0.024971775997442065
+      },
+      "onset+250": {
+        "n": 95,
+        "mass": {
+          "median": 0.020873430842416184,
+          "mean": 0.01509339158348677
+        },
+        "nominal_mass": 0.09106040084754724,
+        "mass_coverage": 0.9789473684210527,
+        "grip": 0.09363947301397148,
+        "nominal_grip": 0.1646539639591628,
+        "pitch": {
+          "constant": 0.028013159304243557,
+          "tracking": 0.0347662643760235
+        },
+        "zero_pitch": 0.02755638424309311
+      }
+    },
+    "permanent": {
+      "104": {
+        "n": 96,
+        "mass": {
+          "median": 0.00762462503573358,
+          "mean": 0.00015946622291744308
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.08174423668127362,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0,
+          "tracking": 0.0020917121112241483
+        },
+        "zero_pitch": 0.0
+      },
+      "onset+100": {
+        "n": 96,
+        "mass": {
+          "median": 0.006951651126536025,
+          "mean": 5.792401912422159e-05
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.0,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0,
+          "tracking": 0.0020917121112241483
+        },
+        "zero_pitch": 0.0
+      },
+      "onset+250": {
+        "n": 96,
+        "mass": {
+          "median": 0.013667131542413308,
+          "mean": 8.542526525246706e-05
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.08174423668127362,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0,
+          "tracking": 0.0020917121112241483
+        },
+        "zero_pitch": 0.0
+      }
+    },
+    "intermittent": {
+      "104": {
+        "n": 96,
+        "mass": {
+          "median": 0.009527318990869912,
+          "mean": 0.00396094333057807
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 0.9895833333333334,
+        "grip": 0.08701422632393378,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0,
+          "tracking": 0.0026442050219019513
+        },
+        "zero_pitch": 0.0
+      },
+      "onset+100": {
+        "n": 96,
+        "mass": {
+          "median": 0.0126400721876681,
+          "mean": 0.004604796544407072
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 0.9895833333333334,
+        "grip": 0.0,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0,
+          "tracking": 0.0026442050219019513
+        },
+        "zero_pitch": 0.0
+      },
+      "onset+250": {
+        "n": 96,
+        "mass": {
+          "median": 0.010807003346840432,
+          "mean": 0.00043232742498792884
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.08701422632393378,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0,
+          "tracking": 0.0026442050219019513
+        },
+        "zero_pitch": 0.0
+      }
+    },
+    "blocks": {
+      "104": {
+        "n": 96,
+        "mass": {
+          "median": 0.0051764595980666565,
+          "mean": 0.00014626600038784623
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.08844536461073758,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0,
+          "tracking": 0.0022113126717069605
+        },
+        "zero_pitch": 0.0
+      },
+      "onset+100": {
+        "n": 96,
+        "mass": {
+          "median": 0.005665986723130086,
+          "mean": 0.00011906313118447097
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.0,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0,
+          "tracking": 0.0022113126717069605
+        },
+        "zero_pitch": 0.0
+      },
+      "onset+250": {
+        "n": 96,
+        "mass": {
+          "median": 0.006978720105319298,
+          "mean": 5.195812323127482e-05
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.08844536461073758,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0,
+          "tracking": 0.0022113126717069605
+        },
+        "zero_pitch": 0.0
+      }
+    },
+    "unload": {
+      "104": {
+        "n": 96,
+        "mass": {
+          "median": 0.006558631885107138,
+          "mean": 0.00022580976837709385
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.050860450543740325,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.004544551114924783,
+          "tracking": 0.005094438435107581
+        },
+        "zero_pitch": 0.0027524465826407
+      },
+      "onset+100": {
+        "n": 96,
+        "mass": {
+          "median": 0.02463001818152899,
+          "mean": 0.04721333629522192
+        },
+        "nominal_mass": 0.12952096920246256,
+        "mass_coverage": 0.8020833333333334,
+        "grip": 0.050860450543740325,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.004070482269548211,
+          "tracking": 0.004831056135144612
+        },
+        "zero_pitch": 0.0025377535670139235
+      },
+      "onset+250": {
+        "n": 96,
+        "mass": {
+          "median": 0.015505372642484319,
+          "mean": 0.017210564986759144
+        },
+        "nominal_mass": 0.12952096920246256,
+        "mass_coverage": 0.9583333333333334,
+        "grip": 0.050860450543740325,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0038505937847995776,
+          "tracking": 0.004293054904345648
+        },
+        "zero_pitch": 0.0024279724598107954
+      }
+    },
+    "surface": {
+      "104": {
+        "n": 96,
+        "mass": {
+          "median": 0.005276820258771076,
+          "mean": 0.00016701949142646755
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.04317821053886761,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.0034210269070506553,
+          "tracking": 0.004477872723853842
+        },
+        "zero_pitch": 0.00299193920512197
+      },
+      "onset+100": {
+        "n": 96,
+        "mass": {
+          "median": 0.01462972124887497,
+          "mean": 0.0002785035285398062
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.21384133315563203,
+        "nominal_grip": 0.2125932976849428,
+        "pitch": {
+          "constant": 0.004234746678394135,
+          "tracking": 0.003738752926316792
+        },
+        "zero_pitch": 0.0028500543654722695
+      },
+      "onset+250": {
+        "n": 96,
+        "mass": {
+          "median": 0.021669992395731308,
+          "mean": 0.00198483084261818
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.21384133315563203,
+        "nominal_grip": 0.2125932976849428,
+        "pitch": {
+          "constant": 0.0036916041010012905,
+          "tracking": 0.00343340844615096
+        },
+        "zero_pitch": 0.0026398555150465575
+      }
+    },
+    "combined": {
+      "104": {
+        "n": 96,
+        "mass": {
+          "median": 0.00630863094465393,
+          "mean": 0.00018982881900722962
+        },
+        "nominal_mass": 0.0,
+        "mass_coverage": 1.0,
+        "grip": 0.049887721796273175,
+        "nominal_grip": 0.0,
+        "pitch": {
+          "constant": 0.008225325812688008,
+          "tracking": 0.003959743527515311
+        },
+        "zero_pitch": 0.006085424539848038
+      },
+      "onset+100": {
+        "n": 96,
+        "mass": {
+          "median": 0.02009500603975017,
+          "mean": 0.04551705972276247
+        },
+        "nominal_mass": 0.12675374191299912,
+        "mass_coverage": 0.7916666666666666,
+        "grip": 0.2204432033140573,
+        "nominal_grip": 0.22002018967127754,
+        "pitch": {
+          "constant": 0.045443811321134585,
+          "tracking": 0.01293621338481138
+        },
+        "zero_pitch": 0.04495849554235457
+      },
+      "onset+250": {
+        "n": 95,
+        "mass": {
+          "median": 0.016507968313936843,
+          "mean": 0.017884662570065536
+        },
+        "nominal_mass": 0.12631691351900795,
+        "mass_coverage": 0.9578947368421052,
+        "grip": 0.2203119570866286,
+        "nominal_grip": 0.22031337666735173,
+        "pitch": {
+          "constant": 0.004984761174122008,
+          "tracking": 0.016445072542253237
+        },
+        "zero_pitch": 0.002673074750394634
+      }
+    }
+  },
+  "first_four": {
+    "reduce": {
+      "n": 433,
+      "wins": 208,
+      "losses": 225,
+      "mean": -9.866610284015144,
+      "sum": -4272.242252978557,
+      "walker_full": 375,
+      "median_full": 380,
+      "sensors": {
+        "n": 433,
+        "mass": {
+          "median": 0.05286447673567969,
+          "mean": 0.02070408230999808
+        },
+        "nominal_mass": 0.01960777918592933,
+        "mass_coverage": 0.8221709006928406,
+        "grip": 0.081216346586397,
+        "nominal_grip": 0.04650760680624241,
+        "pitch": {
+          "constant": 0.022165231836436986,
+          "tracking": 0.01823625068583635
+        },
+        "zero_pitch": 0.028767321538727825
+      },
+      "closer_to_physical_scale": {
+        "n": 354,
+        "wins": 168,
+        "losses": 186,
+        "mean": 17.037463420239273,
+        "sum": 6031.2620507647025,
+        "walker_full": 305,
+        "median_full": 309
+      },
+      "other": {
+        "n": 79,
+        "wins": 40,
+        "losses": 39,
+        "mean": -130.42410511067422,
+        "sum": -10303.504303743262,
+        "walker_full": 70,
+        "median_full": 71
+      }
+    },
+    "blend": {
+      "n": 25,
+      "wins": 15,
+      "losses": 10,
+      "mean": 516.2655807436124,
+      "sum": 12906.63951859031,
+      "walker_full": 23,
+      "median_full": 16,
+      "sensors": {
+        "n": 25,
+        "mass": {
+          "median": 0.02610743069322122,
+          "mean": 0.023223575832092253
+        },
+        "nominal_mass": 0.14057840327372229,
+        "mass_coverage": 0.96,
+        "grip": 0.12209169527247617,
+        "nominal_grip": 0.13949424037883634,
+        "pitch": {
+          "constant": 0.010122278398274192,
+          "tracking": 0.02732283198604023
+        },
+        "zero_pitch": 0.009592687908403166
+      },
+      "closer_to_physical_scale": {
+        "n": 13,
+        "wins": 8,
+        "losses": 5,
+        "mean": 498.6882850835335,
+        "sum": 6482.947706085935,
+        "walker_full": 11,
+        "median_full": 7
+      },
+      "other": {
+        "n": 12,
+        "wins": 7,
+        "losses": 5,
+        "mean": 535.3076510420311,
+        "sum": 6423.691812504374,
+        "walker_full": 12,
+        "median_full": 9
+      }
+    },
+    "pulse": {
+      "n": 120,
+      "wins": 91,
+      "losses": 29,
+      "mean": 159.99486441588164,
+      "sum": 19199.383729905796,
+      "walker_full": 24,
+      "median_full": 14
+    },
+    "none": {
+      "n": 574,
+      "wins": 0,
+      "losses": 0,
+      "mean": 0.0,
+      "sum": 0.0,
+      "walker_full": 534,
+      "median_full": 534
+    },
+    "mass": {
+      "n": 458,
+      "wins": 223,
+      "losses": 235,
+      "mean": 18.85239577644487,
+      "sum": 8634.39726561175,
+      "walker_full": 398,
+      "median_full": 396,
+      "sensors": {
+        "n": 458,
+        "mass": {
+          "median": 0.05140393928794724,
+          "mean": 0.02084160924897702
+        },
+        "nominal_mass": 0.026210979190721524,
+        "mass_coverage": 0.8296943231441049,
+        "grip": 0.08344753374175067,
+        "nominal_grip": 0.05158329641173334,
+        "pitch": {
+          "constant": 0.0215078653823888,
+          "tracking": 0.018732243114886776
+        },
+        "zero_pitch": 0.027720671231395693
+      },
+      "closer_to_physical_scale": {
+        "n": 367,
+        "wins": 176,
+        "losses": 191,
+        "mean": 34.09866418760392,
+        "sum": 12514.20975685064,
+        "walker_full": 316,
+        "median_full": 316
+      },
+      "other": {
+        "n": 91,
+        "wins": 47,
+        "losses": 44,
+        "mean": -42.6353021015262,
+        "sum": -3879.812491238884,
+        "walker_full": 82,
+        "median_full": 80
+      }
+    }
+  },
+  "median_target": {
+    "reduce": {
+      "n": 152,
+      "wins": 0,
+      "losses": 152,
+      "mean": -698.1466274741933,
+      "sum": -106118.28737607738,
+      "walker_full": 95,
+      "median_full": 139,
+      "sensors": {
+        "n": 152,
+        "mass": {
+          "median": 0.054441284544604764,
+          "mean": 0.02096142076886048
+        },
+        "nominal_mass": 0.020142980899353614,
+        "mass_coverage": 0.8289473684210527,
+        "grip": 0.0815824695869864,
+        "nominal_grip": 0.047204597408501275,
+        "pitch": {
+          "constant": 0.021878297133810422,
+          "tracking": 0.017942853966881226
+        },
+        "zero_pitch": 0.02709611896042289
+      },
+      "closer_to_physical_scale": {
+        "n": 126,
+        "wins": 0,
+        "losses": 126,
+        "mean": -633.2952089604009,
+        "sum": -79795.19632901052,
+        "walker_full": 81,
+        "median_full": 116
+      },
+      "other": {
+        "n": 26,
+        "wins": 0,
+        "losses": 26,
+        "mean": -1012.4265787333402,
+        "sum": -26323.091047066846,
+        "walker_full": 14,
+        "median_full": 23
+      }
+    },
+    "blend": {
+      "n": 8,
+      "wins": 0,
+      "losses": 8,
+      "mean": -1433.2361207485067,
+      "sum": -11465.888965988053,
+      "walker_full": 3,
+      "median_full": 6,
+      "sensors": {
+        "n": 8,
+        "mass": {
+          "median": 0.016933281419978533,
+          "mean": 0.007523010707700187
+        },
+        "nominal_mass": 0.13430997267413675,
+        "mass_coverage": 1.0,
+        "grip": 0.19437340295968975,
+        "nominal_grip": 0.18389250605454344,
+        "pitch": {
+          "constant": 0.0183024385500173,
+          "tracking": 0.02460618299724738
+        },
+        "zero_pitch": 0.01792879848871991
+      },
+      "closer_to_physical_scale": {
+        "n": 6,
+        "wins": 0,
+        "losses": 6,
+        "mean": -1614.9115485669397,
+        "sum": -9689.469291401638,
+        "walker_full": 2,
+        "median_full": 4
+      },
+      "other": {
+        "n": 2,
+        "wins": 0,
+        "losses": 2,
+        "mean": -888.2098372932073,
+        "sum": -1776.4196745864147,
+        "walker_full": 1,
+        "median_full": 2
+      }
+    },
+    "pulse": {
+      "n": 33,
+      "wins": 1,
+      "losses": 32,
+      "mean": -59.54921414061432,
+      "sum": -1965.1240666402725,
+      "walker_full": 7,
+      "median_full": 7
+    },
+    "none": {
+      "n": 95,
+      "wins": 0,
+      "losses": 0,
+      "mean": 0.0,
+      "sum": 0.0,
+      "walker_full": 87,
+      "median_full": 87
+    },
+    "mass": {
+      "n": 160,
+      "wins": 0,
+      "losses": 160,
+      "mean": -734.9011021379089,
+      "sum": -117584.17634206542,
+      "walker_full": 98,
+      "median_full": 145,
+      "sensors": {
+        "n": 160,
+        "mass": {
+          "median": 0.052565884388373466,
+          "mean": 0.020289500265802465
+        },
+        "nominal_mass": 0.025851330488092766,
+        "mass_coverage": 0.8375,
+        "grip": 0.08722201625562157,
+        "nominal_grip": 0.05403899284080338,
+        "pitch": {
+          "constant": 0.021699504204620766,
+          "tracking": 0.01827602041839953
+        },
+        "zero_pitch": 0.02663775293683774
+      },
+      "closer_to_physical_scale": {
+        "n": 132,
+        "wins": 0,
+        "losses": 132,
+        "mean": -677.9141334879708,
+        "sum": -89484.66562041215,
+        "walker_full": 83,
+        "median_full": 120
+      },
+      "other": {
+        "n": 28,
+        "wins": 0,
+        "losses": 28,
+        "mean": -1003.5539543447593,
+        "sum": -28099.51072165326,
+        "walker_full": 15,
+        "median_full": 25
+      }
+    }
+  },
+  "risk_first_four": {
+    "n": 1152,
+    "fold": 121,
+    "alerts": 165,
+    "match": 80,
+    "would_finish": 20
+  },
+  "risk_median_target": {
+    "n": 288,
+    "fold": 26,
+    "alerts": 47,
+    "match": 12,
+    "would_finish": 12
+  },
+  "pulse_only_ablation_on_alert": {
+    "n": 45,
+    "wins": 36,
+    "losses": 9,
+    "mean": 278.8975991245825,
+    "sum": 12550.391960606212,
+    "walker_full": 8,
+    "median_full": 3
+  }
+}
